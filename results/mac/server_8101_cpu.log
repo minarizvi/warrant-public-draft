@@ -1,0 +1,10 @@
+INFO:root:Metal backend detected, using mps.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'mps'.
+INFO:root:Metal backend detected, using mps.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'mps'.
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO:root:loaded lerobot/smolvla_libero on cpu; chunk 50; noise (1, 50, 32); unflip=False
+INFO:websockets.server:server listening on 0.0.0.0:8101
+INFO:root:serving on 0.0.0.0:8101
+INFO:websockets.server:connection rejected (200 OK)
+INFO:websockets.server:connection open

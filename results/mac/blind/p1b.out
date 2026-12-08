@@ -1,0 +1,428 @@
+newjobs: 96 episodes to run (0 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+NEW_NEG N1 1 25 steps=300 889.8s
+NEW_L0 N1 1 37 steps=300 905.8s
+NEW_L0 N1 1 25 steps=300 915.8s
+NEW_L0 N2 1 37 steps=234 715.2s
+NEW_NEG N1 1 37 steps=300 915.0s
+NEW_L0 N2 1 25 steps=300 925.4s
+NEW_NEG N2 1 25 steps=300 928.2s
+NEW_NEG N2 1 37 steps=300 905.4s
+NEW_L0 N3 1 25 steps=300 919.8s
+NEW_L0 N3 1 37 steps=300 911.0s
+NEW_NEG N3 1 25 steps=300 899.8s
+NEW_NEG N3 1 37 steps=300 914.1s
+NEW_L0 N4 1 37 steps=245 734.8s
+NEW_L0 N4 1 25 steps=300 905.0s
+NEW_NEG N4 1 25 steps=300 905.3s
+NEW_NEG N4 1 37 steps=300 897.6s
+NEW_L0 N1 2 25 steps=300 913.0s
+NEW_L0 N1 2 37 steps=300 911.0s
+NEW_L0 N2 2 25 steps=129 389.1s
+NEW_NEG N1 2 25 steps=300 893.6s
+NEW_NEG N1 2 37 steps=300 932.7s
+NEW_NEG N2 2 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 2 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 2 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 2 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 2 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 2 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 2 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 2 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 2 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 2 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N1 4 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N1 4 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N1 4 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N1 4 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 4 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 4 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 4 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 4 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 4 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 4 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 4 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 4 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 4 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 4 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 4 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 4 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N1 6 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N1 6 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N1 6 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N1 6 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 6 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 6 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 6 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 6 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 6 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 6 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 6 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 6 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 6 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 6 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 6 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 6 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N1 8 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N1 8 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N1 8 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N1 8 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 8 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 8 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 8 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 8 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 8 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 8 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 8 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 8 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 8 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 8 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 8 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 8 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N1 9 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N1 9 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N1 9 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N1 9 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 9 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N2 9 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 9 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 9 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 9 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N3 9 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 9 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N3 9 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 9 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_L0 N4 9 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 9 25 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N4 9 37 ERR ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)
+NEW_NEG N2 2 25 steps=300 24572.8s
+DONE
+newjobs: 74 episodes to run (22 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-2:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-3:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+newjobs: 74 episodes to run (22 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+NEW_L0 N3 2 25 steps=110 338.9s
+NEW_L0 N2 2 37 steps=300 914.6s
+NEW_NEG N2 2 37 steps=300 924.2s
+NEW_L0 N3 2 37 steps=300 911.1s
+NEW_NEG N3 2 25 steps=300 906.0s
+NEW_NEG N3 2 37 steps=300 906.8s
+NEW_L0 N4 2 25 steps=213 653.5s
+NEW_L0 N4 2 37 steps=133 416.9s
+NEW_NEG N4 2 25 steps=300 916.5s
+NEW_NEG N4 2 37 steps=300 915.1s
+NEW_L0 N1 4 25 steps=300 904.4s
+NEW_L0 N1 4 37 steps=300 898.8s
+NEW_NEG N1 4 25 steps=300 899.8s
+NEW_NEG N1 4 37 steps=300 898.3s
+NEW_L0 N2 4 25 steps=300 898.6s
+NEW_L0 N2 4 37 steps=300 897.4s
+NEW_NEG N2 4 25 steps=300 901.0s
+NEW_L0 N3 4 25 steps=176 537.8s
+NEW_L0 N3 4 37 steps=103 312.9s
+NEW_NEG N2 4 37 steps=300 898.7s
+NEW_L0 N4 4 25 steps=118 410.1s
+NEW_NEG N3 4 25 steps=300 960.4s
+NEW_NEG N3 4 37 steps=300 959.5s
+NEW_L0 N4 4 37 steps=119 370.3s
+NEW_NEG N4 4 25 steps=300 890.6s
+NEW_NEG N4 4 37 steps=300 889.4s
+NEW_L0 N1 6 25 steps=300 889.2s
+NEW_L0 N1 6 37 steps=300 882.8s
+NEW_NEG N1 6 25 steps=300 883.0s
+NEW_NEG N1 6 37 steps=300 883.2s
+NEW_L0 N2 6 25 steps=220 652.0s
+NEW_L0 N2 6 37 steps=300 886.9s
+NEW_NEG N2 6 25 steps=300 886.1s
+NEW_L0 N3 6 37 steps=102 310.0s
+NEW_NEG N2 6 37 steps=300 885.6s
+NEW_L0 N3 6 25 steps=300 885.3s
+NEW_NEG N3 6 25 steps=300 884.9s
+NEW_L0 N4 6 25 steps=141 427.3s
+NEW_NEG N3 6 37 steps=300 883.5s
+NEW_L0 N4 6 37 steps=300 886.4s
+NEW_NEG N4 6 25 steps=300 887.0s
+NEW_NEG N4 6 37 steps=300 886.0s
+NEW_L0 N1 8 25 steps=300 886.7s
+NEW_L0 N1 8 37 steps=300 884.8s
+NEW_NEG N1 8 25 steps=300 885.4s
+NEW_NEG N1 8 37 steps=300 881.2s
+NEW_L0 N2 8 25 steps=300 882.8s
+NEW_L0 N2 8 37 steps=300 882.9s
+NEW_NEG N2 8 25 steps=300 883.0s
+NEW_NEG N2 8 37 steps=300 882.4s
+NEW_L0 N3 8 25 steps=300 881.9s
+NEW_L0 N3 8 37 steps=300 882.0s
+NEW_NEG N3 8 25 steps=300 881.7s
+NEW_NEG N3 8 37 steps=300 881.6s
+NEW_L0 N4 8 37 steps=135 395.4s
+NEW_L0 N4 8 25 steps=196 586.5s
+NEW_NEG N4 8 25 steps=300 880.4s
+NEW_NEG N4 8 37 steps=300 880.7s
+NEW_L0 N1 9 25 steps=300 880.2s
+NEW_L0 N1 9 37 steps=300 881.5s
+NEW_NEG N1 9 25 steps=300 883.7s
+NEW_NEG N1 9 37 steps=300 883.8s
+NEW_L0 N2 9 25 steps=300 880.1s
+NEW_L0 N2 9 37 steps=300 877.0s
+NEW_NEG N2 9 25 steps=300 876.2s
+NEW_NEG N2 9 37 steps=300 876.3s
+NEW_L0 N3 9 25 steps=300 874.7s
+NEW_L0 N3 9 37 steps=300 875.6s
+NEW_L0 N4 9 25 steps=158 466.6s
+NEW_NEG N3 9 25 steps=300 873.6s
+NEW_NEG N3 9 37 steps=300 874.0s
+NEW_L0 N4 9 37 steps=300 872.7s
+NEW_NEG N4 9 25 steps=300 858.7s
+NEW_NEG N4 9 37 steps=300 680.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+DONE
+newjobs: 0 episodes to run (96 already done)
+DONE

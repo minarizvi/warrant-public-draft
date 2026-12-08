@@ -1,0 +1,128 @@
+{
+ "ranges": {
+  "light_scale": [
+   0.3,
+   1.25
+  ],
+  "light_dx": [
+   -1.5,
+   1.5
+  ],
+  "cam_dx": [
+   -0.04,
+   0.04
+  ],
+  "cam_dy": [
+   -0.04,
+   0.04
+  ],
+  "cam_dz": [
+   -0.04,
+   0.04
+  ],
+  "cam_pan_deg": [
+   -6.0,
+   6.0
+  ],
+  "cam_tilt_deg": [
+   -6.0,
+   6.0
+  ],
+  "fovy_delta": [
+   -6.0,
+   6.0
+  ],
+  "obj_tint": [
+   0.0,
+   1.0
+  ],
+  "table_tint": [
+   0.0,
+   1.0
+  ],
+  "img_noise": [
+   0.0,
+   12.0
+  ],
+  "paraphrase": [
+   0.0,
+   5.0
+  ],
+  "typo_rate": [
+   0.0,
+   0.15
+  ],
+  "tgt_dx": [
+   -0.04,
+   0.04
+  ],
+  "tgt_dy": [
+   -0.04,
+   0.04
+  ],
+  "tgt_yaw": [
+   -0.6,
+   0.6
+  ],
+  "distractor_shift": [
+   0.0,
+   0.04
+  ],
+  "mass_scale": [
+   0.5,
+   2.5
+  ],
+  "friction_scale": [
+   0.3,
+   1.5
+  ],
+  "act_noise": [
+   0.0,
+   0.15
+  ],
+  "act_scale": [
+   0.8,
+   1.25
+  ],
+  "act_delay": [
+   0.0,
+   3.0
+  ],
+  "obs_latency": [
+   0.0,
+   4.0
+  ],
+  "ev_mag": [
+   0.0,
+   0.08
+  ],
+  "ev_time": [
+   0.15,
+   0.6
+  ],
+  "ev_angle": [
+   0.0,
+   6.283
+  ]
+ },
+ "thresholds": {
+  "reach": 0.0992,
+  "lift": 0.03,
+  "other_moved": 0.05,
+  "eject": 0.15,
+  "regress_factor": 3.0,
+  "stall_speed": 0.00228,
+  "stall_frac": 0.25,
+  "JERK_Z": 3.0,
+  "drop_height": 0.1,
+  "fall_speed": 0.4,
+  "rev_cos": -0.3,
+  "rev_min": 0.15,
+  "rev_z": 3.0,
+  "rev_sd_floor": 0.02,
+  "rev_norm_frac": 0.15
+ },
+ "source": "scripts/phase1_calibrate.py",
+ "seed": 1,
+ "taxonomy": "v1"
+}

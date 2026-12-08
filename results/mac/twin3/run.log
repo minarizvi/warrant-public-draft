@@ -1,0 +1,12 @@
+2026-11-14T12:18:34Z STARTED/RESUMED on mains
+2026-11-14T12:19:55Z selfcheck exit 0
+2026-11-14T12:19:55Z shadow start
+2026-11-15T08:27:25Z PAUSED on request (Aamina): chain, server, battery guard and caffeinate stopped; shadow rows saved 373/420; in-flight episodes discarded, will re-run on resume
+2026-11-16T10:58:31Z STARTED/RESUMED on battery (58%) by hand on request; battery guard restarted
+2026-11-16T11:00:05Z shadow start
+2026-11-16T13:55:26Z shadow exit 0
+2026-11-16T13:55:27Z select exit 0
+2026-11-16T13:55:27Z live start
+2026-11-16T23:56:56Z live exit 0
+2026-11-16T23:56:56Z score exit 0
+2026-11-16T23:56:56Z DONE

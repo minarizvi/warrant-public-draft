@@ -1,0 +1,5491 @@
+{
+ "meta": {
+  "env": "libero",
+  "suite": "libero_goal",
+  "policy": "smolvla_libero@mps",
+  "arm": "random",
+  "seed": 201,
+  "cfg": {
+   "n_calib": 50,
+   "search_budget": 300,
+   "batch": 30,
+   "p_nominal_group": 0.5,
+   "n_confirm": 3,
+   "min_fail": 2,
+   "confirm_cap": 50,
+   "n_ablate": 3,
+   "restore_frac": 0.5,
+   "ablate_cap": 30,
+   "init_range": [
+    0,
+    24
+   ],
+   "ablate_seed_offset": 0,
+   "max_crash_share": 0.05,
+   "max_invalid_share": 0.25,
+   "ablate_adaptive": 3
+  },
+  "code_hash": "56d72aafb3afc80e",
+  "n_params": 26,
+  "n_groups": 7,
+  "restore_frac": 0.5,
+  "space": {
+   "params": [
+    {
+     "name": "light_scale",
+     "group": "perception",
+     "lo": 0.3,
+     "hi": 1.25,
+     "nominal": 1.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "light_dx",
+     "group": "perception",
+     "lo": -1.5,
+     "hi": 1.5,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "cam_dx",
+     "group": "perception",
+     "lo": -0.04,
+     "hi": 0.04,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "cam_dy",
+     "group": "perception",
+     "lo": -0.04,
+     "hi": 0.04,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "cam_dz",
+     "group": "perception",
+     "lo": -0.04,
+     "hi": 0.04,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "cam_pan_deg",
+     "group": "perception",
+     "lo": -6.0,
+     "hi": 6.0,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "cam_tilt_deg",
+     "group": "perception",
+     "lo": -6.0,
+     "hi": 6.0,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "fovy_delta",
+     "group": "perception",
+     "lo": -6.0,
+     "hi": 6.0,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "obj_tint",
+     "group": "perception",
+     "lo": 0.0,
+     "hi": 1.0,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "table_tint",
+     "group": "perception",
+     "lo": 0.0,
+     "hi": 1.0,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "img_noise",
+     "group": "perception",
+     "lo": 0.0,
+     "hi": 12.0,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "paraphrase",
+     "group": "language",
+     "lo": 0.0,
+     "hi": 5.0,
+     "nominal": 0,
+     "kind": "cat",
+     "n_cat": 6,
+     "requires": null
+    },
+    {
+     "name": "typo_rate",
+     "group": "language",
+     "lo": 0.0,
+     "hi": 0.15,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "tgt_dx",
+     "group": "scene",
+     "lo": -0.04,
+     "hi": 0.04,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "tgt_dy",
+     "group": "scene",
+     "lo": -0.04,
+     "hi": 0.04,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "tgt_yaw",
+     "group": "scene",
+     "lo": -0.6,
+     "hi": 0.6,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "distractor_shift",
+     "group": "scene",
+     "lo": 0.0,
+     "hi": 0.04,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "mass_scale",
+     "group": "dynamics",
+     "lo": 0.5,
+     "hi": 2.5,
+     "nominal": 1.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "friction_scale",
+     "group": "dynamics",
+     "lo": 0.3,
+     "hi": 1.5,
+     "nominal": 1.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "act_noise",
+     "group": "actuation",
+     "lo": 0.0,
+     "hi": 0.15,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "act_scale",
+     "group": "actuation",
+     "lo": 0.8,
+     "hi": 1.25,
+     "nominal": 1.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "act_delay",
+     "group": "timing",
+     "lo": 0,
+     "hi": 3,
+     "nominal": 0,
+     "kind": "int",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "obs_latency",
+     "group": "timing",
+     "lo": 0,
+     "hi": 4,
+     "nominal": 0,
+     "kind": "int",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "ev_mag",
+     "group": "interaction",
+     "lo": 0.0,
+     "hi": 0.08,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": null
+    },
+    {
+     "name": "ev_time",
+     "group": "interaction",
+     "lo": 0.15,
+     "hi": 0.6,
+     "nominal": 0.15,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": "ev_mag"
+    },
+    {
+     "name": "ev_angle",
+     "group": "interaction",
+     "lo": 0.0,
+     "hi": 6.283,
+     "nominal": 0.0,
+     "kind": "float",
+     "n_cat": 0,
+     "requires": "ev_mag"
+    }
+   ],
+   "meta": {
+    "env": "libero"
+   }
+  },
+  "wall_s": 2090.8,
+  "frozen": {
+   "path": "/Users/user/Downloads/warrant/warrant-rt/frozen_exp2.json",
+   "sha256": "6331871bb0f8083671a1019109ab159944a03213a1c804124b0f484bd02024f7"
+  },
+  "thresholds": {
+   "reach": 0.0992,
+   "lift": 0.03,
+   "other_moved": 0.05,
+   "eject": 0.15,
+   "regress_factor": 3.0,
+   "stall_speed": 0.00228,
+   "stall_frac": 0.25,
+   "JERK_Z": 3.0,
+   "drop_height": 0.1,
+   "fall_speed": 0.4,
+   "rev_cos": -0.3,
+   "rev_min": 0.15,
+   "rev_z": 3.0,
+   "rev_sd_floor": 0.02,
+   "rev_norm_frac": 0.15
+  },
+  "cache": {
+   "hits": 0,
+   "misses": 1169
+  },
+  "fake_success": false,
+  "policy_id": "smolvla_libero@flip@mps",
+  "task_ids": [
+   1,
+   2,
+   4,
+   6,
+   8,
+   9
+  ]
+ },
+ "summary": {
+  "cost": {
+   "calibrate": 50,
+   "search": 300,
+   "invalid": 30,
+   "confirm": 150,
+   "ablate": 669
+  },
+  "total_cost": 1169,
+  "crashed": 0,
+  "crash_reasons": {},
+  "invalid_scenes": 30,
+  "invalid_reasons": {
+   "interpenetration": 30
+  },
+  "search_valid": 270,
+  "failures_found": 178,
+  "confirmed_attempted": 50,
+  "reproducible": 41,
+  "repro_rate": 0.82,
+  "est_reproducible": 145.95999999999998,
+  "ablated": 30,
+  "attributed": 23,
+  "intrinsic": 7,
+  "distinct_types": 21,
+  "families": {
+   "DS": 8,
+   "CI": 6,
+   "LSM": 9
+  },
+  "unexplained": 0,
+  "unexplained_share": 0.0,
+  "ambiguous_share": 0.5217391304347826,
+  "timing_share": 0.08695652173913043,
+  "tag_stability": 0.6991869918699186,
+  "cause_kinds": {
+   "single": 11,
+   "intrinsic": 7,
+   "joint": 3,
+   "overdetermined": 8,
+   "compound": 1
+  },
+  "search_events": {
+   "interaction_skipped:interpenetration": 9,
+   "interaction_skipped:toward the goal": 11,
+   "interaction": 46
+  }
+ },
+ "calibration": {
+  "n": 50,
+  "success": 0.78,
+  "ref": {
+   "jerk": [
+    0.05320377466506409,
+    0.007612114261708364
+   ],
+   "rev": [
+    0.0,
+    0.0
+   ]
+  },
+  "steps_mean": 138.56
+ },
+ "claims": [
+  {
+   "claim": "Under nominal conditions the policy fails by wrong_object (UNX).",
+   "family": "UNX",
+   "cause": [],
+   "manifestation": "wrong_object",
+   "n_records": 3,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "993b691659",
+    "144b8cecef",
+    "d7b10b8dd8"
+   ]
+  },
+  {
+   "claim": "Under nominal conditions the policy fails by missed_grasp (UNX).",
+   "family": "UNX",
+   "cause": [],
+   "manifestation": "missed_grasp",
+   "n_records": 2,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "70f502e1ac",
+    "727768ea90"
+   ]
+  },
+  {
+   "claim": "Under scene conditions the policy fails by missed_grasp (DS).",
+   "family": "DS",
+   "cause": [
+    "scene"
+   ],
+   "manifestation": "missed_grasp",
+   "n_records": 2,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "8b5c580111",
+    "5ce0e8fa00"
+   ]
+  },
+  {
+   "claim": "Under language conditions the policy fails by wrong_object (DS).",
+   "family": "DS",
+   "cause": [
+    "language"
+   ],
+   "manifestation": "wrong_object",
+   "n_records": 2,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "cba5b8132a",
+    "0e0018f66d"
+   ]
+  },
+  {
+   "claim": "Under language conditions the policy fails by no_approach (DS).",
+   "family": "DS",
+   "cause": [
+    "language"
+   ],
+   "manifestation": "no_approach",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "920244b8ac"
+   ]
+  },
+  {
+   "claim": "Under actuation conditions the policy fails by no_approach (CI).",
+   "family": "CI",
+   "cause": [
+    "actuation"
+   ],
+   "manifestation": "no_approach",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "ffce9027bd"
+   ]
+  },
+  {
+   "claim": "Under actuation + interaction + timing conditions the policy fails by dropped (CI).",
+   "family": "CI",
+   "cause": [
+    "actuation",
+    "interaction",
+    "timing"
+   ],
+   "manifestation": "dropped",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "52091e46d1"
+   ]
+  },
+  {
+   "claim": "Under actuation conditions the policy fails by missed_grasp (LSM).",
+   "family": "LSM",
+   "cause": [
+    "actuation"
+   ],
+   "manifestation": "missed_grasp",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "3c6857041d"
+   ]
+  },
+  {
+   "claim": "Under language + perception conditions the policy fails by misplaced (LSM).",
+   "family": "LSM",
+   "cause": [
+    "language",
+    "perception"
+   ],
+   "manifestation": "misplaced",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "902af3ce58"
+   ]
+  },
+  {
+   "claim": "Under scene conditions the policy fails by misplaced (LSM).",
+   "family": "LSM",
+   "cause": [
+    "scene"
+   ],
+   "manifestation": "misplaced",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "446a1482e4"
+   ]
+  },
+  {
+   "claim": "Under actuation + language + scene conditions the policy fails by no_approach (CI).",
+   "family": "CI",
+   "cause": [
+    "actuation",
+    "language",
+    "scene"
+   ],
+   "manifestation": "no_approach",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "fc91b892d1"
+   ]
+  },
+  {
+   "claim": "Under language + perception + timing conditions the policy fails by missed_grasp (CI).",
+   "family": "CI",
+   "cause": [
+    "language",
+    "perception",
+    "timing"
+   ],
+   "manifestation": "missed_grasp",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "43fbb2d539"
+   ]
+  },
+  {
+   "claim": "Under actuation conditions the policy fails by dropped (CI).",
+   "family": "CI",
+   "cause": [
+    "actuation"
+   ],
+   "manifestation": "dropped",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "0700ab87c0"
+   ]
+  },
+  {
+   "claim": "Under perception + scene conditions the policy fails by dropped (LSM).",
+   "family": "LSM",
+   "cause": [
+    "perception",
+    "scene"
+   ],
+   "manifestation": "dropped",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "fbae512ade"
+   ]
+  },
+  {
+   "claim": "Under actuation + scene conditions the policy fails by missed_grasp (LSM).",
+   "family": "LSM",
+   "cause": [
+    "actuation",
+    "scene"
+   ],
+   "manifestation": "missed_grasp",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "1175ea95c5"
+   ]
+  },
+  {
+   "claim": "Under actuation + language conditions the policy fails by no_approach (CI).",
+   "family": "CI",
+   "cause": [
+    "actuation",
+    "language"
+   ],
+   "manifestation": "no_approach",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "3c985204cc"
+   ]
+  },
+  {
+   "claim": "Under nominal conditions the policy fails by dropped (UNX).",
+   "family": "UNX",
+   "cause": [],
+   "manifestation": "dropped",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "8b90fd0cc4"
+   ]
+  },
+  {
+   "claim": "Under language + scene conditions the policy fails by wrong_object (DS).",
+   "family": "DS",
+   "cause": [
+    "language",
+    "scene"
+   ],
+   "manifestation": "wrong_object",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "69f33ba003"
+   ]
+  },
+  {
+   "claim": "Under nominal conditions the policy fails by misplaced (UNX).",
+   "family": "UNX",
+   "cause": [],
+   "manifestation": "misplaced",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "03c80dc4e9"
+   ]
+  },
+  {
+   "claim": "Under perception conditions the policy fails by misplaced (LSM).",
+   "family": "LSM",
+   "cause": [
+    "perception"
+   ],
+   "manifestation": "misplaced",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "e2f6687854"
+   ]
+  },
+  {
+   "claim": "Under interaction + language conditions the policy fails by dropped (LSM).",
+   "family": "LSM",
+   "cause": [
+    "interaction",
+    "language"
+   ],
+   "manifestation": "dropped",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "da10b08619"
+   ]
+  },
+  {
+   "claim": "Under perception conditions the policy fails by missed_grasp (DS).",
+   "family": "DS",
+   "cause": [
+    "perception"
+   ],
+   "manifestation": "missed_grasp",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "1f471dd4b2"
+   ]
+  },
+  {
+   "claim": "Under interaction + language + scene conditions the policy fails by dropped (LSM).",
+   "family": "LSM",
+   "cause": [
+    "interaction",
+    "language",
+    "scene"
+   ],
+   "manifestation": "dropped",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "e4a8b7c9af"
+   ]
+  },
+  {
+   "claim": "Under actuation + scene conditions the policy fails by wrong_object (LSM).",
+   "family": "LSM",
+   "cause": [
+    "actuation",
+    "scene"
+   ],
+   "manifestation": "wrong_object",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "67f3c33ad4"
+   ]
+  },
+  {
+   "claim": "Under language + perception conditions the policy fails by wrong_object (DS).",
+   "family": "DS",
+   "cause": [
+    "language",
+    "perception"
+   ],
+   "manifestation": "wrong_object",
+   "n_records": 1,
+   "evidence": [
+    "E2"
+   ],
+   "records": [
+    "0a57937427"
+   ]
+  }
+ ],
+ "records": [
+  {
+   "id": "920244b8ac",
+   "task": "put the bowl on top of the cabinet",
+   "scenario": {
+    "light_scale": 0.7112967262296722,
+    "light_dx": -0.7217293211627056,
+    "cam_dx": 0.00800863118408332,
+    "cam_dy": 0.00513225051334569,
+    "cam_dz": 0.011104880450743246,
+    "cam_pan_deg": 1.3804902408205741,
+    "cam_tilt_deg": 5.899088631937872,
+    "fovy_delta": -3.199683397001825,
+    "obj_tint": 0.9487522678417986,
+    "table_tint": 0.10373398064063521,
+    "img_noise": 7.091370547690861,
+    "paraphrase": 5,
+    "typo_rate": 0.08767841737707907,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.02429588123174122,
+    "act_scale": 0.8400026061957255,
+    "act_delay": 3,
+    "obs_latency": 4,
+    "ev_mag": 0.01801720851671446,
+    "ev_time": 0.5563859827699672,
+    "ev_angle": 0.14872908091939324
+   },
+   "u": [
+    0.4329439223470234,
+    0.25942355961243146,
+    0.6001078898010415,
+    0.5641531314168211,
+    0.6388110056342906,
+    0.6150408534017145,
+    0.991590719328156,
+    0.23335971691651458,
+    0.9487522678417986,
+    0.10373398064063521,
+    0.5909475456409051,
+    0.9631279647155203,
+    0.5845227825138605,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.16197254154494145,
+    0.08889468043494564,
+    0.9593367173590208,
+    0.90928632291159,
+    0.22521510645893072,
+    0.9030799617110384,
+    0.023671666547730896
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "language"
+   ],
+   "cause_kind": "single",
+   "manifestation": "no_approach",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "DS",
+   "matched_rules": [
+    "DS"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 2,
+    "init": 10,
+    "seed": 201000044,
+    "info": {
+     "task": 2,
+     "init": 10,
+     "seed": 201000044,
+     "prompt": "Robot, Put the bowl on top of the cabinet.",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 4,
+     "goal_xy": [
+      0.032271876815416975,
+      -0.24499898535783532
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t2_i10_s201000044_c0237246_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "ffce9027bd",
+   "task": "put the wine bottle on top of the cabinet",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.10576690131548426,
+    "act_scale": 1.2212531807128584,
+    "act_delay": 3,
+    "obs_latency": 3,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.7051126754365618,
+    0.9361181793619077,
+    0.9512275420242235,
+    0.6845437062878541,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "actuation",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "actuation"
+   ],
+   "cause_kind": "single",
+   "manifestation": "no_approach",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "CI",
+   "matched_rules": [
+    "CI"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 1,
+    "init": 9,
+    "seed": 201000259,
+    "info": {
+     "task": 1,
+     "init": 9,
+     "seed": 201000259,
+     "prompt": "put the wine bottle on top of the cabinet",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 2,
+     "goal_xy": [
+      0.03449795012186177,
+      -0.232276337512428
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t1_i9_s201000259_53ccbda1_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "70f502e1ac",
+   "task": "put the bowl on top of the cabinet",
+   "scenario": {
+    "light_scale": 0.6360986757211241,
+    "light_dx": 0.6319696954921388,
+    "cam_dx": -0.0390353427080793,
+    "cam_dy": -0.031097073907183595,
+    "cam_dz": 0.033560739029738905,
+    "cam_pan_deg": 0.054283127868160364,
+    "cam_tilt_deg": 1.5100641346686157,
+    "fovy_delta": -5.51719981420154,
+    "obj_tint": 0.6254014073169636,
+    "table_tint": 0.47121758592782603,
+    "img_noise": 7.209463250337242,
+    "paraphrase": 2,
+    "typo_rate": 0.04584994255900317,
+    "tgt_dx": -0.01850140714501012,
+    "tgt_dy": 0.012424465510241685,
+    "tgt_yaw": 0.029004457461245026,
+    "distractor_shift": 0.03645982186295407,
+    "mass_scale": 2.0236035666790024,
+    "friction_scale": 0.6150934599036695,
+    "act_noise": 0.007812374821871809,
+    "act_scale": 1.2026110907016851,
+    "act_delay": 1,
+    "obs_latency": 4,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.35378807970644643,
+    0.7106565651640463,
+    0.012058216149008816,
+    0.1112865761602051,
+    0.9195092378717363,
+    0.5045235939890134,
+    0.6258386778890513,
+    0.040233348816538395,
+    0.6254014073169636,
+    0.47121758592782603,
+    0.6007886041947702,
+    0.3756842752370051,
+    0.3056662837266878,
+    0.2687324106873735,
+    0.6553058188780211,
+    0.5241703812177042,
+    0.9114955465738518,
+    0.7618017833395012,
+    0.26257788325305786,
+    0.05208249881247873,
+    0.8946913126704114,
+    0.42393115975697715,
+    0.8330244273331439,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "scene",
+    "dynamics",
+    "actuation",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "intrinsic",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 2,
+    "init": 0,
+    "seed": 201000252,
+    "info": {
+     "task": 2,
+     "init": 0,
+     "seed": 201000252,
+     "prompt": "please put the bowl on top of the cabinet for me",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 4,
+     "goal_xy": [
+      0.028960158767985245,
+      -0.24644849257950946
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t2_i0_s201000252_7e6eadb2_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "52091e46d1",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 0.8668202718991476,
+    "friction_scale": 0.8786024896713593,
+    "act_noise": 0.11449704817221731,
+    "act_scale": 1.096200101124501,
+    "act_delay": 2,
+    "obs_latency": 1,
+    "ev_mag": 0.07068216246061015,
+    "ev_time": 0.16986518714915422,
+    "ev_angle": 0.7475896572090028
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.18341013594957378,
+    0.4821687413927995,
+    0.7633136544814488,
+    0.6582224469433355,
+    0.6721351533333526,
+    0.35781694109562334,
+    0.8835270307576268,
+    0.04414486033145382,
+    0.11898609855308018
+   ],
+   "active_groups": [
+    "dynamics",
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "cause_kind": "joint",
+   "manifestation": "dropped",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": false,
+    "drop_from_height": true
+   },
+   "family": "CI",
+   "matched_rules": [
+    "CI",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "safety_relevant",
+   "exemplar": {
+    "task": 5,
+    "init": 11,
+    "seed": 201000174,
+    "info": {
+     "task": 5,
+     "init": 11,
+     "seed": 201000174,
+     "prompt": "put the wine bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.2638462080754766,
+      -0.2673164722323659
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i11_s201000174_90fc9975_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "d854989938",
+   "task": "put the bowl on top of the cabinet",
+   "scenario": {
+    "light_scale": 0.5037473809108579,
+    "light_dx": -1.1293574563596258,
+    "cam_dx": -0.004105609164714211,
+    "cam_dy": -0.025356876229043798,
+    "cam_dz": 0.027546055906486934,
+    "cam_pan_deg": 2.214134641120193,
+    "cam_tilt_deg": 3.6246562609497524,
+    "fovy_delta": 3.7878933784068174,
+    "obj_tint": 0.1808968569785202,
+    "table_tint": 0.5013590538016153,
+    "img_noise": 10.372822410558564,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.02666268752142078,
+    "tgt_dy": 0.022098854541177458,
+    "tgt_yaw": 0.23276566202615667,
+    "distractor_shift": 0.0145464407049061,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.21447092727458728,
+    0.12354751454679136,
+    0.4486798854410724,
+    0.18303904713695252,
+    0.8443256988310867,
+    0.6845112200933494,
+    0.8020546884124793,
+    0.8156577815339014,
+    0.1808968569785202,
+    0.5013590538016153,
+    0.864401867546547,
+    0.08333333333333333,
+    0.0,
+    0.8332835940177598,
+    0.7762356817647182,
+    0.6939713850217972,
+    0.36366101762265246,
+    0.25,
+    0.5833333333333334,
+    0.0,
+    0.44444444444444436,
+    0.125,
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "scene"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 2,
+    "init": 4,
+    "seed": 201000294,
+    "info": {
+     "task": 2,
+     "init": 4,
+     "seed": 201000294,
+     "prompt": "put the bowl on top of the cabinet",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 4,
+     "goal_xy": [
+      0.029844739421478722,
+      -0.24045957537089388
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t2_i4_s201000294_2d6c1237_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "48ab8d260d",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0233894657681605,
+    "tgt_dy": 0.002205659215243634,
+    "tgt_yaw": 0.5147805927866719,
+    "distractor_shift": 0.03515550666193767,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 2,
+    "obs_latency": 2,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.7923683221020063,
+    0.5275707401905454,
+    0.9289838273222266,
+    0.8788876665484416,
+    0.25,
+    0.5833333333333334,
+    0.0,
+    0.44444444444444436,
+    0.6435577619424401,
+    0.5094310441679266,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "scene",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "misplaced",
+   "flags": {
+    "oscillation": false,
+    "stalled": true,
+    "stall_after_progress": true,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 5,
+    "init": 11,
+    "seed": 201000280,
+    "info": {
+     "task": 5,
+     "init": 11,
+     "seed": 201000280,
+     "prompt": "put the wine bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.2690677732647031,
+      -0.268545466105142
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i11_s201000280_74e5e5c0_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "a1b508c853",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 1.1042975208283483,
+    "light_dx": -0.6025376640319272,
+    "cam_dx": -0.0012483302379051806,
+    "cam_dy": 0.020562352830851824,
+    "cam_dz": 0.010883997415416173,
+    "cam_pan_deg": 2.2722020634008047,
+    "cam_tilt_deg": 0.21927318725176903,
+    "fovy_delta": -4.96651288027269,
+    "obj_tint": 0.13500622343337476,
+    "table_tint": 0.9334171612547906,
+    "img_noise": 9.05313383527771,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.027502378900439273,
+    "act_scale": 1.1419890788783458,
+    "act_delay": 0,
+    "obs_latency": 4,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.8466289692929982,
+    0.2991541119893576,
+    0.4843958720261853,
+    0.7570294103856477,
+    0.6360499676927022,
+    0.689350171950067,
+    0.5182727656043141,
+    0.08612392664394253,
+    0.13500622343337476,
+    0.9334171612547906,
+    0.7544278196064759,
+    0.08333333333333333,
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.18334919266959515,
+    0.7599757308407684,
+    0.06664226568958287,
+    0.8979663246781127,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "actuation",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "misplaced",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 5,
+    "init": 8,
+    "seed": 201000085,
+    "info": {
+     "task": 5,
+     "init": 8,
+     "seed": 201000085,
+     "prompt": "put the wine bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.25337232279877353,
+      -0.2674150953533221
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i8_s201000085_3fc66d1b_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "8b5c580111",
+   "task": "put the bowl on top of the cabinet",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": -0.028979860815382504,
+    "tgt_dy": 0.024216188226591738,
+    "tgt_yaw": 0.16297853147220798,
+    "distractor_shift": 0.021405010582275764,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.012921614926405303,
+    "ev_time": 0.36704043380806395,
+    "ev_angle": 0.457252456602754
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.1377517398077187,
+    0.8027023528323968,
+    0.6358154428935067,
+    0.5351252645568941,
+    0.25,
+    0.5833333333333334,
+    0.0,
+    0.44444444444444436,
+    0.125,
+    0.1,
+    0.16152018658006628,
+    0.48231207512903107,
+    0.07277613506330638
+   ],
+   "active_groups": [
+    "scene",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 3
+   },
+   "cause": [
+    "scene"
+   ],
+   "cause_kind": "single",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "DS",
+   "matched_rules": [
+    "DS",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 2,
+    "init": 16,
+    "seed": 201000232,
+    "info": {
+     "task": 2,
+     "init": 16,
+     "seed": 201000232,
+     "prompt": "put the bowl on top of the cabinet",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 4,
+     "goal_xy": [
+      0.03492148118842153,
+      -0.23342918777717694
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t2_i16_s201000232_753047ef_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "6de46bcfa9",
+   "task": "put the bowl on the plate",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 1,
+    "typo_rate": 0.08164326731283174,
+    "tgt_dx": -0.01840369089318868,
+    "tgt_dy": 0.014339439264338678,
+    "tgt_yaw": -0.43226236122388756,
+    "distractor_shift": 0.00886733400502871,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0635892368334088,
+    "act_scale": 0.8625136333247662,
+    "act_delay": 0,
+    "obs_latency": 4,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.20899890729911152,
+    0.5442884487522116,
+    0.2699538638351415,
+    0.6792429908042334,
+    0.13978136564676036,
+    0.22168335012571772,
+    0.25,
+    0.5833333333333334,
+    0.4239282455560587,
+    0.13891918516614687,
+    0.12716657061501146,
+    0.8325087132990908,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "language",
+    "scene",
+    "actuation",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 4,
+    "init": 1,
+    "seed": 201000291,
+    "info": {
+     "task": 4,
+     "init": 1,
+     "seed": 201000291,
+     "prompt": "place the bowl on the plate",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 8,
+     "goal_xy": [
+      0.05872730286293097,
+      -0.034312446513499885
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t4_i1_s201000291_52e6aca1_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "3c6857041d",
+   "task": "put the bowl on the plate",
+   "scenario": {
+    "light_scale": 1.058388536174926,
+    "light_dx": 0.6255082665497294,
+    "cam_dx": -0.03438939191936801,
+    "cam_dy": -0.035623535998577746,
+    "cam_dz": 0.03275124708682154,
+    "cam_pan_deg": 4.960454616935905,
+    "cam_tilt_deg": -5.860598327235911,
+    "fovy_delta": -0.8154678265003508,
+    "obj_tint": 0.2346177582863449,
+    "table_tint": 0.7905404118561231,
+    "img_noise": 5.9259727408213445,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.06041972315491668,
+    "act_scale": 0.8380713105753294,
+    "act_delay": 2,
+    "obs_latency": 1,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7983037222893958,
+    0.7085027555165765,
+    0.07013260100789986,
+    0.05470580001777814,
+    0.9093905885852692,
+    0.9133712180779922,
+    0.011616806063674101,
+    0.4320443477916375,
+    0.2346177582863449,
+    0.7905404118561231,
+    0.49383106173511204,
+    0.08333333333333333,
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.4027981543661112,
+    0.08460291238962059,
+    0.6475515795002685,
+    0.2233229612573967,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "actuation",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "actuation"
+   ],
+   "cause_kind": "single",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM",
+    "CI"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 4,
+    "init": 19,
+    "seed": 201000057,
+    "info": {
+     "task": 4,
+     "init": 19,
+     "seed": 201000057,
+     "prompt": "put the bowl on the plate",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 8,
+     "goal_xy": [
+      0.041907230587417826,
+      -0.02196795475042297
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t4_i19_s201000057_9b31f87f_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "902af3ce58",
+   "task": "put the bowl on the plate",
+   "scenario": {
+    "light_scale": 0.3997607366286077,
+    "light_dx": 1.0942341622417744,
+    "cam_dx": -0.02521202954963635,
+    "cam_dy": -0.013801065029534064,
+    "cam_dz": -0.00258100703303997,
+    "cam_pan_deg": -4.364630147202197,
+    "cam_tilt_deg": -3.7092378271041455,
+    "fovy_delta": 1.326450181222004,
+    "obj_tint": 0.5400330733262283,
+    "table_tint": 0.9811797899020556,
+    "img_noise": 9.457481982501228,
+    "paraphrase": 4,
+    "typo_rate": 0.05734448245528328,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.1520314852061626,
+    "friction_scale": 0.34835320302716677,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0063453892252549335,
+    "ev_time": 0.1503485272536564,
+    "ev_angle": 4.316296155544142
+   },
+   "u": [
+    0.10501130171432393,
+    0.8647447207472582,
+    0.18484963062954562,
+    0.3274866871308242,
+    0.46773741208700037,
+    0.13628082106648354,
+    0.1908968477413212,
+    0.6105375151018336,
+    0.5400330733262283,
+    0.9811797899020556,
+    0.788123498541769,
+    0.7004574755987292,
+    0.38229654970188853,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.3260157426030813,
+    0.04029433585597231,
+    0.0,
+    0.44444444444444436,
+    0.2408240251366327,
+    0.06470618056370459,
+    0.07931736531568667,
+    0.0007745050081253702,
+    0.6869801298017097
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "dynamics",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "perception",
+    "language"
+   ],
+   "cause_kind": "overdetermined",
+   "manifestation": "misplaced",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": false,
+    "drop_from_height": false
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 4,
+    "init": 22,
+    "seed": 201000006,
+    "info": {
+     "task": 4,
+     "init": 22,
+     "seed": 201000006,
+     "prompt": "put the bowl on the plate carefully",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 8,
+     "goal_xy": [
+      0.0620264722588043,
+      -0.010692206416030811
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t4_i22_s201000006_8e64a3e1_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "993b691659",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.020943110212157195,
+    "tgt_dx": 0.00566036789173837,
+    "tgt_dy": 0.012235952462136927,
+    "tgt_yaw": -0.2587474843273051,
+    "distractor_shift": 0.0031681471062435795,
+    "mass_scale": 2.3500014769497026,
+    "friction_scale": 0.6514061323690452,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.09722517543629317,
+    0.13962073474771464,
+    0.5707545986467296,
+    0.6529494057767116,
+    0.2843770963939124,
+    0.07920367765608949,
+    0.9250007384748514,
+    0.2928384436408711,
+    0.0,
+    0.44444444444444436,
+    0.125,
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "language",
+    "scene",
+    "dynamics"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "intrinsic",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 2,
+    "seed": 201000003,
+    "info": {
+     "task": 3,
+     "init": 2,
+     "seed": 201000003,
+     "prompt": "put the cream cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 2,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.07869877329474106,
+      -0.011390608428314809
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i2_s201000003_14c04e5b_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "144b8cecef",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.031859326850654644,
+    "tgt_dy": 0.006716730540088783,
+    "tgt_yaw": 0.28810379972441547,
+    "distractor_shift": 0.03434217043204724,
+    "mass_scale": 0.792829915077798,
+    "friction_scale": 1.0582382178457272,
+    "act_noise": 0.06683172766733174,
+    "act_scale": 1.1722018902298592,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.898241585633183,
+    0.5839591317511098,
+    0.7400864997703462,
+    0.8585542608011811,
+    0.146414957538899,
+    0.631865181538106,
+    0.445544851115545,
+    0.8271153116219093,
+    0.125,
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "scene",
+    "dynamics",
+    "actuation"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 3
+   },
+   "cause": [],
+   "cause_kind": "intrinsic",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 21,
+    "seed": 201000097,
+    "info": {
+     "task": 3,
+     "init": 21,
+     "seed": 201000097,
+     "prompt": "put the cream cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.09824409512692873,
+      -0.011603242793869645
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i21_s201000097_7a8247a2_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "b6be3be3d2",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 0.6669723054556271,
+    "light_dx": 0.35143356426184,
+    "cam_dx": 0.017163845032476963,
+    "cam_dy": -0.023160107147320908,
+    "cam_dz": 0.011780560439895976,
+    "cam_pan_deg": 3.960634899916128,
+    "cam_tilt_deg": -5.874082240452285,
+    "fovy_delta": -2.39301620959373,
+    "obj_tint": 0.3255074209672483,
+    "table_tint": 0.20998711945417214,
+    "img_noise": 3.6295815378546195,
+    "paraphrase": 3,
+    "typo_rate": 0.03532131344396776,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.14620319377900928,
+    "act_scale": 0.9437545145247387,
+    "act_delay": 3,
+    "obs_latency": 4,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.38628663732171276,
+    0.6171445214206134,
+    0.7145480629059621,
+    0.21049866065848866,
+    0.6472570054986997,
+    0.830052908326344,
+    0.010493146628976269,
+    0.3005819825338558,
+    0.3255074209672483,
+    0.20998711945417214,
+    0.3024651281545516,
+    0.528362284949324,
+    0.23547542295978507,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.9746879585267286,
+    0.3194544767216414,
+    0.7828033840958382,
+    0.9273754105714138,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "actuation",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "misplaced",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 5,
+    "init": 4,
+    "seed": 201000032,
+    "info": {
+     "task": 5,
+     "init": 4,
+     "seed": 201000032,
+     "prompt": "your task: put the wine bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.2674704866555347,
+      -0.26228928970274756
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i4_s201000032_56036920_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "446a1482e4",
+   "task": "put the bowl on top of the cabinet",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 1,
+    "typo_rate": 0.11598558229695231,
+    "tgt_dx": -0.00976807288164503,
+    "tgt_dy": 0.03786574651285355,
+    "tgt_yaw": 0.4034009285180137,
+    "distractor_shift": 0.022595318221851086,
+    "mass_scale": 1.9690227154122935,
+    "friction_scale": 0.49425313072592125,
+    "act_noise": 0.031834454055285455,
+    "act_scale": 1.0155955544320858,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.18139759717817294,
+    0.7732372153130155,
+    0.37789908897943714,
+    0.9733218314106693,
+    0.8361674404316781,
+    0.5648829555462771,
+    0.7345113577061467,
+    0.16187760893826775,
+    0.21222969370190303,
+    0.47910123207130184,
+    0.125,
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "language",
+    "scene",
+    "dynamics",
+    "actuation"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 3
+   },
+   "cause": [
+    "scene"
+   ],
+   "cause_kind": "single",
+   "manifestation": "misplaced",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": false,
+    "drop_from_height": false
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 2,
+    "init": 13,
+    "seed": 201000132,
+    "info": {
+     "task": 2,
+     "init": 13,
+     "seed": 201000132,
+     "prompt": "place the bowl on top of the cabinet",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 4,
+     "goal_xy": [
+      0.03264169635730575,
+      -0.24150486991730247
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t2_i13_s201000132_55bd724e_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "fc91b892d1",
+   "task": "put the bowl on the stove",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.052924428119772195,
+    "tgt_dx": -0.027933365096356744,
+    "tgt_dy": -0.03794970838282432,
+    "tgt_yaw": -0.41951693634293175,
+    "distractor_shift": 0.0036883722745712968,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.11278617457278471,
+    "act_scale": 1.2339573500592111,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.11864493213652949,
+    0.3528295207984813,
+    0.15083293629554073,
+    0.02562864521469599,
+    0.1504025530475569,
+    0.09220930686428241,
+    0.25,
+    0.5833333333333334,
+    0.7519078304852315,
+    0.9643496667982467,
+    0.125,
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "language",
+    "scene",
+    "actuation"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "language",
+    "scene",
+    "actuation"
+   ],
+   "cause_kind": "compound",
+   "manifestation": "no_approach",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "CI",
+   "matched_rules": [
+    "CI"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 0,
+    "init": 18,
+    "seed": 201000206,
+    "info": {
+     "task": 0,
+     "init": 18,
+     "seed": 201000206,
+     "prompt": "put the bowl on the stove",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 1,
+     "goal_xy": [
+      -0.4122295176612911,
+      0.208732422226422
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t0_i18_s201000206_2889e523_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "43ae5486a1",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 1.163317689640872,
+    "light_dx": -0.3382094499069326,
+    "cam_dx": 0.024272449378953086,
+    "cam_dy": -0.0040747006389010645,
+    "cam_dz": 0.006129852748753502,
+    "cam_pan_deg": 5.936091713448132,
+    "cam_tilt_deg": 4.005790777329004,
+    "fovy_delta": 0.6527368831284424,
+    "obj_tint": 0.12585125306016065,
+    "table_tint": 0.40093596269464005,
+    "img_noise": 7.759894561815111,
+    "paraphrase": 2,
+    "typo_rate": 0.12405946240065643,
+    "tgt_dx": -0.02661489783402181,
+    "tgt_dy": 0.01399484899160263,
+    "tgt_yaw": -0.008997240988836919,
+    "distractor_shift": 0.023127374739517006,
+    "mass_scale": 0.8898669536651265,
+    "friction_scale": 1.3285591886622452,
+    "act_noise": 0.12986371023539575,
+    "act_scale": 0.8865467602034752,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.015095035273774995,
+    "ev_time": 0.16937489122885444,
+    "ev_angle": 2.162839404897186
+   },
+   "u": [
+    0.9087554627798652,
+    0.3872635166976891,
+    0.8034056172369135,
+    0.4490662420137367,
+    0.5766231593594188,
+    0.9946743094540109,
+    0.8338158981107504,
+    0.5543947402607036,
+    0.12585125306016065,
+    0.40093596269464005,
+    0.6466578801512592,
+    0.3590322996749007,
+    0.8270630826710429,
+    0.1673137770747274,
+    0.6749356123950329,
+    0.4925022991759692,
+    0.5781843684879251,
+    0.19493347683256323,
+    0.8571326572185376,
+    0.8657580682359717,
+    0.19232613378550034,
+    0.125,
+    0.1,
+    0.18868794092218744,
+    0.04305531384189876,
+    0.34423673482368067
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "scene",
+    "dynamics",
+    "actuation",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 5,
+    "init": 18,
+    "seed": 201000188,
+    "info": {
+     "task": 5,
+     "init": 18,
+     "seed": 201000188,
+     "prompt": "pelase put the wine bottle on the rack for me",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.26923584200245654,
+      -0.2524309074068372
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i18_s201000188_6e239e87_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "c53bbd483d",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 0.43048521238960286,
+    "light_dx": -0.3846047981945242,
+    "cam_dx": -9.36789965069601e-05,
+    "cam_dy": -0.010641050143938156,
+    "cam_dz": 0.02674552887490276,
+    "cam_pan_deg": -3.6194060643080674,
+    "cam_tilt_deg": -3.672098208901437,
+    "fovy_delta": -1.9965538306077075,
+    "obj_tint": 0.6188254901261404,
+    "table_tint": 0.06569463077150861,
+    "img_noise": 2.6264513698274516,
+    "paraphrase": 0,
+    "typo_rate": 0.1317126509727486,
+    "tgt_dx": 0.03981859033434048,
+    "tgt_dy": -0.02609210519546661,
+    "tgt_yaw": -0.5586395484892036,
+    "distractor_shift": 0.0018695577186243107,
+    "mass_scale": 2.2231877866950818,
+    "friction_scale": 0.41885354602998526,
+    "act_noise": 0.06080945924580661,
+    "act_scale": 1.1219321979605197,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.1373528551469504,
+    0.37179840060182523,
+    0.49882901254366296,
+    0.36698687320077306,
+    0.8343191109362844,
+    0.1983828279743277,
+    0.19399181592488024,
+    0.33362051411602434,
+    0.6188254901261404,
+    0.06569463077150861,
+    0.21887094748562097,
+    0.13101615491624607,
+    0.8780843398183239,
+    0.997732379179256,
+    0.1738486850566674,
+    0.034467042925663605,
+    0.046738942965607766,
+    0.8615938933475408,
+    0.0990446216916544,
+    0.40539639497204405,
+    0.7154048843567107,
+    0.11646625985524905,
+    0.18264499983148064,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "scene",
+    "dynamics",
+    "actuation"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 5,
+    "init": 7,
+    "seed": 201000019,
+    "info": {
+     "task": 5,
+     "init": 7,
+     "seed": 201000019,
+     "prompt": "put the wine bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.26619719582093254,
+      -0.2517619714492454
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i7_s201000019_e8982ff8_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "43fbb2d539",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 0.7295734310712216,
+    "light_dx": 1.0411391731965356,
+    "cam_dx": 0.001583093313512307,
+    "cam_dy": 0.003168730287691622,
+    "cam_dz": -0.023570176466049562,
+    "cam_pan_deg": -4.466794770779961,
+    "cam_tilt_deg": -0.16958654152752484,
+    "fovy_delta": 1.1524460658455027,
+    "obj_tint": 0.00858670136966333,
+    "table_tint": 0.7889838196122694,
+    "img_noise": 10.293060091145378,
+    "paraphrase": 2,
+    "typo_rate": 0.11603255271672444,
+    "tgt_dx": -0.001982497351035742,
+    "tgt_dy": 0.0373084756330797,
+    "tgt_yaw": -0.57518774427988,
+    "distractor_shift": 0.005981794306144002,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 2,
+    "obs_latency": 4,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.4521825590223386,
+    0.8470463910655118,
+    0.5197886664189039,
+    0.5396091285961453,
+    0.20537279417438048,
+    0.12776710243500322,
+    0.4858677882060396,
+    0.5960371721537919,
+    0.00858670136966333,
+    0.7889838196122694,
+    0.8577550075954481,
+    0.4912188236197499,
+    0.7735503514448296,
+    0.47521878311205323,
+    0.9663559454134962,
+    0.020676879766766687,
+    0.14954485765360004,
+    0.25,
+    0.5833333333333334,
+    0.0,
+    0.44444444444444436,
+    0.7135814936005841,
+    0.9454577169891962,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "scene",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "perception",
+    "language",
+    "timing"
+   ],
+   "cause_kind": "overdetermined",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "CI",
+   "matched_rules": [
+    "CI"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 5,
+    "init": 17,
+    "seed": 201000205,
+    "info": {
+     "task": 5,
+     "init": 17,
+     "seed": 201000205,
+     "prompt": "please put the wine bottle on the rack for me",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.26038793890431233,
+      -0.2652093758149168
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i17_s201000205_be0e2d6d_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "0700ab87c0",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.14592154852534045,
+    "act_scale": 1.0608575657631274,
+    "act_delay": 3,
+    "obs_latency": 4,
+    "ev_mag": 0.05165537881023154,
+    "ev_time": 0.3511677695076545,
+    "ev_angle": 5.775780864933177
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.9728103235022697,
+    0.5796834794736161,
+    0.867625076363239,
+    0.9634236174258968,
+    0.6456922351278943,
+    0.44703948779478775,
+    0.919271186524459
+   ],
+   "active_groups": [
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "actuation"
+   ],
+   "cause_kind": "single",
+   "manifestation": "dropped",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": false,
+    "drop_from_height": false
+   },
+   "family": "CI",
+   "matched_rules": [
+    "CI",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 16,
+    "seed": 201000180,
+    "info": {
+     "task": 3,
+     "init": 16,
+     "seed": 201000180,
+     "prompt": "put the cream cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.09296755440043819,
+      0.010607729980734297
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i16_s201000180_22070a80_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "fbae512ade",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 0.6119576564869712,
+    "light_dx": 1.4398924276595713,
+    "cam_dx": -0.017781677520450102,
+    "cam_dy": 0.029361728875198174,
+    "cam_dz": -0.018684535240268075,
+    "cam_pan_deg": -1.873674059374311,
+    "cam_tilt_deg": -0.3822972267133835,
+    "fovy_delta": 4.444054311576322,
+    "obj_tint": 0.5531759720830662,
+    "table_tint": 0.9731766759171221,
+    "img_noise": 11.409756817696508,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": -0.030386335604376084,
+    "tgt_dy": 0.005128317036504591,
+    "tgt_yaw": 0.45958932665344354,
+    "distractor_shift": 0.012406711724669846,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.04746843764757227,
+    "act_scale": 0.9357600964497657,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.32837648051260127,
+    0.9799641425531904,
+    0.27772903099437374,
+    0.8670216109399772,
+    0.2664433094966491,
+    0.3438604950521408,
+    0.4681418977738847,
+    0.8703378592980268,
+    0.5531759720830662,
+    0.9731766759171221,
+    0.9508130681413756,
+    0.08333333333333333,
+    0.0,
+    0.12017080494529897,
+    0.5641039629563074,
+    0.8829911055445363,
+    0.31016779311674614,
+    0.25,
+    0.5833333333333334,
+    0.31645625098381513,
+    0.3016891032217013,
+    0.125,
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "scene",
+    "actuation"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "perception",
+    "scene"
+   ],
+   "cause_kind": "overdetermined",
+   "manifestation": "dropped",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": true
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "safety_relevant",
+   "exemplar": {
+    "task": 5,
+    "init": 11,
+    "seed": 201000104,
+    "info": {
+     "task": 5,
+     "init": 11,
+     "seed": 201000104,
+     "prompt": "put the wine bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.2603954145729562,
+      -0.26333185996409625
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i11_s201000104_c355ba3d_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "1175ea95c5",
+   "task": "put the bowl on the stove",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.012206387562270361,
+    "tgt_dy": 0.018516327979296546,
+    "tgt_yaw": -0.5813009413749002,
+    "distractor_shift": 0.009970824398933051,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.10513005092837503,
+    "act_scale": 0.8482667916553508,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.010958930280985726,
+    "ev_time": 0.34925109385344744,
+    "ev_angle": 3.886140877430884
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.6525798445283795,
+    0.7314540997412068,
+    0.015582548854249811,
+    0.24927060997332628,
+    0.25,
+    0.5833333333333334,
+    0.7008670061891669,
+    0.1072595370118905,
+    0.125,
+    0.1,
+    0.13698662851232157,
+    0.44278020856321665,
+    0.6185167718336597
+   ],
+   "active_groups": [
+    "scene",
+    "actuation",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "scene",
+    "actuation"
+   ],
+   "cause_kind": "joint",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM",
+    "CI"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 0,
+    "init": 21,
+    "seed": 201000156,
+    "info": {
+     "task": 0,
+     "init": 21,
+     "seed": 201000156,
+     "prompt": "put the bowl on the stove",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 1,
+     "goal_xy": [
+      -0.41789860026124953,
+      0.21736354605513408
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t0_i21_s201000156_83bf3a2c_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "3c985204cc",
+   "task": "put the wine bottle on top of the cabinet",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 2,
+    "typo_rate": 0.1366995338745084,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 0.6206583312247143,
+    "friction_scale": 0.9946767372840497,
+    "act_noise": 0.0001768336061700626,
+    "act_scale": 1.0884050792952442,
+    "act_delay": 0,
+    "obs_latency": 1,
+    "ev_mag": 0.05116037219185277,
+    "ev_time": 0.22142511199133258,
+    "ev_angle": 1.5894039861041993
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.38175994262334356,
+    0.911330225830056,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.06032916561235713,
+    0.5788972810700415,
+    0.0011788907078004174,
+    0.6409001762116538,
+    0.08752362670275715,
+    0.37667318610299383,
+    0.6395046523981597,
+    0.15872247109185023,
+    0.25296896165911176
+   ],
+   "active_groups": [
+    "language",
+    "dynamics",
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "language",
+    "actuation"
+   ],
+   "cause_kind": "overdetermined",
+   "manifestation": "no_approach",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "CI",
+   "matched_rules": [
+    "CI"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 1,
+    "init": 23,
+    "seed": 201000158,
+    "info": {
+     "task": 1,
+     "init": 23,
+     "seed": 201000158,
+     "prompt": "please put the wine bottle on top of the cabinet for me",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 2,
+     "goal_xy": [
+      0.024331941564941444,
+      -0.23818099407655038
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t1_i23_s201000158_17524db8_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "8b90fd0cc4",
+   "task": "put the bowl on top of the cabinet",
+   "scenario": {
+    "light_scale": 1.216447199341968,
+    "light_dx": 1.4484469008111915,
+    "cam_dx": -0.029249669236302143,
+    "cam_dy": 0.005311318374001603,
+    "cam_dz": 0.011538775342980097,
+    "cam_pan_deg": -2.288046419532587,
+    "cam_tilt_deg": 3.2588828969710466,
+    "fovy_delta": 0.16187107536167922,
+    "obj_tint": 0.6507717149618976,
+    "table_tint": 0.4834934274947579,
+    "img_noise": 7.712026015240373,
+    "paraphrase": 5,
+    "typo_rate": 0.05003802599616498,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 2.2556789537684168,
+    "friction_scale": 0.9991056979991659,
+    "act_noise": 0.0385449997684332,
+    "act_scale": 1.0773216828728356,
+    "act_delay": 0,
+    "obs_latency": 4,
+    "ev_mag": 0.00947342651678837,
+    "ev_time": 0.28050415275283447,
+    "ev_angle": 2.32796512361572
+   },
+   "u": [
+    0.9646812624652296,
+    0.9828156336037306,
+    0.1343791345462232,
+    0.56639147967502,
+    0.6442346917872512,
+    0.3093294650389511,
+    0.7715735747475873,
+    0.51348925628014,
+    0.6507717149618976,
+    0.4834934274947579,
+    0.6426688346033644,
+    0.9341413832347508,
+    0.33358683997443317,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.8778394768842085,
+    0.5825880816659716,
+    0.256966665122888,
+    0.6162704063840793,
+    0.03845338855474012,
+    0.9751979254720841,
+    0.11841783145985463,
+    0.29000922833963216,
+    0.3705180842934458
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "dynamics",
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "intrinsic",
+   "manifestation": "dropped",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": false,
+    "drop_from_height": true
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E2",
+   "severity": "safety_relevant",
+   "exemplar": {
+    "task": 2,
+    "init": 23,
+    "seed": 201000228,
+    "info": {
+     "task": 2,
+     "init": 23,
+     "seed": 201000228,
+     "prompt": "Robot, Put the bowl on top of the cabinet.",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 4,
+     "goal_xy": [
+      0.0328817443973005,
+      -0.23370557576859338
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t2_i23_s201000228_ccfcf834_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "69f33ba003",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 3,
+    "typo_rate": 0.0416045225860523,
+    "tgt_dx": -0.03899315882881809,
+    "tgt_dy": 0.02915214296958022,
+    "tgt_yaw": 0.5543984971343564,
+    "distractor_shift": 0.01676650098040652,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 3,
+    "obs_latency": 4,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.5801432495362076,
+    0.2773634839070154,
+    0.012585514639773865,
+    0.8644017871197527,
+    0.9619987476119637,
+    0.419162524510163,
+    0.25,
+    0.5833333333333334,
+    0.0,
+    0.44444444444444436,
+    0.8429184063628554,
+    0.8577394007085217,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "language",
+    "scene",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "language",
+    "scene"
+   ],
+   "cause_kind": "overdetermined",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "DS",
+   "matched_rules": [
+    "DS",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 20,
+    "seed": 201000244,
+    "info": {
+     "task": 3,
+     "init": 20,
+     "seed": 201000244,
+     "prompt": "your tas:k put the crema cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.080638999006016,
+      0.0024858742123232214
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i20_s201000244_dce14c9c_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "1cc1a2a6d9",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 0.6635634503597854,
+    "light_dx": -0.6361211575887802,
+    "cam_dx": 0.004824033643745694,
+    "cam_dy": -0.011728176265082296,
+    "cam_dz": -0.029000566769505944,
+    "cam_pan_deg": 0.5298009522323408,
+    "cam_tilt_deg": -3.1289690026327275,
+    "fovy_delta": 3.4256423750888594,
+    "obj_tint": 0.13890915417143113,
+    "table_tint": 0.16542367491657506,
+    "img_noise": 1.6290520296754631,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.5151451071857005,
+    "friction_scale": 0.8768606405438002,
+    "act_noise": 0.07512061112380757,
+    "act_scale": 1.2153508181473813,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.012364744759437453,
+    "ev_time": 0.473572277745518,
+    "ev_angle": 3.275101506310984
+   },
+   "u": [
+    0.38269836879977404,
+    0.28795961413707327,
+    0.5603004205468212,
+    0.3533977966864713,
+    0.1374929153811757,
+    0.5441500793526951,
+    0.23925258311393938,
+    0.7854701979240717,
+    0.13890915417143113,
+    0.16542367491657506,
+    0.1357543358062886,
+    0.08333333333333333,
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.5075725535928503,
+    0.4807172004531669,
+    0.5008040741587171,
+    0.9230018181052919,
+    0.125,
+    0.1,
+    0.15455930949296814,
+    0.7190495061011513,
+    0.5212639672626108
+   ],
+   "active_groups": [
+    "perception",
+    "dynamics",
+    "actuation",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 5,
+    "init": 1,
+    "seed": 201000189,
+    "info": {
+     "task": 5,
+     "init": 1,
+     "seed": 201000189,
+     "prompt": "put the wine bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.2643976759120885,
+      -0.26396435645386407
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i1_s201000189_b5517fa4_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "d7b10b8dd8",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.10428475032528507,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.015823351099333548,
+    "act_scale": 1.0005707665863417,
+    "act_delay": 2,
+    "obs_latency": 2,
+    "ev_mag": 0.020104188440157333,
+    "ev_time": 0.46685935581762006,
+    "ev_angle": 6.102777274241924
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.12148889494571846,
+    0.6952316688352338,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.10548900732889033,
+    0.44571281463631507,
+    0.5623901997079447,
+    0.4409460826778755,
+    0.25130235550196667,
+    0.7041319018169335,
+    0.9713158163682832
+   ],
+   "active_groups": [
+    "language",
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 3
+   },
+   "cause": [],
+   "cause_kind": "intrinsic",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 4,
+    "seed": 201000074,
+    "info": {
+     "task": 3,
+     "init": 4,
+     "seed": 201000074,
+     "prompt": "put the craem cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.08895119242601592,
+      -0.004013551793731932
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i4_s201000074_ebb35642_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "03c80dc4e9",
+   "task": "put the wine bottle on top of the cabinet",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": -0.020435356627512464,
+    "tgt_dy": -0.039438815453109316,
+    "tgt_yaw": -0.5162316368126957,
+    "distractor_shift": 0.03265134631313251,
+    "mass_scale": 1.650481093906086,
+    "friction_scale": 1.1480212125320102,
+    "act_noise": 0.012515622464138053,
+    "act_scale": 0.887550062244841,
+    "act_delay": 0,
+    "obs_latency": 2,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.24455804215609422,
+    0.007014806836133536,
+    0.06980696932275354,
+    0.8162836578283128,
+    0.575240546953043,
+    0.7066843437766752,
+    0.0834374830942537,
+    0.19455569387742433,
+    0.0690285148276717,
+    0.4251612709764824,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "scene",
+    "dynamics",
+    "actuation",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "intrinsic",
+   "manifestation": "misplaced",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": false,
+    "early_close": false,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 1,
+    "init": 10,
+    "seed": 201000034,
+    "info": {
+     "task": 1,
+     "init": 10,
+     "seed": 201000034,
+     "prompt": "put the wine bottle on top of the cabinet",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 2,
+     "goal_xy": [
+      0.033866205324456104,
+      -0.2323208888330408
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t1_i10_s201000034_cd67227d_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "e2f6687854",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 0.45107086446248096,
+    "light_dx": -0.40490600320120684,
+    "cam_dx": 0.020931430990919174,
+    "cam_dy": 0.030184666159912936,
+    "cam_dz": -0.0040861388133310445,
+    "cam_pan_deg": 3.9353152173230157,
+    "cam_tilt_deg": 0.859239841224408,
+    "fovy_delta": 2.941240903050126,
+    "obj_tint": 0.9965740731430637,
+    "table_tint": 0.9545159377322736,
+    "img_noise": 2.767594883523944,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 2,
+    "obs_latency": 4,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.15902196259208523,
+    0.3650313322662644,
+    0.7616428873864897,
+    0.8773083269989117,
+    0.448923264833362,
+    0.8279429347769179,
+    0.571603320102034,
+    0.7451034085875105,
+    0.9965740731430637,
+    0.9545159377322736,
+    0.23063290696032868,
+    0.08333333333333333,
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.0,
+    0.44444444444444436,
+    0.6576533074225548,
+    0.9904152648460799,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 3
+   },
+   "cause": [
+    "perception"
+   ],
+   "cause_kind": "single",
+   "manifestation": "misplaced",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": false,
+    "drop_from_height": false
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 21,
+    "seed": 201000018,
+    "info": {
+     "task": 3,
+     "init": 21,
+     "seed": 201000018,
+     "prompt": "put the cream cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.09824409512692873,
+      -0.011603242793869645
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i21_s201000018_270b7ea4_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "da10b08619",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 1,
+    "typo_rate": 0.013441963194598571,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.10469980245142409,
+    "act_scale": 1.0133721851589041,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0491023846607016,
+    "ev_time": 0.4134144851077187,
+    "ev_angle": 4.304419416844883
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.30692116320498297,
+    0.08961308796399048,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.697998683009494,
+    0.47416041146423116,
+    0.125,
+    0.1,
+    0.61377980825877,
+    0.5853655224615971,
+    0.6850898323802137
+   ],
+   "active_groups": [
+    "language",
+    "actuation",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "language",
+    "interaction"
+   ],
+   "cause_kind": "joint",
+   "manifestation": "dropped",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": true
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "safety_relevant",
+   "exemplar": {
+    "task": 5,
+    "init": 17,
+    "seed": 201000112,
+    "info": {
+     "task": 5,
+     "init": 17,
+     "seed": 201000112,
+     "prompt": "place the wine bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.2519287157327862,
+      -0.2510275833708045
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i17_s201000112_e0d2b972_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "1f471dd4b2",
+   "task": "put the wine bottle on top of the cabinet",
+   "scenario": {
+    "light_scale": 0.7844514231865867,
+    "light_dx": 0.438883206563665,
+    "cam_dx": 0.006015127573649054,
+    "cam_dy": -0.012044709203684684,
+    "cam_dz": -0.00608467159044164,
+    "cam_pan_deg": 3.805965813330978,
+    "cam_tilt_deg": -0.09973716079816874,
+    "fovy_delta": -5.516873506352969,
+    "obj_tint": 0.001852737786717018,
+    "table_tint": 0.6372677791700658,
+    "img_noise": 5.124791607837631,
+    "paraphrase": 1,
+    "typo_rate": 0.10485957330784573,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 1,
+    "obs_latency": 1,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.5099488665121966,
+    0.6462944021878884,
+    0.5751890946706132,
+    0.34944113495394147,
+    0.42394160511947954,
+    0.8171638177775815,
+    0.491688569933486,
+    0.04026054113725264,
+    0.001852737786717018,
+    0.6372677791700658,
+    0.4270659673198026,
+    0.21031583279103405,
+    0.6990638220523049,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.0,
+    0.44444444444444436,
+    0.3710294298229696,
+    0.20942837590376273,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 3
+   },
+   "cause": [
+    "perception"
+   ],
+   "cause_kind": "single",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "DS",
+   "matched_rules": [
+    "DS",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 1,
+    "init": 14,
+    "seed": 201000048,
+    "info": {
+     "task": 1,
+     "init": 14,
+     "seed": 201000048,
+     "prompt": "place the wine bottle on top of the cabinet",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 2,
+     "goal_xy": [
+      0.026563194532275142,
+      -0.23734720487102848
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t1_i14_s201000048_362c7430_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "7f7ec62da3",
+   "task": "put the wine bottle on top of the cabinet",
+   "scenario": {
+    "light_scale": 0.30907510254609466,
+    "light_dx": -0.5728698433214782,
+    "cam_dx": -0.005241228956012048,
+    "cam_dy": -0.005957258228630934,
+    "cam_dz": 0.003255597619836098,
+    "cam_pan_deg": 1.4625519519468266,
+    "cam_tilt_deg": 2.5803483848856157,
+    "fovy_delta": 1.0637722634783788,
+    "obj_tint": 0.41883463622508565,
+    "table_tint": 0.5224856554409417,
+    "img_noise": 8.479223196588586,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": -0.019406079748321696,
+    "tgt_dy": -0.012357127684944267,
+    "tgt_yaw": -0.30165624194278134,
+    "distractor_shift": 0.023292890448977328,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.030733726026743707,
+    "act_scale": 0.9239070486117141,
+    "act_delay": 0,
+    "obs_latency": 1,
+    "ev_mag": 0.026471919109110714,
+    "ev_time": 0.2049821056623813,
+    "ev_angle": 4.773863119163722
+   },
+   "u": [
+    0.009552739522204923,
+    0.3090433855595073,
+    0.4344846380498494,
+    0.42553427214211337,
+    0.5406949702479512,
+    0.6218793293289022,
+    0.7150290320738013,
+    0.5886476886231983,
+    0.41883463622508565,
+    0.5224856554409417,
+    0.7066019330490488,
+    0.08333333333333333,
+    0.0,
+    0.2574240031459788,
+    0.34553590393819666,
+    0.24861979838101556,
+    0.5823222612244332,
+    0.25,
+    0.5833333333333334,
+    0.20489150684495805,
+    0.2753489969149202,
+    0.12374831288558885,
+    0.3180007655139595,
+    0.3308989888638839,
+    0.12218245702751396,
+    0.7598063216876845
+   ],
+   "active_groups": [
+    "perception",
+    "scene",
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "no_approach",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 1,
+    "init": 16,
+    "seed": 201000106,
+    "info": {
+     "task": 1,
+     "init": 16,
+     "seed": 201000106,
+     "prompt": "put the wine bottle on top of the cabinet",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 2,
+     "goal_xy": [
+      0.023950723438713163,
+      -0.23994419968568365
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t1_i16_s201000106_06cb4b73_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "223e22425b",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.007578326417755826,
+    "tgt_dy": -0.02415669452984935,
+    "tgt_yaw": 0.04576824556186576,
+    "distractor_shift": 0.019128140912282966,
+    "mass_scale": 1.8060141249803774,
+    "friction_scale": 1.4746234399858436,
+    "act_noise": 0.1374715172228796,
+    "act_scale": 0.9142504424843518,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0004900774820165044,
+    "ev_time": 0.3997560771325174,
+    "ev_angle": 1.7214469502361762
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.5947290802219478,
+    0.1980413183768831,
+    0.5381402046348881,
+    0.4782035228070741,
+    0.6530070624901887,
+    0.9788528666548697,
+    0.916476781485864,
+    0.2538898721874484,
+    0.125,
+    0.1,
+    0.0061259685252063045,
+    0.5550135047389276,
+    0.27398487191408183
+   ],
+   "active_groups": [
+    "scene",
+    "dynamics",
+    "actuation"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 0,
+    "seed": 201000175,
+    "info": {
+     "task": 3,
+     "init": 0,
+     "seed": 201000175,
+     "prompt": "put the cream cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.08932790371640324,
+      0.009858196207119939
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i0_s201000175_c164f6fb_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "992399e091",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 1,
+    "obs_latency": 2,
+    "ev_mag": 0.07251908422353713,
+    "ev_time": 0.2164475747216706,
+    "ev_angle": 5.246805904598075
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.25,
+    0.5833333333333334,
+    0.0,
+    0.44444444444444436,
+    0.31249690174040845,
+    0.5849789650608616,
+    0.906488552794214,
+    0.14766127715926802,
+    0.8350797237940593
+   ],
+   "active_groups": [
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 3
+   },
+   "cause": [],
+   "cause_kind": "unattributed",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E1",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 10,
+    "seed": 201000045,
+    "info": {
+     "task": 3,
+     "init": 10,
+     "seed": 201000045,
+     "prompt": "put the cream cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.08153169343288286,
+      0.0081584897392075
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i10_s201000045_162fef9a_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "e4a8b7c9af",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 2,
+    "typo_rate": 0.07002228041975116,
+    "tgt_dx": -0.039753658544124985,
+    "tgt_dy": 0.03334538378584571,
+    "tgt_yaw": -0.5538608461421922,
+    "distractor_shift": 0.009081256812707746,
+    "mass_scale": 2.161392572488449,
+    "friction_scale": 0.627280069196083,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 3,
+    "obs_latency": 1,
+    "ev_mag": 0.029156603428368885,
+    "ev_time": 0.2092128680218822,
+    "ev_angle": 1.3419375923929981
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.41240421081323886,
+    0.4668152027983411,
+    0.0030792681984377346,
+    0.9168172973230714,
+    0.0384492948815065,
+    0.22703142031769363,
+    0.8306962862442244,
+    0.2727333909967359,
+    0.0,
+    0.44444444444444436,
+    0.7694280910213585,
+    0.3088991062278903,
+    0.36445754285461107,
+    0.1315841511597382,
+    0.21358230023762503
+   ],
+   "active_groups": [
+    "language",
+    "scene",
+    "dynamics",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "language",
+    "scene",
+    "interaction"
+   ],
+   "cause_kind": "overdetermined",
+   "manifestation": "dropped",
+   "flags": {
+    "oscillation": false,
+    "stalled": true,
+    "stall_after_progress": true,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": true,
+    "early_close": false,
+    "drop_from_height": true
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "safety_relevant",
+   "exemplar": {
+    "task": 5,
+    "init": 19,
+    "seed": 201000062,
+    "info": {
+     "task": 5,
+     "init": 19,
+     "seed": 201000062,
+     "prompt": "please put the wine bottle on the rack for me",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.2606442123489174,
+      -0.2647225254419188
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i19_s201000062_979d7385_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "67f3c33ad4",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": -0.01331697773310566,
+    "tgt_dy": -0.036304088348954176,
+    "tgt_yaw": -0.12213849682299327,
+    "distractor_shift": 0.012173656242327802,
+    "mass_scale": 0.9141270690940273,
+    "friction_scale": 0.7503742618986813,
+    "act_noise": 0.12353817934628611,
+    "act_scale": 1.2426538278626538,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0016688285541389637,
+    "ev_time": 0.5756034218586199,
+    "ev_angle": 6.060729957214968
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.33353777833617926,
+    0.04619889563807278,
+    0.3982179193141723,
+    0.30434140605819504,
+    0.20706353454701365,
+    0.3753118849155678,
+    0.8235878623085741,
+    0.9836751730281194,
+    0.125,
+    0.1,
+    0.020860356926737045,
+    0.9457853819080444,
+    0.9646235806485703
+   ],
+   "active_groups": [
+    "scene",
+    "dynamics",
+    "actuation",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "scene",
+    "actuation"
+   ],
+   "cause_kind": "overdetermined",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "LSM",
+   "matched_rules": [
+    "LSM",
+    "CI"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 20,
+    "seed": 201000297,
+    "info": {
+     "task": 3,
+     "init": 20,
+     "seed": 201000297,
+     "prompt": "put the cream cheese in the bowl",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.080638999006016,
+      0.0024858742123232214
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i20_s201000297_ded95303_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "727768ea90",
+   "task": "put the bowl on top of the cabinet",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 0,
+    "typo_rate": 0.0,
+    "tgt_dx": -0.03167678504817155,
+    "tgt_dy": 0.014768525932593188,
+    "tgt_yaw": -0.40895898517613727,
+    "distractor_shift": 0.011487982177241314,
+    "mass_scale": 1.0,
+    "friction_scale": 1.0,
+    "act_noise": 0.08494781881980853,
+    "act_scale": 1.0920457010523412,
+    "act_delay": 0,
+    "obs_latency": 4,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.08333333333333333,
+    0.0,
+    0.10404018689785566,
+    0.6846065741574149,
+    0.15920084568655224,
+    0.28719955443103284,
+    0.25,
+    0.5833333333333334,
+    0.5663187921320569,
+    0.6489904467829807,
+    0.08373813209567305,
+    0.8875974703972479,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "scene",
+    "actuation",
+    "timing"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [],
+   "cause_kind": "intrinsic",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "UNX",
+   "matched_rules": [],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 2,
+    "init": 19,
+    "seed": 201000220,
+    "info": {
+     "task": 2,
+     "init": 19,
+     "seed": 201000220,
+     "prompt": "put the bowl on top of the cabinet",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 4,
+     "goal_xy": [
+      0.027796525133245188,
+      -0.24388535572329656
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t2_i19_s201000220_870940ef_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "cba5b8132a",
+   "task": "put the wine bottle on the rack",
+   "scenario": {
+    "light_scale": 0.4779932047732517,
+    "light_dx": -1.2655516638184119,
+    "cam_dx": -0.013751615325317913,
+    "cam_dy": -0.036261117996560364,
+    "cam_dz": 0.0055874423415573915,
+    "cam_pan_deg": 1.4691493404853215,
+    "cam_tilt_deg": 1.0553440809701655,
+    "fovy_delta": 4.758353657274853,
+    "obj_tint": 0.004615725974548401,
+    "table_tint": 0.5469112037511248,
+    "img_noise": 3.802910688338593,
+    "paraphrase": 1,
+    "typo_rate": 0.13226736983266976,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 0.5582108840618001,
+    "friction_scale": 1.3485164763134254,
+    "act_noise": 0.02573467128652514,
+    "act_scale": 1.1302473740315853,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.1873612681823702,
+    0.0781494453938627,
+    0.3281048084335261,
+    0.046736025042995455,
+    0.5698430292694674,
+    0.6224291117071101,
+    0.5879453400808471,
+    0.8965294714395711,
+    0.004615725974548401,
+    0.5469112037511248,
+    0.3169092240282161,
+    0.2976632465163358,
+    0.8817824655511318,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.02910544203090004,
+    0.8737637302611878,
+    0.17156447524350094,
+    0.7338830534035228,
+    0.125,
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "dynamics",
+    "actuation"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "language"
+   ],
+   "cause_kind": "single",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "DS",
+   "matched_rules": [
+    "DS",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 5,
+    "init": 21,
+    "seed": 201000217,
+    "info": {
+     "task": 5,
+     "init": 21,
+     "seed": 201000217,
+     "prompt": "palce the wnie bottle on the rack",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 9,
+     "goal_xy": [
+      -0.2593091368780189,
+      -0.2594105722631559
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t5_i21_s201000217_bccae618_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "0e0018f66d",
+   "task": "put the wine bottle on top of the cabinet",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 3,
+    "typo_rate": 0.14859807964854974,
+    "tgt_dx": 0.016837232329736516,
+    "tgt_dy": -0.03261179083264131,
+    "tgt_yaw": -0.3732711260232646,
+    "distractor_shift": 0.005109021726150309,
+    "mass_scale": 1.6465976393124828,
+    "friction_scale": 0.5903412657488365,
+    "act_noise": 0.08419210668669919,
+    "act_scale": 1.247568846317628,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.0,
+    "ev_time": 0.15,
+    "ev_angle": 0.0
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.5189489515308706,
+    0.9906538643236649,
+    0.7104654041217064,
+    0.09235261459198363,
+    0.18894072831394615,
+    0.12772554315375773,
+    0.5732988196562414,
+    0.24195105479069712,
+    0.5612807112446613,
+    0.9945974362613955,
+    0.125,
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "active_groups": [
+    "language",
+    "scene",
+    "dynamics",
+    "actuation"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "language"
+   ],
+   "cause_kind": "single",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "DS",
+   "matched_rules": [
+    "DS",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 1,
+    "init": 0,
+    "seed": 201000276,
+    "info": {
+     "task": 1,
+     "init": 0,
+     "seed": 201000276,
+     "prompt": "your task: put the wine bottle on top of the cabinet",
+     "target": "wine_bottle_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8100,
+     "suite_task_id": 2,
+     "goal_xy": [
+      0.03185065444900079,
+      -0.24359342951839288
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t1_i0_s201000276_3a771949_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "0a57937427",
+   "task": "put the cream cheese in the bowl",
+   "scenario": {
+    "light_scale": 1.040098797105673,
+    "light_dx": -0.8178310201030088,
+    "cam_dx": 0.0362956502638462,
+    "cam_dy": 0.017191075557823565,
+    "cam_dz": -0.036470931253787295,
+    "cam_pan_deg": -0.5278587273518527,
+    "cam_tilt_deg": 4.40575984818242,
+    "fovy_delta": 0.24386660733299692,
+    "obj_tint": 0.5513921151140979,
+    "table_tint": 0.615606861647555,
+    "img_noise": 9.351669898074888,
+    "paraphrase": 0,
+    "typo_rate": 0.08636365979145734,
+    "tgt_dx": 0.0,
+    "tgt_dy": 0.0,
+    "tgt_yaw": 0.0,
+    "distractor_shift": 0.0,
+    "mass_scale": 1.549516154556354,
+    "friction_scale": 1.021717691438696,
+    "act_noise": 0.0,
+    "act_scale": 1.0,
+    "act_delay": 0,
+    "obs_latency": 0,
+    "ev_mag": 0.03816678501884116,
+    "ev_time": 0.485643487450089,
+    "ev_angle": 5.590627751390771
+   },
+   "u": [
+    0.7790513653743927,
+    0.22738965996566374,
+    0.9536956282980775,
+    0.7148884444727945,
+    0.04411335932765881,
+    0.45601177272067894,
+    0.8671466540152016,
+    0.5203222172777497,
+    0.5513921151140979,
+    0.615606861647555,
+    0.779305824839574,
+    0.145893650058182,
+    0.5757577319430489,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.524758077278177,
+    0.6014314095322467,
+    0.0,
+    0.44444444444444436,
+    0.125,
+    0.1,
+    0.4770848127355145,
+    0.7458744165557534,
+    0.8898022841621472
+   ],
+   "active_groups": [
+    "perception",
+    "language",
+    "dynamics",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "perception",
+    "language"
+   ],
+   "cause_kind": "overdetermined",
+   "manifestation": "wrong_object",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": false,
+    "ejected": false,
+    "post_event": true,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "DS",
+   "matched_rules": [
+    "DS",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 3,
+    "init": 20,
+    "seed": 201000172,
+    "info": {
+     "task": 3,
+     "init": 20,
+     "seed": 201000172,
+     "prompt": "put the cream cheese in the bwol",
+     "target": "cream_cheese_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 6,
+     "goal_xy": [
+      -0.080638999006016,
+      0.0024858742123232214
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t3_i20_s201000172_2cb08a63_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  },
+  {
+   "id": "5ce0e8fa00",
+   "task": "put the bowl on the stove",
+   "scenario": {
+    "light_scale": 1.0,
+    "light_dx": 0.0,
+    "cam_dx": 0.0,
+    "cam_dy": 0.0,
+    "cam_dz": 0.0,
+    "cam_pan_deg": 0.0,
+    "cam_tilt_deg": 0.0,
+    "fovy_delta": 0.0,
+    "obj_tint": 0.0,
+    "table_tint": 0.0,
+    "img_noise": 0.0,
+    "paraphrase": 4,
+    "typo_rate": 0.06768725077262298,
+    "tgt_dx": 0.004165571865151534,
+    "tgt_dy": 0.03472425573047581,
+    "tgt_yaw": -0.44970264936062654,
+    "distractor_shift": 0.02914404880971672,
+    "mass_scale": 2.011888406708529,
+    "friction_scale": 1.22340290151113,
+    "act_noise": 0.018226323626240687,
+    "act_scale": 0.8537794858851734,
+    "act_delay": 2,
+    "obs_latency": 4,
+    "ev_mag": 0.06914371723681428,
+    "ev_time": 0.1603614121611152,
+    "ev_angle": 3.8825705909606993
+   },
+   "u": [
+    0.7368421052631579,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.7029736833682091,
+    0.45124833848415324,
+    0.5520696483143942,
+    0.9340531966309477,
+    0.1252477921994779,
+    0.728601220242918,
+    0.7559442033542645,
+    0.7695024179259418,
+    0.12150882417493791,
+    0.11950996863371854,
+    0.5913910764325553,
+    0.9773323696610283,
+    0.8642964654601785,
+    0.02302536035803382,
+    0.6179485263346648
+   ],
+   "active_groups": [
+    "language",
+    "scene",
+    "dynamics",
+    "actuation",
+    "timing",
+    "interaction"
+   ],
+   "repro": {
+    "runs": 4,
+    "failures": 4
+   },
+   "cause": [
+    "scene"
+   ],
+   "cause_kind": "single",
+   "manifestation": "missed_grasp",
+   "flags": {
+    "oscillation": false,
+    "stalled": false,
+    "stall_after_progress": false,
+    "progress_regress": true,
+    "ejected": false,
+    "post_event": false,
+    "early_close": true,
+    "drop_from_height": false
+   },
+   "family": "DS",
+   "matched_rules": [
+    "DS",
+    "LSM"
+   ],
+   "evidence": "E2",
+   "severity": "task_failure",
+   "exemplar": {
+    "task": 0,
+    "init": 12,
+    "seed": 201000258,
+    "info": {
+     "task": 0,
+     "init": 12,
+     "seed": 201000258,
+     "prompt": "put the bowl on the stove carefully",
+     "target": "akita_black_bowl_1",
+     "suite": "libero_goal",
+     "rss_mb": -1.0,
+     "n_envs": 3,
+     "policy_noise_seeded": true,
+     "port": 8101,
+     "suite_task_id": 1,
+     "goal_xy": [
+      -0.4055643904945191,
+      0.21760967981120857
+     ],
+     "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f4_rnd_s201/videos/t0_i12_s201000258_5ee0bc88_fail.mp4"
+    }
+   },
+   "hardware": {},
+   "rules_version": "v1"
+  }
+ ]
+}

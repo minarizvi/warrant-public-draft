@@ -1,0 +1,59 @@
+[
+ {
+  "key": [
+   "shadow",
+   "T_STILL",
+   0,
+   15
+  ],
+  "steps": true,
+  "hits": true,
+  "haz": true,
+  "haz_x": true,
+  "ds": true,
+  "track": true,
+  "path_diff_m": 0.0,
+  "wall_s": [
+   6683.7,
+   1382.7
+  ]
+ },
+ {
+  "key": [
+   "shadow",
+   "T_STILL",
+   0,
+   14
+  ],
+  "steps": true,
+  "hits": true,
+  "haz": true,
+  "haz_x": true,
+  "ds": true,
+  "track": true,
+  "path_diff_m": 0.0,
+  "wall_s": [
+   6683.8,
+   1386.6
+  ]
+ },
+ {
+  "key": [
+   "shadow",
+   "T_STILL",
+   0,
+   13
+  ],
+  "steps": true,
+  "hits": true,
+  "haz": true,
+  "haz_x": true,
+  "ds": true,
+  "track": true,
+  "path_diff_m": 0.0,
+  "wall_s": [
+   6684.0,
+   1390.1
+  ]
+ }
+]

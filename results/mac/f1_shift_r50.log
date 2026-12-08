@@ -1,0 +1,10 @@
+cmd0_obs1 {'n': 72, 'flips': 5, 'success': 0.764, 'median_shift': 0.0, 'median_resid_mm_both_ok': 6.9, 'p90_resid_mm_both_ok': 10.0}
+cmd0_obs2 {'n': 72, 'flips': 3, 'success': 0.792, 'median_shift': 1.0, 'median_resid_mm_both_ok': 12.6, 'p90_resid_mm_both_ok': 17.1}
+cmd0_obs3 {'n': 72, 'flips': 4, 'success': 0.778, 'median_shift': 1.0, 'median_resid_mm_both_ok': 18.5, 'p90_resid_mm_both_ok': 24.0}
+cmd0_obs4 {'n': 72, 'flips': 6, 'success': 0.722, 'median_shift': 1.5, 'median_resid_mm_both_ok': 22.2, 'p90_resid_mm_both_ok': 29.7}
+cmd1_obs0 {'n': 72, 'flips': 5, 'success': 0.764, 'median_shift': 1.0, 'median_resid_mm_both_ok': 7.3, 'p90_resid_mm_both_ok': 10.9}
+cmd1_obs1 {'n': 72, 'flips': 7, 'success': 0.764, 'median_shift': 2.0, 'median_resid_mm_both_ok': 12.2, 'p90_resid_mm_both_ok': 17.8}
+cmd2_obs0 {'n': 72, 'flips': 4, 'success': 0.778, 'median_shift': 3.0, 'median_resid_mm_both_ok': 12.7, 'p90_resid_mm_both_ok': 17.6}
+cmd2_obs2 {'n': 72, 'flips': 7, 'success': 0.736, 'median_shift': 4.0, 'median_resid_mm_both_ok': 22.5, 'p90_resid_mm_both_ok': 31.5}
+cmd3_obs0 {'n': 72, 'flips': 5, 'success': 0.764, 'median_shift': 4.0, 'median_resid_mm_both_ok': 18.3, 'p90_resid_mm_both_ok': 22.3}
+cmd3_obs3 {'n': 72, 'flips': 8, 'success': 0.694, 'median_shift': 5.0, 'median_resid_mm_both_ok': 29.8, 'p90_resid_mm_both_ok': 41.7}

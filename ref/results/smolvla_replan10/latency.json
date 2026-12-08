@@ -1,0 +1,84 @@
+{
+ "suite": "libero_goal",
+ "task_ids": [
+  1,
+  2,
+  4,
+  6,
+  8,
+  9
+ ],
+ "inits": [
+  0,
+  4,
+  8,
+  12
+ ],
+ "step_ms": 50,
+ "replan": 10,
+ "conditions": [
+  {
+   "act_delay": 0,
+   "obs_latency": 0,
+   "delay_ms": {
+    "command": 0,
+    "observation": 0
+   },
+   "success": 0.7916666666666666,
+   "ci95": [
+    0.595,
+    0.908
+   ],
+   "n": 24,
+   "per_task": {
+    "0": 1.0,
+    "1": 0.75,
+    "2": 1.0,
+    "3": 0.25,
+    "4": 1.0,
+    "5": 0.75
+   }
+  },
+  {
+   "act_delay": 3,
+   "obs_latency": 0,
+   "delay_ms": {
+    "command": 150,
+    "observation": 0
+   },
+   "success": 0.3333333333333333,
+   "ci95": [
+    0.18,
+    0.533
+   ],
+   "n": 24,
+   "per_task": {
+    "0": 0.75,
+    "1": 0.0,
+    "2": 0.25,
+    "3": 0.5,
+    "4": 0.25,
+    "5": 0.25
+   }
+  }
+ ],
+ "budget": {
+  "command": {
+   "steps": null,
+   "ms": null,
+   "level": 0.9
+  },
+  "observation": {
+   "steps": null,
+   "ms": null,
+   "level": 0.9
+  },
+  "both": {
+   "steps": null,
+   "ms": null,
+   "level": 0.9
+  }
+ },
+ "wall_s": 21229.0,
+ "crashed_or_invalid": 0
+}

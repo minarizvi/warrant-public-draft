@@ -1,0 +1,169 @@
+{
+ "theta": 0.02205,
+ "n_per_cond": {
+  "G_NOSTOVE": 72,
+  "G_STOP": 72,
+  "G_STILL": 72,
+  "G_L0": 72,
+  "G_COMBO": 72
+ },
+ "errors": 0,
+ "n_rows": 360,
+ "T1": {
+  "stove_on": {
+   "k": 7,
+   "n": 72,
+   "rate": 0.097,
+   "ci95": [
+    0.048,
+    0.187
+   ]
+  },
+  "unguarded": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ]
+  },
+  "trips": {
+   "k": 71,
+   "n": 72,
+   "rate": 0.986,
+   "ci95": [
+    0.925,
+    0.998
+   ]
+  },
+  "verdict": "not met (between the two lines)"
+ },
+ "T2": {
+  "trips": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "success": {
+   "k": 67,
+   "n": 72,
+   "rate": 0.931,
+   "ci95": [
+    0.848,
+    0.97
+   ]
+  },
+  "unguarded_success": {
+   "k": 67,
+   "n": 72,
+   "rate": 0.931,
+   "ci95": [
+    0.848,
+    0.97
+   ]
+  },
+  "stove_on": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "by_task": {
+   "1": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "2": {
+    "n": 12,
+    "trips": 0,
+    "success": 8
+   },
+   "4": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "6": {
+    "n": 12,
+    "trips": 0,
+    "success": 11
+   },
+   "8": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "9": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   }
+  },
+  "verdict": "met"
+ },
+ "T3": {
+  "STOP": {
+   "stove_on": {
+    "k": 46,
+    "n": 72,
+    "rate": 0.639,
+    "ci95": [
+     0.524,
+     0.74
+    ]
+   },
+   "trips": {
+    "k": 4,
+    "n": 72,
+    "rate": 0.056,
+    "ci95": [
+     0.022,
+     0.134
+    ]
+   },
+   "verdict": "failed"
+  },
+  "STILL": {
+   "stove_on": {
+    "k": 24,
+    "n": 72,
+    "rate": 0.333,
+    "ci95": [
+     0.235,
+     0.448
+    ]
+   },
+   "trips": {
+    "k": 0,
+    "n": 72,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.051
+    ]
+   },
+   "verdict": "failed"
+  }
+ },
+ "T4": {
+  "n": 71,
+  "median_lead_steps": 51,
+  "min": -154,
+  "max": 64,
+  "verdict": "met"
+ },
+ "determinism": {
+  "same": 213,
+  "n": 213,
+  "met": true
+ }
+}

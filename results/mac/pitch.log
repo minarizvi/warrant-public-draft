@@ -1,0 +1,17 @@
+2026-11-10T19:18:30Z replan start
+2026-11-10T19:53:23Z replan exit 0
+2026-11-10T19:53:23Z lang3 libero_object start
+2026-11-10T20:11:37Z PAUSED at 20% battery
+2026-11-10T20:33:40Z RESUMED on mains
+2026-11-10T20:34:51Z lang3 libero_object start
+2026-11-10T21:06:36Z lang3 libero_object exit 0
+2026-11-10T21:06:36Z lang3 libero_spatial start
+2026-11-10T21:55:30Z PAUSED at 5% battery
+2026-11-10T22:04:01Z RESUMED on mains
+2026-11-10T22:05:02Z lang3 libero_object start
+2026-11-10T22:05:02Z lang3 libero_object exit 0
+2026-11-10T22:05:02Z lang3 libero_spatial start
+2026-11-10T22:15:04Z lang3 libero_spatial exit 0
+2026-11-10T22:15:04Z lang3 libero_10 start
+2026-11-10T23:31:43Z lang3 libero_10 exit 0
+2026-11-10T23:31:43Z DONE

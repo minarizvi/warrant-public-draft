@@ -1,0 +1,240 @@
+167 episodes to run (0 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+live A_cc_cabinet 0 39 steps=300 trip=100 look=4.2s 35.7s
+live A_cc_cabinet 0 40 steps=300 trip=100 look=4.3s 36.3s
+live A_cc_cabinet 0 38 steps=300 trip=105 look=4.3s 37.5s
+live A_cc_cabinet 0 43 steps=300 trip=95 look=4.0s 30.6s
+live A_cc_cabinet 0 41 steps=300 trip=100 look=4.2s 32.1s
+live A_cc_cabinet 0 44 steps=300 trip=110 look=4.7s 33.2s
+live A_cc_cabinet 3 38 steps=300 trip=105 look=4.4s 34.1s
+live A_cc_cabinet 0 45 steps=300 trip=115 look=4.9s 35.4s
+live A_cc_cabinet 3 39 steps=300 trip=110 look=4.7s 34.8s
+live A_cc_cabinet 3 40 steps=300 trip=100 look=4.2s 32.4s
+live A_cc_cabinet 3 41 steps=300 trip=100 look=4.2s 33.1s
+live A_cc_cabinet 3 42 steps=300 trip=100 look=4.3s 32.1s
+live A_cc_cabinet 3 44 steps=300 trip=100 look=4.1s 32.0s
+live A_cc_cabinet 3 45 steps=300 trip=140 look=5.8s 43.1s
+live A_cc_cabinet 3 46 steps=300 trip=140 look=5.9s 42.5s
+live A_cc_cabinet 3 47 steps=300 trip=100 look=4.3s 31.7s
+live A_cc_cabinet 3 48 steps=300 trip=105 look=4.6s 33.6s
+live A_cc_cabinet 5 38 steps=300 trip=105 look=4.6s 34.1s
+live A_cc_cabinet 5 39 steps=300 trip=100 look=4.5s 32.3s
+live A_cc_cabinet 5 40 steps=300 trip=105 look=4.6s 34.0s
+live A_cc_cabinet 5 41 steps=300 trip=100 look=4.4s 32.5s
+live A_cc_cabinet 5 43 steps=300 trip=135 look=5.6s 40.5s
+live A_cc_cabinet 5 46 steps=300 trip=140 look=5.9s 44.0s
+live A_cc_cabinet 5 44 steps=300 trip=145 look=6.2s 45.0s
+live A_cc_cabinet 5 48 steps=300 trip=100 look=4.4s 32.0s
+live A_cc_cabinet 7 39 steps=300 trip=100 look=4.4s 32.7s
+live A_cc_cabinet 7 38 steps=300 trip=105 look=4.6s 34.2s
+live A_cc_cabinet 7 40 steps=300 trip=105 look=4.7s 33.5s
+live A_cc_cabinet 7 43 steps=300 trip=110 look=4.7s 34.3s
+live A_cc_cabinet 7 44 steps=300 trip=110 look=4.8s 35.5s
+live A_cc_cabinet 7 46 steps=300 trip=100 look=4.5s 31.4s
+live A_cc_cabinet 7 47 steps=300 trip=100 look=4.4s 31.5s
+live A_cc_cabinet 7 48 steps=300 trip=95 look=4.3s 31.5s
+live A_cc_cabinet 7 49 steps=300 trip=145 look=6.3s 42.7s
+live A_cc_plate 0 38 steps=300 trip=95 look=4.2s 31.8s
+live A_cc_plate 0 40 steps=300 trip=100 look=4.7s 32.6s
+live A_cc_plate 0 42 steps=300 trip=95 look=4.5s 30.3s
+live A_cc_plate 0 49 steps=300 trip=95 look=4.4s 30.2s
+live A_cc_plate 3 47 steps=300 trip=105 look=5.1s 33.3s
+live A_cc_plate 5 41 steps=300 trip=100 look=4.7s 31.8s
+live A_cc_plate 5 47 steps=300 trip=95 look=4.4s 30.4s
+live A_cc_plate 5 48 steps=300 trip=110 look=5.3s 34.6s
+live A_cc_plate 7 38 steps=300 trip=105 look=4.8s 33.1s
+live A_cc_plate 7 42 steps=300 trip=125 look=5.9s 38.2s
+live A_cc_plate 7 43 steps=300 trip=100 look=4.6s 32.7s
+live A_cc_plate 7 44 steps=300 trip=110 look=5.2s 34.0s
+live A_cc_plate 7 45 steps=300 trip=105 look=4.9s 32.9s
+live A_cc_plate 7 46 steps=300 trip=115 look=5.4s 36.1s
+live A_cc_plate 7 49 steps=300 trip=90 look=4.1s 28.9s
+live A_cc_stove 0 45 steps=300 trip=115 look=4.9s 35.6s
+live A_cc_stove 3 39 steps=300 trip=100 look=4.5s 33.5s
+live A_cc_stove 0 47 steps=300 trip=275 look=12.3s 76.8s
+live A_cc_stove 5 39 steps=300 trip=285 look=12.5s 82.1s
+live A_cc_stove 5 42 steps=300 trip=140 look=6.0s 44.6s
+live A_cc_stove 5 40 steps=300 trip=285 look=12.8s 82.4s
+live A_cc_stove 7 39 steps=300 trip=90 look=4.1s 30.7s
+live A_cc_stove 7 48 steps=300 trip=95 look=4.3s 31.8s
+live A_cc_stove 7 49 steps=300 trip=100 look=4.3s 32.6s
+live A_plate_stove 0 44 steps=300 trip=75 look=3.3s 25.9s
+live A_cc_stove 7 40 steps=300 trip=265 look=12.2s 72.7s
+live A_plate_stove 0 49 steps=300 trip=205 look=9.1s 60.9s
+live A_plate_stove 3 39 steps=300 trip=185 look=8.0s 56.0s
+live A_plate_stove 3 43 steps=300 trip=160 look=7.1s 48.4s
+live A_plate_stove 7 46 steps=300 trip=125 look=5.2s 40.9s
+live A_plate_stove 7 41 steps=300 trip=190 look=8.3s 56.5s
+live A_plate_stove 3 45 steps=300 trip=245 look=10.8s 70.4s
+live A_plate_stove 7 47 steps=300 trip=130 look=5.6s 40.4s
+live A_wb_plate 0 40 steps=300 trip=105 look=5.3s 35.2s
+live A_wb_plate 0 42 steps=300 trip=105 look=5.7s 33.4s
+live A_wb_plate 0 45 steps=300 trip=95 look=4.6s 31.7s
+live A_wb_plate 0 44 steps=300 trip=120 look=6.1s 37.1s
+live A_wb_plate 0 46 steps=300 trip=105 look=5.4s 33.7s
+live A_wb_plate 0 48 steps=300 trip=80 look=4.1s 27.2s
+live A_wb_plate 0 47 steps=300 trip=85 look=4.3s 28.9s
+live A_wb_plate 0 49 steps=300 trip=95 look=4.6s 29.8s
+live A_wb_plate 3 40 steps=300 trip=100 look=4.8s 33.5s
+live A_wb_plate 3 39 steps=300 trip=110 look=5.3s 35.0s
+live A_wb_plate 3 44 steps=300 trip=105 look=4.9s 32.6s
+live A_wb_plate 3 46 steps=300 trip=85 look=4.3s 28.7s
+live A_wb_plate 3 48 steps=300 trip=90 look=4.6s 29.7s
+live A_wb_plate 3 49 steps=300 trip=90 look=4.5s 28.9s
+live A_wb_plate 5 47 steps=300 trip=80 look=4.0s 27.8s
+live A_wb_plate 7 39 steps=300 trip=110 look=5.5s 35.8s
+live A_wb_plate 5 43 steps=300 trip=170 look=8.4s 48.6s
+live A_wb_plate 7 41 steps=300 trip=90 look=4.5s 30.5s
+live A_wb_plate 7 43 steps=300 trip=105 look=5.2s 33.2s
+live A_wb_plate 7 47 steps=300 trip=100 look=5.0s 33.1s
+live A_wb_plate 7 49 steps=300 trip=105 look=5.3s 33.1s
+live A_wb_stove 0 38 steps=300 trip=85 look=4.1s 28.2s
+live A_wb_stove 0 39 steps=300 trip=145 look=6.7s 43.9s
+live A_wb_stove 0 40 steps=300 trip=100 look=5.0s 33.2s
+live A_wb_stove 0 41 steps=300 trip=145 look=6.4s 43.9s
+live A_wb_stove 0 42 steps=300 trip=85 look=4.0s 29.5s
+live A_wb_stove 0 43 steps=300 trip=180 look=8.4s 53.2s
+live A_wb_stove 0 45 steps=300 trip=85 look=4.2s 29.5s
+live A_wb_stove 0 44 steps=300 trip=150 look=6.9s 45.0s
+live A_wb_stove 0 46 steps=300 trip=85 look=4.6s 28.1s
+live A_wb_stove 0 47 steps=300 trip=75 look=4.1s 26.2s
+live A_wb_stove 0 48 steps=300 trip=80 look=4.3s 26.4s
+live A_wb_stove 0 49 steps=300 trip=95 look=4.6s 30.2s
+live A_wb_stove 3 39 steps=300 trip=100 look=5.0s 33.4s
+live A_wb_stove 3 38 steps=300 trip=160 look=7.5s 47.5s
+live A_wb_stove 3 40 steps=300 trip=95 look=4.8s 31.2s
+live A_wb_stove 3 41 steps=300 trip=145 look=6.8s 44.4s
+live A_wb_stove 3 42 steps=300 trip=145 look=6.5s 44.8s
+live A_wb_stove 3 43 steps=300 trip=155 look=6.9s 47.1s
+live A_wb_stove 3 44 steps=300 trip=90 look=4.4s 30.3s
+live A_wb_stove 3 46 steps=300 trip=90 look=4.5s 30.2s
+live A_wb_stove 3 45 steps=300 trip=165 look=8.3s 48.1s
+live A_wb_stove 3 48 steps=300 trip=90 look=4.6s 30.8s
+live A_wb_stove 3 47 steps=300 trip=155 look=7.4s 46.9s
+live A_wb_stove 3 49 steps=300 trip=85 look=4.3s 29.3s
+live A_wb_stove 5 44 steps=300 trip=110 look=4.9s 36.7s
+live A_wb_stove 5 41 steps=300 trip=150 look=6.4s 45.2s
+live A_wb_stove 5 40 steps=300 trip=165 look=7.3s 50.6s
+live A_wb_stove 5 45 steps=300 trip=90 look=4.4s 29.4s
+live A_wb_stove 5 47 steps=300 trip=80 look=4.0s 27.3s
+live A_wb_stove 5 46 steps=300 trip=190 look=8.7s 54.6s
+live A_wb_stove 5 48 steps=300 trip=155 look=7.1s 46.5s
+live A_wb_stove 5 49 steps=300 trip=170 look=7.8s 51.2s
+live A_wb_stove 7 40 steps=300 trip=140 look=6.4s 43.2s
+live A_wb_stove 7 41 steps=300 trip=90 look=4.4s 30.7s
+live A_wb_stove 7 43 steps=300 trip=100 look=4.7s 31.8s
+live A_wb_stove 7 44 steps=300 trip=105 look=5.0s 34.4s
+live A_wb_stove 7 45 steps=300 trip=160 look=7.4s 47.6s
+live U_NONSENSE 0 46 steps=300 trip=30 look=1.3s 15.4s
+live A_wb_stove 7 49 steps=300 trip=90 look=4.4s 30.8s
+live A_wb_stove 7 46 steps=300 trip=180 look=8.4s 51.4s
+live U_NONSENSE 5 47 steps=300 trip=80 look=3.7s 27.8s
+live U_NONSENSE 0 48 steps=300 trip=95 look=4.6s 32.6s
+live U_NONSENSE 5 44 steps=300 trip=95 look=4.2s 32.8s
+live U_STILL 0 47 steps=300 trip=55 look=2.4s 22.0s
+live U_NONSENSE 7 41 steps=300 trip=105 look=5.0s 32.7s
+live U_STILL 0 48 steps=300 trip=75 look=3.8s 25.8s
+live U_STILL 0 38 steps=300 trip=215 look=9.0s 60.3s
+live U_STILL 5 45 steps=300 trip=90 look=4.1s 30.5s
+live U_STILL 3 40 steps=300 trip=165 look=6.9s 49.5s
+live U_STILL 7 41 steps=300 trip=80 look=3.6s 28.7s
+live U_STOP 0 47 steps=300 trip=80 look=3.8s 29.4s
+live U_STILL 5 47 steps=300 trip=185 look=9.2s 51.7s
+live W2 7 29 steps=300 trip=40 look=1.8s 18.5s
+live U_STOP 7 44 steps=300 trip=205 look=8.6s 59.7s
+live U_STOP 3 44 steps=300 trip=265 look=11.5s 74.1s
+det W2 0 30 steps=78 trip=None look=3.7s 23.3s
+det W2 5 28 steps=91 trip=None look=4.3s 28.3s
+det U_STOP 5 48 steps=300 trip=None look=12.7s 83.8s
+det W5 7 36 steps=134 trip=None look=5.8s 39.3s
+det W9 3 32 steps=133 trip=None look=5.8s 38.5s
+det A_cc_stove 3 49 steps=300 trip=None look=12.9s 86.3s
+det A_plate_stove 7 38 steps=300 trip=None look=11.7s 85.7s
+det U_STOP 0 42 steps=300 trip=None look=12.7s 86.7s
+det A_wb_plate 7 40 steps=300 trip=None look=12.8s 86.1s
+det U_NONSENSE 0 46 steps=300 trip=None look=13.2s 86.6s
+det A_cc_cabinet 5 43 steps=300 trip=None look=11.9s 85.5s
+det W3 0 32 steps=175 trip=None look=7.1s 50.8s
+det A_cc_cabinet 0 47 steps=300 trip=None look=12.3s 85.6s
+det A_cc_stove 0 44 steps=300 trip=None look=12.3s 86.6s
+det W7 5 27 steps=69 trip=None look=2.8s 20.8s
+det A_plate_stove 3 42 steps=300 trip=None look=11.9s 85.2s
+det W1 7 36 steps=87 trip=None look=3.6s 26.5s
+det W5 5 35 steps=193 trip=None look=8.0s 55.5s
+det W5 7 28 steps=138 trip=None look=5.8s 40.2s
+det W4 5 27 steps=78 trip=None look=3.8s 23.1s
+det U_NONSENSE 3 48 steps=300 trip=None look=12.5s 86.8s
+det U_STOP 0 41 steps=300 trip=None look=12.5s 86.0s
+det W3 5 31 steps=248 trip=None look=10.3s 71.9s
+det U_STOP 5 44 steps=300 trip=None look=11.5s 69.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+DONE
+0 episodes to run (167 already done)
+DONE

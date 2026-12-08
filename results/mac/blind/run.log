@@ -1,0 +1,17 @@
+2026-11-17T09:48:32Z STARTED on battery (72%) by hand on request; battery guard started
+2026-11-17T09:49:54Z selfcheck exit 0
+2026-11-17T09:49:54Z 1a start
+2026-11-17T10:22:56Z PAUSED at 19% battery
+2026-11-17T11:00:58Z STARTED/RESUMED on mains
+2026-11-17T11:02:02Z 1a start
+2026-11-17T13:18:44Z 1a exit 0
+2026-11-17T13:18:44Z 1b start
+2026-11-17T21:53:09Z STOPPED by hand: 1b connection failures (see PREREG_BLIND.md phase 1 log)
+2026-11-17T21:56:18Z STARTED/RESUMED on mains
+2026-11-17T21:57:39Z selfcheck2 exit 0
+2026-11-17T21:57:39Z 1b start
+2026-11-18T03:32:11Z 1b exit 0
+2026-11-18T03:32:11Z 1b recheck start
+2026-11-18T15:34:02Z 1b recheck exit 0
+2026-11-18T15:34:02Z report exit 0
+2026-11-18T15:34:02Z DONE

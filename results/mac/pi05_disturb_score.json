@@ -1,0 +1,75 @@
+{
+ "pooled_r5": {
+  "n": 144,
+  "applied": 85,
+  "nominal_success": 0.931,
+  "recovered": [
+   57,
+   77
+  ],
+  "recovered_rate": 0.74,
+  "ci95": [
+   0.633,
+   0.825
+  ],
+  "div_step_median": 21.0,
+  "rms_mm_median": 0.14260694205268942
+ },
+ "pooled_r50": {
+  "n": 144,
+  "applied": 85,
+  "nominal_success": 0.972,
+  "recovered": [
+   65,
+   82
+  ],
+  "recovered_rate": 0.793,
+  "ci95": [
+   0.693,
+   0.866
+  ],
+  "div_step_median": 23.0,
+  "rms_mm_median": 33.66412270402291
+ },
+ "errors": {
+  "5": 0,
+  "50": 0
+ },
+ "E1": {
+  "recovered": [
+   57,
+   77
+  ],
+  "rate": 0.74,
+  "ci95": [
+   0.633,
+   0.825
+  ],
+  "met": true,
+  "killed": false
+ },
+ "E2": {
+  "r5": [
+   57,
+   77
+  ],
+  "r50": [
+   65,
+   82
+  ],
+  "diff_points": -5.2,
+  "fewer_scenes": -8,
+  "met": false
+ },
+ "E3": {
+  "r50_div_median": 23.0,
+  "r5_div_median": 21.0,
+  "met": false
+ },
+ "F2_Mac": {
+  "smolvla_mac_r50": 0.138,
+  "pi05_mac_r5": 0.74,
+  "diff_points": 60.2,
+  "met": true
+ }
+}

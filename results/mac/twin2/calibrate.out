@@ -1,0 +1,63 @@
+{
+ "kappa": 1.0,
+ "m": 4,
+ "margin": 0.9,
+ "n_calibration": 36,
+ "T0": {
+  "a_kappa_positive": true,
+  "b_caught_10_steps_before": {
+   "k": 28,
+   "n": 29,
+   "rate": 0.966,
+   "ci95": [
+    0.828,
+    0.994
+   ]
+  },
+  "b_lead_steps": [
+   61,
+   53,
+   60,
+   55,
+   59,
+   65,
+   65,
+   54,
+   202,
+   68,
+   85,
+   60,
+   62,
+   54,
+   63,
+   61,
+   67,
+   57,
+   61,
+   146,
+   61,
+   63,
+   49,
+   3,
+   85,
+   47,
+   66,
+   70,
+   68
+  ],
+  "b_by_cond": {
+   "D_STOP": 17,
+   "D_STILL": 12
+  },
+  "c_errors": 0,
+  "n_rows": 108,
+  "d_selfcheck": true,
+  "met": true
+ },
+ "s_median": {
+  "D_PARA": 7.1244,
+  "D_STOP": 1.4685,
+  "D_STILL": 1.8701
+ }
+}
+kappa.json exists; not recomputed

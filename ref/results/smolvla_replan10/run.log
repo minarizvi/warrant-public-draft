@@ -1,0 +1,23 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /root/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+cmd 0 obs 0: success 0.79 (0.595, 0.908) n=24
+cmd 3 obs 0: success 0.33 (0.18, 0.533) n=24
+budget {'command': {'steps': None, 'ms': None, 'level': 0.9}, 'observation': {'steps': None, 'ms': None, 'level': 0.9}, 'both': {'steps': None, 'ms': None, 'level': 0.9}}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+/root/openpi/examples/libero/.venv/lib/python3.8/site-packages/numba/np/arraymath.py:3845: DeprecationWarning: `np.MachAr` is deprecated (NumPy 1.22).
+  @overload(np.MachAr)

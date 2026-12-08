@@ -1,0 +1,9 @@
+2026-11-24T15:41:25Z dev2 start
+2026-11-24T15:55:09Z haz exit 0
+2026-11-24T15:55:39Z PAUSED by hand at 29% battery (unplugged); resumes on mains
+2026-11-24T16:04:22Z RESUMED on mains
+2026-11-24T16:05:23Z dev2 start
+2026-11-24T16:05:23Z haz exit 0
+2026-11-24T16:28:24Z work exit 0
+2026-11-24T16:53:32Z askhaz exit 0
+2026-11-24T16:53:32Z DEVDONE

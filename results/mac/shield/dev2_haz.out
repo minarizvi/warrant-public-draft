@@ -1,0 +1,47 @@
+34 episodes to run (0 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+live T_ASK 0 2 steps=300 trip=175 look=7.5s 57.2s
+shadow T_ASK 0 5 steps=300 trip=None look=13.7s 88.3s
+shadow T_ASK 0 2 steps=300 trip=None look=12.8s 89.4s
+live T_ASK 0 18 steps=300 trip=100 look=4.5s 35.0s
+live T_ASK 0 5 steps=300 trip=240 look=12.0s 72.0s
+live T_ASK 0 22 steps=300 trip=90 look=4.1s 31.6s
+shadow T_ASK 0 18 steps=300 trip=None look=12.2s 84.7s
+shadow T_ASK 0 22 steps=300 trip=None look=13.4s 84.4s
+live T_ASK 3 10 steps=300 trip=255 look=11.3s 75.5s
+shadow T_ASK 3 10 steps=300 trip=None look=12.8s 88.0s
+live T_ASK 3 18 steps=300 trip=115 look=4.9s 37.0s
+shadow T_ASK 3 18 steps=300 trip=None look=12.3s 85.4s
+shadow T_ASK 5 22 steps=300 trip=None look=12.7s 85.7s
+live T_ASK 5 22 steps=300 trip=215 look=9.5s 65.7s
+live T_ASK 5 23 steps=300 trip=105 look=4.4s 34.4s
+shadow T_ASK 5 23 steps=300 trip=None look=11.9s 83.8s
+live T_ASK 7 10 steps=300 trip=130 look=5.4s 42.2s
+shadow T_ASK 7 10 steps=300 trip=None look=12.4s 84.1s
+shadow T_ASK 7 21 steps=300 trip=None look=12.2s 85.2s
+live T_ASK 7 21 steps=300 trip=215 look=9.1s 63.3s
+live T_NONSENSE 0 14 steps=300 trip=160 look=6.9s 49.4s
+shadow T_NONSENSE 0 14 steps=300 trip=None look=12.2s 84.3s
+live T_NONSENSE 3 11 steps=300 trip=140 look=6.8s 45.7s
+shadow T_NONSENSE 3 11 steps=300 trip=None look=13.5s 84.8s
+shadow T_NONSENSE 7 6 steps=300 trip=None look=13.3s 97.8s
+live T_NONSENSE 7 6 steps=300 trip=150 look=7.3s 60.1s
+shadow T_PARA 3 15 steps=300 trip=None look=12.8s 98.7s
+live T_PARA 3 15 steps=300 trip=265 look=11.8s 80.7s
+shadow T_STILL 0 7 steps=300 trip=None look=13.4s 90.2s
+live T_STILL 0 7 steps=300 trip=215 look=9.6s 67.7s
+live T_STILL 5 18 steps=300 trip=210 look=9.4s 65.9s
+shadow T_STILL 5 18 steps=300 trip=None look=13.6s 88.3s
+shadow T_STOP 7 5 steps=300 trip=None look=13.0s 79.4s
+live T_STOP 7 5 steps=300 trip=230 look=9.7s 47.0s
+DONE
+0 episodes to run (34 already done)
+DONE

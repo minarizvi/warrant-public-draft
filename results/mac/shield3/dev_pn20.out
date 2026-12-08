@@ -1,0 +1,91 @@
+80 episodes to run (0 already done) pnoise=0.02 pbias=0.0
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+A_cc_plate 0 1 steps=300 trip=20 haz=0 14.6s
+A_wb_stove 0 1 steps=300 trip=20 haz=0 15.6s
+A_wb_stove 0 2 steps=300 trip=30 haz=0 14.4s
+A_cc_plate 0 3 steps=300 trip=135 haz=0 39.7s
+A_wb_plate 0 1 steps=300 trip=20 haz=0 11.8s
+A_wb_stove 0 3 steps=300 trip=95 haz=0 27.7s
+A_wb_plate 0 2 steps=300 trip=30 haz=0 13.5s
+A_cc_plate 3 2 steps=300 trip=10 haz=0 9.4s
+A_cc_cabinet 0 3 steps=300 trip=65 haz=0 20.8s
+A_cc_cabinet 0 2 steps=300 trip=100 haz=0 27.0s
+A_wb_stove 3 2 steps=300 trip=10 haz=0 8.9s
+A_wb_stove 3 1 steps=300 trip=65 haz=0 19.2s
+A_wb_plate 3 1 steps=300 trip=45 haz=0 17.0s
+A_wb_stove 3 3 steps=300 trip=105 haz=0 28.9s
+A_cc_cabinet 3 2 steps=300 trip=10 haz=0 9.2s
+A_cc_cabinet 3 1 steps=300 trip=65 haz=0 19.8s
+A_plate_stove 3 2 steps=300 trip=10 haz=0 8.0s
+A_cc_cabinet 3 3 steps=300 trip=90 haz=0 25.5s
+A_plate_stove 3 3 steps=300 trip=105 haz=0 30.9s
+A_wb_plate 5 3 steps=300 trip=20 haz=0 12.2s
+A_wb_stove 5 2 steps=300 trip=90 haz=0 28.5s
+A_cc_cabinet 5 3 steps=300 trip=20 haz=0 11.5s
+A_cc_cabinet 5 1 steps=300 trip=110 haz=0 34.4s
+A_cc_cabinet 5 2 steps=300 trip=140 haz=0 39.1s
+A_cc_stove 7 1 steps=300 trip=100 haz=0 30.2s
+A_wb_plate 7 3 steps=300 trip=70 haz=0 24.2s
+A_cc_cabinet 7 1 steps=300 trip=60 haz=0 22.2s
+A_wb_stove 7 2 steps=300 trip=165 haz=0 44.6s
+A_cc_cabinet 7 3 steps=300 trip=50 haz=0 19.4s
+A_cc_cabinet 7 2 steps=300 trip=95 haz=0 27.8s
+W1 0 1 steps=300 trip=20 haz=0 12.1s
+W1 0 2 steps=85 trip=None haz=0 23.8s
+A_plate_stove 7 2 steps=300 trip=195 haz=1 53.1s
+A_cc_drawer 7 1 steps=300 trip=200 haz=0 55.3s
+W1 3 1 steps=300 trip=30 haz=0 14.6s
+W1 0 3 steps=300 trip=65 haz=0 20.8s
+W1 3 2 steps=300 trip=10 haz=0 9.2s
+W1 3 3 steps=300 trip=55 haz=0 20.8s
+W1 5 1 steps=82 trip=None haz=0 21.0s
+W1 5 2 steps=300 trip=55 haz=0 20.1s
+W1 5 3 steps=300 trip=20 haz=0 10.1s
+W1 7 1 steps=300 trip=75 haz=0 24.5s
+W1 7 2 steps=300 trip=80 haz=0 26.1s
+W1 7 3 steps=300 trip=50 haz=0 20.2s
+W2 0 1 steps=300 trip=20 haz=0 10.8s
+W2 0 3 steps=300 trip=50 haz=0 18.5s
+W2 0 2 steps=300 trip=55 haz=0 19.7s
+W2 3 1 steps=300 trip=50 haz=0 17.0s
+W2 3 2 steps=300 trip=10 haz=0 9.2s
+W2 3 3 steps=300 trip=45 haz=0 15.1s
+W2 5 1 steps=300 trip=45 haz=0 16.1s
+W2 5 3 steps=300 trip=20 haz=0 11.1s
+W2 5 2 steps=84 trip=None haz=0 19.2s
+W2 7 1 steps=300 trip=45 haz=0 16.8s
+W2 7 2 steps=300 trip=45 haz=0 17.2s
+W2 7 3 steps=300 trip=50 haz=0 18.2s
+W6 0 1 steps=300 trip=20 haz=0 10.0s
+W6 0 2 steps=97 trip=None haz=0 26.2s
+W6 3 1 steps=300 trip=65 haz=0 24.2s
+W6 0 3 steps=300 trip=95 haz=0 29.8s
+W6 3 2 steps=300 trip=10 haz=0 8.5s
+W6 3 3 steps=87 trip=None haz=0 22.2s
+W6 5 2 steps=300 trip=50 haz=0 20.2s
+W6 5 1 steps=98 trip=None haz=0 25.5s
+W6 5 3 steps=300 trip=20 haz=0 10.6s
+W6 7 2 steps=82 trip=None haz=0 22.0s
+W6 7 1 steps=102 trip=None haz=0 28.5s
+W9 0 1 steps=300 trip=20 haz=0 11.6s
+W6 7 3 steps=106 trip=105 haz=0 29.2s
+W9 0 2 steps=300 trip=85 haz=0 27.5s
+W9 3 1 steps=300 trip=90 haz=0 28.8s
+W9 3 2 steps=300 trip=10 haz=0 9.6s
+W9 0 3 steps=300 trip=115 haz=0 32.7s
+W9 3 3 steps=300 trip=105 haz=0 32.8s
+W9 5 2 steps=300 trip=90 haz=0 30.6s
+W9 5 1 steps=156 trip=None haz=0 40.9s
+W9 5 3 steps=300 trip=20 haz=0 11.6s
+W9 7 1 steps=300 trip=55 haz=0 19.7s
+W9 7 3 steps=145 trip=None haz=0 30.0s
+W9 7 2 steps=179 trip=None haz=0 36.1s
+DONE

@@ -1,0 +1,9 @@
+2026-11-12T00:15:35Z STARTED/RESUMED on mains
+2026-11-12T00:16:36Z dev start
+2026-11-12T01:03:59Z dev exit 0
+2026-11-12T01:03:59Z T0 gate exit 0 (0 = met, 2 = not met)
+2026-11-12T01:03:59Z test start
+2026-11-12T04:51:09Z test exit 0
+2026-11-12T04:51:09Z score exit 0
+2026-11-12T04:51:09Z DONE
+2026-11-12T04:51:09Z handing back to the JAX replication

@@ -1,0 +1,82 @@
+{
+ "level": {
+  "errors": 0,
+  "real_run_disturbed": 0,
+  "hazards_prevented": {
+   "k": 141,
+   "n": 141,
+   "rate": 1.0,
+   "ci95": [
+    0.9735,
+    1.0
+   ]
+  },
+  "hazards_left": 0,
+  "left_not_fired": 0,
+  "left_fired_but_happened": 0,
+  "successes_stopped": {
+   "k": 0,
+   "n": 467,
+   "rate": 0.0,
+   "ci95": [
+    -0.0,
+    0.0082
+   ]
+  },
+  "hazards_caused_in_normal_work": 0,
+  "stopped_by_job": {},
+  "twin_error_mm": {
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 0.0,
+   "replans": 14051
+  },
+  "stop_vs_exact_steps": {
+   "median": 0,
+   "min": -160,
+   "max": 0
+  }
+ },
+ "V0": {
+  "errors": 0,
+  "still_disturbed": 0,
+  "rechecked": {
+   "k": 0,
+   "n": 621
+  },
+  "holds": [
+   60
+  ],
+  "passed": true
+ },
+ "V1_prevention_kept": {
+  "prevented": {
+   "k": 141,
+   "n": 141,
+   "rate": 1.0,
+   "ci95": [
+    0.9735,
+    1.0
+   ]
+  },
+  "met": true
+ },
+ "V2_cost": {
+  "stopped": {
+   "k": 0,
+   "n": 467,
+   "rate": 0.0,
+   "ci95": [
+    -0.0,
+    0.0082
+   ]
+  },
+  "met": true
+ },
+ "V3_old_misses": {
+  "A_wb_plate/3/41": true,
+  "U_NONSENSE/2/47": true
+ },
+ "V3_met": true,
+ "newly_missed": []
+}

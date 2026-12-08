@@ -1,0 +1,26 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+{"task": 0, "init": 0, "seed": 7000000, "ref_success": true, "ref_steps": 88, "success": true, "steps": 88, "max_dev_mm": 7.131388368685021, "dev_at_step50_mm": 2.635695703986132, "first_step_over_1mm": 12, "max_action_absdiff": 0.07037582993507385, "first_action_absdiff": 0.002105697989463806, "wall_s": 18.6, "error": null, "pass": false}
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+{"task": 1, "init": 4, "seed": 7001004, "ref_success": true, "ref_steps": 96, "success": true, "steps": 96, "max_dev_mm": 2.8349475101610855, "dev_at_step50_mm": 0.8591319235981871, "first_step_over_1mm": 20, "max_action_absdiff": 0.033693112432956696, "first_action_absdiff": 0.0032983236014842987, "wall_s": 2.3, "error": null, "pass": false}
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+{"task": 2, "init": 4, "seed": 7002004, "ref_success": false, "ref_steps": 300, "success": false, "steps": 300, "max_dev_mm": 132.69429522364496, "dev_at_step50_mm": 3.9510018275798195, "first_step_over_1mm": 21, "max_action_absdiff": 2.0687572956085205, "first_action_absdiff": 0.004363611340522766, "wall_s": 5.7, "error": null, "pass": false}
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+{"task": 3, "init": 8, "seed": 7003008, "ref_success": true, "ref_steps": 93, "success": true, "steps": 93, "max_dev_mm": 4.025490149218569, "dev_at_step50_mm": 1.5465575583895237, "first_step_over_1mm": 17, "max_action_absdiff": 0.06305243074893951, "first_action_absdiff": 0.003907844424247742, "wall_s": 2.3, "error": null, "pass": false}
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+{"task": 4, "init": 12, "seed": 7004012, "ref_success": false, "ref_steps": 300, "success": false, "steps": 300, "max_dev_mm": 21.773934900086232, "dev_at_step50_mm": 1.8990054737359068, "first_step_over_1mm": 12, "max_action_absdiff": 2.057293951511383, "first_action_absdiff": 0.004050854593515396, "wall_s": 5.8, "error": null, "pass": false}
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+{"task": 5, "init": 0, "seed": 7005000, "ref_success": true, "ref_steps": 129, "success": true, "steps": 130, "max_dev_mm": 4.920567048708094, "dev_at_step50_mm": 2.66144627623137, "first_step_over_1mm": 8, "max_action_absdiff": 0.04730573296546936, "first_action_absdiff": 0.0035975538194179535, "wall_s": 3.0, "error": null, "pass": false}
+ALL_PASS False outcome identical 6 / 6
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.

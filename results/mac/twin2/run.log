@@ -1,0 +1,15 @@
+2026-11-12T23:14:51Z STARTED/RESUMED on mains
+2026-11-12T23:16:11Z selfcheck exit 0
+2026-11-12T23:16:11Z dev start
+2026-11-13T04:27:27Z dev exit 0
+2026-11-13T04:27:27Z T0 gate exit 0 (0 = met, 2 = not met)
+2026-11-13T04:27:27Z base start
+2026-11-13T06:17:39Z base exit 0
+2026-11-13T06:17:39Z test start
+2026-11-13T09:34:01Z PAUSED by hand at Aamina's request
+2026-11-13T17:32:36Z STARTED/RESUMED on mains
+2026-11-13T17:33:50Z test start
+2026-11-13T21:14:26Z test exit 0
+2026-11-13T21:14:27Z score exit 0
+2026-11-13T21:14:27Z DONE
+2026-11-13T21:14:27Z handing back to the JAX replication

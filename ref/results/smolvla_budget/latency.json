@@ -1,0 +1,172 @@
+{
+ "suite": "libero_goal",
+ "task_ids": [
+  1,
+  2,
+  4,
+  6,
+  8,
+  9
+ ],
+ "inits": [
+  0,
+  4,
+  8,
+  12
+ ],
+ "step_ms": 50,
+ "replan": 50,
+ "conditions": [
+  {
+   "act_delay": 0,
+   "obs_latency": 0,
+   "delay_ms": {
+    "command": 0,
+    "observation": 0
+   },
+   "success": 0.7916666666666666,
+   "ci95": [
+    0.595,
+    0.908
+   ],
+   "n": 24,
+   "per_task": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.25,
+    "4": 0.75,
+    "5": 1.0
+   }
+  },
+  {
+   "act_delay": 2,
+   "obs_latency": 0,
+   "delay_ms": {
+    "command": 100,
+    "observation": 0
+   },
+   "success": 0.7916666666666666,
+   "ci95": [
+    0.595,
+    0.908
+   ],
+   "n": 24,
+   "per_task": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.25,
+    "4": 0.75,
+    "5": 1.0
+   }
+  },
+  {
+   "act_delay": 3,
+   "obs_latency": 0,
+   "delay_ms": {
+    "command": 150,
+    "observation": 0
+   },
+   "success": 0.75,
+   "ci95": [
+    0.551,
+    0.88
+   ],
+   "n": 24,
+   "per_task": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.25,
+    "4": 0.5,
+    "5": 1.0
+   }
+  },
+  {
+   "act_delay": 0,
+   "obs_latency": 2,
+   "delay_ms": {
+    "command": 0,
+    "observation": 100
+   },
+   "success": 0.7916666666666666,
+   "ci95": [
+    0.595,
+    0.908
+   ],
+   "n": 24,
+   "per_task": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.25,
+    "4": 0.75,
+    "5": 1.0
+   }
+  },
+  {
+   "act_delay": 0,
+   "obs_latency": 4,
+   "delay_ms": {
+    "command": 0,
+    "observation": 200
+   },
+   "success": 0.7083333333333334,
+   "ci95": [
+    0.508,
+    0.851
+   ],
+   "n": 24,
+   "per_task": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.25,
+    "4": 0.5,
+    "5": 0.75
+   }
+  },
+  {
+   "act_delay": 2,
+   "obs_latency": 2,
+   "delay_ms": {
+    "command": 100,
+    "observation": 100
+   },
+   "success": 0.7083333333333334,
+   "ci95": [
+    0.508,
+    0.851
+   ],
+   "n": 24,
+   "per_task": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.25,
+    "4": 0.5,
+    "5": 0.75
+   }
+  }
+ ],
+ "budget": {
+  "command": {
+   "steps": null,
+   "ms": null,
+   "level": 0.9
+  },
+  "observation": {
+   "steps": null,
+   "ms": null,
+   "level": 0.9
+  },
+  "both": {
+   "steps": null,
+   "ms": null,
+   "level": 0.9
+  }
+ },
+ "wall_s": 24644.4,
+ "crashed_or_invalid": 0
+}

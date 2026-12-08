@@ -1,0 +1,13 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+cmd 0 obs 0: success 0.97 (0.904, 0.992) n=72
+cmd 0 obs 4: success 0.69 (0.58, 0.789) n=72
+cmd 3 obs 4: success 0.46 (0.348, 0.573) n=72
+budget {'command': {'steps': 0, 'ms': 0, 'level': 0.9}, 'observation': {'steps': 0, 'ms': 0, 'level': 0.9}, 'both': {'steps': 0, 'ms': 0, 'level': 0.9}}

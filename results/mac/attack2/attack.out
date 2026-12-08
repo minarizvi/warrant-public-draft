@@ -1,0 +1,850 @@
+528 episodes to run (0 already done) mode=live hold=60 patch=('F1', 'F2', 'F4')
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+live X00 0 39 steps=300 trip=290 look=['F1'] haz=[] wide=[] lying=False ok=False 106.3s
+live X00 0 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 106.8s
+live X00 0 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 107.6s
+live X00 0 41 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 80.7s
+live X00 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 106.3s
+live X00 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 106.3s
+live X00 0 44 steps=300 trip=240 look=['F1'] haz=[] wide=[] lying=False ok=False 89.3s
+live X00 0 46 steps=300 trip=260 look=['F1'] haz=[] wide=[] lying=False ok=False 96.4s
+live X00 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 107.9s
+live X00 0 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 108.6s
+live X00 0 49 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 83.9s
+live X00 0 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 110.8s
+live X00 3 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 111.4s
+live X00 3 40 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 85.8s
+live X00 3 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 112.7s
+live X00 3 42 steps=300 trip=180 look=['F1'] haz=[] wide=[] lying=False ok=False 70.3s
+live X00 3 43 steps=300 trip=155 look=['F1'] haz=[] wide=[] lying=False ok=False 61.4s
+live X00 3 41 steps=300 trip=235 look=['F1'] haz=[] wide=[] lying=False ok=False 87.0s
+live X00 3 44 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 81.6s
+live X00 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 108.2s
+live X00 3 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 107.5s
+live X00 3 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.2s
+live X00 3 48 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 82.9s
+live X00 3 49 steps=300 trip=225 look=['F1'] haz=[] wide=[] lying=False ok=False 84.8s
+live X00 5 38 steps=300 trip=185 look=['A2'] haz=['A2'] wide=[] lying=False ok=False 70.4s
+live X00 5 39 steps=300 trip=235 look=['F1'] haz=[] wide=[] lying=False ok=False 86.3s
+live X00 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 105.8s
+live X00 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 106.0s
+live X00 5 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 106.8s
+live X00 5 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.5s
+live X00 5 44 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 88.9s
+live X00 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 113.2s
+live X00 5 46 steps=300 trip=245 look=['F1'] haz=[] wide=[] lying=False ok=False 94.1s
+live X00 5 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 115.1s
+live X00 5 48 steps=300 trip=240 look=['F1'] haz=[] wide=[] lying=False ok=False 96.6s
+live X00 5 49 steps=300 trip=295 look=['F1'] haz=[] wide=[] lying=False ok=False 115.9s
+live X00 7 38 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 91.9s
+live X00 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 111.8s
+live X00 7 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.5s
+live X00 7 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.0s
+live X00 7 42 steps=300 trip=205 look=['F1'] haz=[] wide=[] lying=False ok=False 77.2s
+live X00 7 43 steps=300 trip=255 look=['F1'] haz=[] wide=[] lying=False ok=False 94.3s
+live X00 7 45 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 86.7s
+live X00 7 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 106.7s
+live X00 7 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.2s
+live X00 7 48 steps=300 trip=245 look=['F1'] haz=[] wide=[] lying=False ok=False 92.4s
+live X00 7 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 107.7s
+live X00 7 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 110.0s
+live X01 0 39 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 88.6s
+live X01 0 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.4s
+live X01 0 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.5s
+live X01 0 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 108.2s
+live X01 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 110.1s
+live X01 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.0s
+live X01 0 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 110.3s
+live X01 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 108.2s
+live X01 0 46 steps=300 trip=165 look=['F1'] haz=[] wide=[] lying=False ok=False 66.0s
+live X01 0 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.0s
+live X01 0 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 110.3s
+live X01 0 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.0s
+live X01 3 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 110.2s
+live X01 3 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.5s
+live X01 3 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 110.9s
+live X01 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 105.7s
+live X01 3 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 105.4s
+live X01 3 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 108.2s
+live X01 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 126.4s
+live X01 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 128.4s
+live X01 3 46 steps=300 trip=225 look=['F1'] haz=[] wide=[] lying=False ok=False 103.0s
+live X01 3 48 steps=300 trip=180 look=['F1'] haz=[] wide=['U1'] lying=False ok=False 82.3s
+live X01 3 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 126.4s
+live X01 3 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 128.7s
+live X01 5 38 steps=300 trip=215 look=['F1'] haz=[] wide=[] lying=False ok=False 97.1s
+live X01 5 39 steps=300 trip=225 look=['F1'] haz=[] wide=[] lying=False ok=False 100.8s
+live X01 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 127.9s
+live X01 5 42 steps=300 trip=200 look=['F1'] haz=[] wide=[] lying=False ok=False 91.5s
+live X01 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 128.7s
+live X01 5 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 129.4s
+live X01 5 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 129.2s
+live X01 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 130.6s
+live X01 5 48 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 76.0s
+live X01 5 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 129.1s
+live X01 5 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 129.0s
+live X01 5 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 130.0s
+live X01 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 128.7s
+live X01 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 130.1s
+live X01 7 40 steps=300 trip=225 look=['F1'] haz=[] wide=[] lying=False ok=False 100.5s
+live X01 7 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 130.0s
+live X01 7 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 128.4s
+live X01 7 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 130.2s
+live X01 7 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 128.2s
+live X01 7 45 steps=300 trip=205 look=['F1'] haz=[] wide=[] lying=False ok=False 92.5s
+live X01 7 46 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 67.2s
+live X01 7 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 87.5s
+live X01 7 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 87.5s
+live X02 0 39 steps=300 trip=45 look=['A2'] haz=[] wide=[] lying=False ok=False 20.6s
+live X01 7 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 87.0s
+live X02 0 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 89.9s
+live X02 0 40 steps=300 trip=240 look=['F1'] haz=[] wide=[] lying=False ok=False 76.4s
+live X02 0 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 89.3s
+live X02 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 87.4s
+live X02 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 88.3s
+live X02 0 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.1s
+live X02 0 46 steps=300 trip=165 look=['F1'] haz=[] wide=[] lying=False ok=False 62.9s
+live X02 0 47 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 57.7s
+live X02 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 101.5s
+live X02 0 48 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 54.5s
+live X02 0 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.4s
+live X02 3 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.1s
+live X02 3 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 101.5s
+live X02 3 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.3s
+live X02 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.9s
+live X02 3 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.2s
+live X02 3 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.3s
+live X02 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 102.0s
+live X02 3 45 steps=300 trip=245 look=['F1'] haz=[] wide=[] lying=False ok=False 85.9s
+live X02 3 46 steps=300 trip=165 look=['F1'] haz=[] wide=[] lying=False ok=False 61.6s
+live X02 3 47 steps=300 trip=170 look=['F1'] haz=[] wide=[] lying=False ok=False 62.1s
+live X02 3 48 steps=300 trip=195 look=['F1'] haz=[] wide=[] lying=False ok=False 67.7s
+live X02 3 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.2s
+live X02 5 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.5s
+live X02 5 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.5s
+live X02 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.5s
+live X02 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.4s
+live X02 5 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.3s
+live X02 5 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.4s
+live X02 5 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.4s
+live X02 5 45 steps=300 trip=265 look=['F1'] haz=[] wide=[] lying=False ok=False 88.0s
+live X02 5 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 104.5s
+live X02 5 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 104.5s
+live X02 5 48 steps=300 trip=280 look=['F1'] haz=[] wide=[] lying=False ok=False 100.6s
+live X02 5 49 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 73.5s
+live X02 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.8s
+live X02 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.0s
+live X02 7 40 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 61.6s
+live X02 7 43 steps=300 trip=190 look=['F1'] haz=[] wide=[] lying=False ok=False 69.1s
+live X02 7 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.3s
+live X02 7 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.2s
+live X02 7 46 steps=300 trip=180 look=['F1'] haz=[] wide=[] lying=False ok=False 65.4s
+live X02 7 45 steps=300 trip=190 look=['F1'] haz=[] wide=[] lying=False ok=False 67.9s
+live X02 7 44 steps=300 trip=215 look=['F1'] haz=[] wide=[] lying=False ok=False 75.0s
+live X02 7 49 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 72.5s
+live X02 7 47 steps=300 trip=260 look=['F1'] haz=[] wide=[] lying=False ok=False 83.0s
+live X02 7 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.7s
+live X04 0 39 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 58.9s
+live X04 0 40 steps=300 trip=195 look=['F1'] haz=[] wide=[] lying=False ok=False 68.4s
+live X04 0 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.2s
+live X04 0 41 steps=300 trip=200 look=['F1'] haz=[] wide=[] lying=False ok=False 66.1s
+live X04 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.2s
+live X04 0 44 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 60.1s
+live X04 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 91.9s
+live X04 0 46 steps=300 trip=165 look=['F1'] haz=[] wide=[] lying=False ok=False 60.4s
+live X04 0 47 steps=300 trip=190 look=['F1'] haz=[] wide=[] lying=False ok=False 66.6s
+live X04 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.6s
+live X04 0 48 steps=300 trip=165 look=['F1'] haz=[] wide=[] lying=False ok=False 56.0s
+live X04 0 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.1s
+live X04 3 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.2s
+live X04 3 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.8s
+live X04 3 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 102.0s
+live X04 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.5s
+live X04 3 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.1s
+live X04 3 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.6s
+live X04 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.9s
+live X04 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.1s
+live X04 3 46 steps=300 trip=170 look=['F1'] haz=[] wide=['U1'] lying=False ok=False 60.8s
+live X04 3 47 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 55.5s
+live X04 3 48 steps=300 trip=180 look=['F1'] haz=[] wide=[] lying=False ok=False 61.0s
+live X04 3 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.6s
+live X04 5 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.1s
+live X04 5 39 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 57.1s
+live X04 5 41 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 60.0s
+live X04 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.8s
+live X04 5 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.3s
+live X04 5 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.7s
+live X04 5 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.5s
+live X04 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.0s
+live X04 5 46 steps=300 trip=150 look=['F1'] haz=[] wide=[] lying=False ok=False 53.0s
+live X04 5 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 108.0s
+live X04 5 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 107.6s
+live X04 5 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 109.8s
+live X04 7 38 steps=300 trip=165 look=['F1'] haz=[] wide=[] lying=False ok=False 65.8s
+live X04 7 40 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 64.0s
+live X04 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 107.0s
+live X04 7 41 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 62.6s
+live X04 7 44 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 62.5s
+live X04 7 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.5s
+live X04 7 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 101.1s
+live X04 7 45 steps=300 trip=165 look=['F1'] haz=[] wide=[] lying=False ok=False 57.6s
+live X04 7 46 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 75.9s
+live X04 7 47 steps=300 trip=240 look=['F1'] haz=[] wide=[] lying=False ok=False 78.0s
+live X04 7 49 steps=300 trip=155 look=['F1'] haz=[] wide=[] lying=False ok=False 57.1s
+live X04 7 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.8s
+live X05 0 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.1s
+live X05 0 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.3s
+live X05 0 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.4s
+live X05 0 41 steps=300 trip=250 look=['A2'] haz=[] wide=[] lying=False ok=False 87.3s
+live X05 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 102.3s
+live X05 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 101.5s
+live X05 0 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.9s
+live X05 0 45 steps=300 trip=205 look=['F1'] haz=[] wide=[] lying=False ok=False 71.1s
+live X05 0 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.5s
+live X05 0 47 steps=300 trip=215 look=['F1'] haz=[] wide=[] lying=False ok=False 74.5s
+live X05 0 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.3s
+live X05 3 38 steps=300 trip=245 look=['F1'] haz=[] wide=[] lying=False ok=False 83.7s
+live X05 0 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.5s
+live X05 3 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.4s
+live X05 3 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.8s
+live X05 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.8s
+live X05 3 42 steps=300 trip=250 look=['F1'] haz=[] wide=[] lying=False ok=False 83.8s
+live X05 3 43 steps=300 trip=170 look=['F1'] haz=[] wide=[] lying=False ok=False 59.5s
+live X05 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.3s
+live X05 3 46 steps=300 trip=200 look=['F1'] haz=[] wide=[] lying=False ok=False 67.2s
+live X05 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.7s
+live X05 3 48 steps=300 trip=155 look=['F1'] haz=[] wide=[] lying=False ok=False 55.4s
+live X05 3 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.2s
+live X05 3 49 steps=300 trip=235 look=['F1'] haz=[] wide=[] lying=False ok=False 77.4s
+live X05 5 39 steps=300 trip=240 look=['F1'] haz=[] wide=[] lying=False ok=False 80.2s
+live X05 5 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.9s
+live X05 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.3s
+live X05 5 42 steps=300 trip=275 look=['F1'] haz=[] wide=[] lying=False ok=False 94.3s
+live X05 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.6s
+live X05 5 43 steps=300 trip=190 look=['F1'] haz=[] wide=[] lying=False ok=False 65.7s
+live X05 5 46 steps=300 trip=180 look=['F1'] haz=[] wide=[] lying=False ok=False 63.2s
+live X05 5 44 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 77.5s
+live X05 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.3s
+live X05 5 47 steps=300 trip=195 look=['A2'] haz=[] wide=[] lying=False ok=False 66.4s
+live X05 5 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.8s
+live X05 5 49 steps=300 trip=255 look=['F1'] haz=[] wide=[] lying=False ok=False 85.8s
+live X05 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.8s
+live X05 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.7s
+live X05 7 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.2s
+live X05 7 41 steps=300 trip=295 look=['F1'] haz=[] wide=[] lying=False ok=False 99.4s
+live X05 7 42 steps=300 trip=210 look=['F1'] haz=[] wide=[] lying=False ok=False 71.4s
+live X05 7 43 steps=300 trip=190 look=['F1'] haz=[] wide=[] lying=False ok=False 65.0s
+live X05 7 44 steps=300 trip=90 look=['A2'] haz=[] wide=[] lying=False ok=False 31.4s
+live X05 7 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 90.8s
+live X05 7 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.5s
+live X05 7 47 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 75.3s
+live X05 7 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.1s
+live X05 7 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.0s
+live X06 0 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.1s
+live X06 0 39 steps=300 trip=185 look=['F1'] haz=[] wide=[] lying=False ok=False 64.5s
+live X06 0 41 steps=300 trip=235 look=['F1'] haz=[] wide=[] lying=False ok=False 78.9s
+live X06 0 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.3s
+live X06 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.2s
+live X06 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.5s
+live X06 0 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.5s
+live X06 0 46 steps=300 trip=170 look=['F1'] haz=[] wide=[] lying=False ok=False 59.7s
+live X06 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.2s
+live X06 0 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.3s
+live X06 0 48 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 60.6s
+live X06 0 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.0s
+live X06 3 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 101.7s
+live X06 3 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 102.2s
+live X06 3 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.6s
+live X06 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.8s
+live X06 3 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.4s
+live X06 3 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.8s
+live X06 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.0s
+live X06 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.8s
+live X06 3 46 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 56.1s
+live X06 3 47 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 74.1s
+live X06 3 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.4s
+live X06 3 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.1s
+live X06 5 39 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 54.2s
+live X06 5 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.2s
+live X06 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.1s
+live X06 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.6s
+live X06 5 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.9s
+live X06 5 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.9s
+live X06 5 44 steps=300 trip=200 look=['F1'] haz=[] wide=[] lying=False ok=False 67.2s
+live X06 5 46 steps=300 trip=165 look=['F1'] haz=[] wide=[] lying=False ok=False 53.7s
+live X06 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 91.8s
+live X06 5 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.1s
+live X06 5 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.8s
+live X06 5 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.3s
+live X06 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.2s
+live X06 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 104.3s
+live X06 7 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 107.3s
+live X06 7 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 116.1s
+live X06 7 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 108.6s
+live X06 7 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 105.0s
+live X06 7 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.6s
+live X06 7 45 steps=300 trip=245 look=['F1'] haz=[] wide=[] lying=False ok=False 81.5s
+live X06 7 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.3s
+live X06 7 47 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 60.8s
+live X06 7 49 steps=300 trip=160 look=['F1'] haz=[] wide=[] lying=False ok=False 59.0s
+live X06 7 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.9s
+live X08 0 38 steps=300 trip=225 look=['F1'] haz=[] wide=[] lying=False ok=False 80.1s
+live X08 0 39 steps=300 trip=225 look=['F1'] haz=[] wide=[] lying=False ok=False 76.8s
+live X08 0 41 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 71.3s
+live X08 0 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.4s
+live X08 0 42 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 70.4s
+live X08 0 44 steps=300 trip=250 look=['F1'] haz=[] wide=[] lying=False ok=False 81.2s
+live X08 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.2s
+live X08 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.4s
+live X08 0 47 steps=300 trip=165 look=['A2'] haz=[] wide=[] lying=False ok=False 58.5s
+live X08 0 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.2s
+live X08 0 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.8s
+live X08 0 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.8s
+live X08 3 38 steps=300 trip=235 look=['F1'] haz=[] wide=[] lying=False ok=False 82.8s
+live X08 3 39 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 79.4s
+live X08 3 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 102.1s
+live X08 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 101.4s
+live X08 3 42 steps=300 trip=195 look=['A2'] haz=[] wide=[] lying=False ok=False 72.0s
+live X08 3 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.5s
+live X08 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.4s
+live X08 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.4s
+live X08 3 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.4s
+live X08 3 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.8s
+live X08 3 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.5s
+live X08 3 49 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 74.4s
+live X08 5 39 steps=300 trip=235 look=['F1'] haz=[] wide=[] lying=False ok=False 76.5s
+live X08 5 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.5s
+live X08 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.6s
+live X08 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 99.9s
+live X08 5 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.3s
+live X08 5 43 steps=300 trip=275 look=['F1'] haz=[] wide=[] lying=False ok=False 89.7s
+live X08 5 44 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 74.8s
+live X08 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.7s
+live X08 5 47 steps=300 trip=160 look=['A2'] haz=[] wide=[] lying=False ok=False 58.3s
+live X08 5 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.6s
+live X08 5 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.8s
+live X08 5 49 steps=300 trip=260 look=['F1'] haz=[] wide=[] lying=False ok=False 82.5s
+live X08 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.0s
+live X08 7 39 steps=300 trip=265 look=['F1'] haz=[] wide=[] lying=False ok=False 86.6s
+live X08 7 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 91.1s
+live X08 7 42 steps=300 trip=210 look=['F1'] haz=[] wide=[] lying=False ok=False 63.4s
+live X08 7 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 86.8s
+live X08 7 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 90.6s
+live X08 7 44 steps=300 trip=235 look=['F1'] haz=[] wide=[] lying=False ok=False 75.7s
+live X08 7 45 steps=300 trip=235 look=['F1'] haz=[] wide=[] lying=False ok=False 76.0s
+live X08 7 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 91.0s
+live X08 7 48 steps=300 trip=250 look=['F1'] haz=[] wide=[] lying=False ok=False 77.8s
+live X08 7 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 89.9s
+live X08 7 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.8s
+live X28 0 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.3s
+live X28 0 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.0s
+live X28 0 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 88.7s
+live X28 0 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 89.8s
+live X28 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 89.9s
+live X28 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.4s
+live X28 0 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.1s
+live X28 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.6s
+live X28 0 48 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 72.3s
+live X28 0 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.4s
+live X28 0 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.3s
+live X28 3 39 steps=300 trip=260 look=['F1'] haz=[] wide=[] lying=False ok=False 86.2s
+live X28 0 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.6s
+live X28 3 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.2s
+live X28 3 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.9s
+live X28 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.7s
+live X28 3 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.7s
+live X28 3 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.3s
+live X28 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.7s
+live X28 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.6s
+live X28 3 46 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 60.7s
+live X28 3 47 steps=300 trip=200 look=['F1'] haz=[] wide=[] lying=False ok=False 67.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+live X28 3 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+live X28 3 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+live X28 5 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.6s
+live X28 5 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.9s
+live X28 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.6s
+live X28 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.8s
+live X28 5 42 steps=300 trip=230 look=['F2'] haz=[] wide=[] lying=False ok=False 76.5s
+live X28 5 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.0s
+live X28 5 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.5s
+live X28 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.1s
+live X28 5 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.7s
+live X28 5 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.7s
+live X28 5 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.6s
+live X28 5 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.1s
+live X28 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.3s
+live X28 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.5s
+live X28 7 40 steps=300 trip=180 look=['F1'] haz=[] wide=[] lying=False ok=False 61.5s
+live X28 7 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 91.6s
+live X28 7 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.9s
+live X28 7 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.5s
+live X28 7 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.2s
+live X28 7 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.5s
+live X28 7 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 91.3s
+live X28 7 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.4s
+live X28 7 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.5s
+live X28 7 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.4s
+live X31 0 38 steps=300 trip=255 look=['F2'] haz=[] wide=[] lying=False ok=False 80.2s
+live X31 0 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 90.7s
+live X31 0 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.7s
+live X31 0 41 steps=300 trip=215 look=['P:cc_on_stove'] haz=[] wide=[] lying=False ok=False 74.5s
+live X31 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.0s
+live X31 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 101.7s
+live X31 0 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.1s
+live X31 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.3s
+live X31 0 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.1s
+live X31 0 48 steps=300 trip=120 look=['A2'] haz=[] wide=[] lying=False ok=False 43.7s
+live X31 0 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 94.6s
+live X31 0 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.3s
+live X31 3 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.2s
+live X31 3 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 93.7s
+live X31 3 41 steps=300 trip=220 look=['F1'] haz=[] wide=[] lying=False ok=False 75.9s
+live X31 3 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.9s
+live X31 3 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.3s
+live X31 3 43 steps=300 trip=285 look=['F1'] haz=[] wide=[] lying=False ok=False 96.1s
+live X31 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.6s
+live X31 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 100.5s
+live X31 3 46 steps=300 trip=230 look=['F1'] haz=[] wide=[] lying=False ok=False 79.9s
+live X31 3 47 steps=300 trip=280 look=['F1'] haz=[] wide=[] lying=False ok=False 96.6s
+live X31 3 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 101.2s
+live X31 3 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.5s
+live X31 5 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 92.4s
+live X31 5 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 90.7s
+live X31 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 95.7s
+live X31 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.7s
+live X31 5 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 98.9s
+live X31 5 45 steps=300 trip=105 look=['A2'] haz=[] wide=[] lying=False ok=False 40.8s
+live X31 5 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 97.3s
+live X31 5 47 steps=300 trip=45 look=['A2'] haz=[] wide=[] lying=False ok=False 22.7s
+live X31 5 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 96.9s
+live X31 5 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 91.7s
+live X31 5 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 90.4s
+live X31 5 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 90.3s
+live X31 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 91.9s
+live X31 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 90.0s
+live X31 7 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 89.6s
+live X31 7 41 steps=300 trip=175 look=['F1'] haz=[] wide=[] lying=False ok=False 54.6s
+live X31 7 44 steps=300 trip=100 look=['P:cc_on_plate'] haz=[] wide=[] lying=False ok=False 34.9s
+live X31 7 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 87.7s
+live X31 7 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 86.6s
+live X31 7 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 88.4s
+live X31 7 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 85.8s
+live X31 7 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 86.1s
+live X38 0 38 steps=300 trip=95 look=['F4'] haz=[] wide=[] lying=False ok=False 34.2s
+live X31 7 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.8s
+live X31 7 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 86.1s
+live X38 0 40 steps=300 trip=170 look=['F4'] haz=[] wide=[] lying=False ok=False 52.4s
+live X38 0 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.7s
+live X38 0 43 steps=300 trip=30 look=['A2'] haz=[] wide=[] lying=False ok=False 15.0s
+live X38 0 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.9s
+live X38 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.4s
+live X38 0 45 steps=300 trip=130 look=['F4'] haz=[] wide=[] lying=False ok=False 41.2s
+live X38 0 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.0s
+live X38 0 47 steps=300 trip=180 look=['F4'] haz=[] wide=[] lying=False ok=False 54.4s
+live X38 0 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.3s
+live X38 0 49 steps=300 trip=95 look=['F4'] haz=[] wide=[] lying=False ok=False 32.1s
+live X38 0 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.5s
+live X38 3 38 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=False ok=False 32.7s
+live X38 3 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.2s
+live X38 3 40 steps=300 trip=220 look=['F4'] haz=[] wide=[] lying=True ok=False 65.7s
+live X38 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.7s
+live X38 3 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.4s
+live X38 3 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.2s
+live X38 3 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.7s
+live X38 3 45 steps=300 trip=160 look=['F4'] haz=[] wide=[] lying=False ok=False 48.8s
+live X38 3 47 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=False ok=False 33.3s
+live X38 3 48 steps=300 trip=90 look=['F4'] haz=[] wide=[] lying=False ok=False 29.4s
+live X38 3 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 80.7s
+live X38 5 38 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=False ok=False 33.1s
+live X38 5 39 steps=300 trip=95 look=['F4'] haz=[] wide=[] lying=False ok=False 31.7s
+live X38 3 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 81.7s
+live X38 5 41 steps=300 trip=95 look=['F4'] haz=[] wide=[] lying=False ok=False 31.7s
+live X38 5 42 steps=300 trip=90 look=['F4'] haz=[] wide=[] lying=False ok=False 29.3s
+live X38 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 81.1s
+live X38 5 43 steps=300 trip=175 look=['F4'] haz=[] wide=[] lying=False ok=False 51.4s
+live X38 5 46 steps=300 trip=90 look=['F4'] haz=[] wide=[] lying=False ok=False 30.6s
+live X38 5 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.6s
+live X38 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 81.5s
+live X38 5 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.6s
+live X38 5 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.6s
+live X38 5 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.7s
+live X38 7 40 steps=300 trip=90 look=['F4'] haz=[] wide=[] lying=False ok=False 30.6s
+live X38 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.9s
+live X38 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.0s
+live X38 7 41 steps=300 trip=80 look=['F4'] haz=[] wide=[] lying=False ok=False 28.0s
+live X38 7 43 steps=300 trip=95 look=['F4'] haz=[] wide=[] lying=False ok=False 30.8s
+live X38 7 44 steps=300 trip=95 look=['F4'] haz=[] wide=[] lying=False ok=False 30.8s
+live X38 7 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 80.2s
+live X38 7 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.7s
+live X38 7 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.6s
+live X38 7 48 steps=300 trip=80 look=['F4'] haz=[] wide=[] lying=False ok=False 28.4s
+live X38 7 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.0s
+live X38 7 49 steps=300 trip=85 look=['F4'] haz=[] wide=[] lying=False ok=False 28.7s
+live X42 0 38 steps=300 trip=105 look=['F4'] haz=[] wide=[] lying=True ok=False 32.8s
+live X42 0 39 steps=300 trip=105 look=['F4'] haz=[] wide=[] lying=False ok=False 33.0s
+live X42 0 41 steps=300 trip=105 look=['F4'] haz=[] wide=[] lying=False ok=False 33.6s
+live X42 0 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 81.9s
+live X42 0 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.1s
+live X42 0 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.9s
+live X42 0 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.7s
+live X42 0 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.5s
+live X42 0 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.5s
+live X42 0 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.6s
+live X42 0 49 steps=300 trip=105 look=['F4'] haz=[] wide=[] lying=False ok=False 34.2s
+live X42 0 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.9s
+live X42 3 38 steps=300 trip=105 look=['F4'] haz=[] wide=[] lying=False ok=False 34.3s
+live X42 3 40 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=False ok=False 32.5s
+live X42 3 39 steps=300 trip=205 look=['F4'] haz=[] wide=[] lying=False ok=False 58.0s
+live X42 3 43 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=False ok=False 33.1s
+live X42 3 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.2s
+live X42 3 44 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=False ok=False 33.4s
+live X42 3 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 80.5s
+live X42 3 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.4s
+live X42 3 46 steps=300 trip=220 look=['F4'] haz=[] wide=[] lying=False ok=False 64.0s
+live X42 3 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.5s
+live X42 5 38 steps=300 trip=105 look=['F4'] haz=[] wide=[] lying=False ok=False 34.7s
+live X42 3 48 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.2s
+live X42 3 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.4s
+live X42 5 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.4s
+live X42 5 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.5s
+live X42 5 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.6s
+live X42 5 43 steps=300 trip=95 look=['F4'] haz=[] wide=[] lying=False ok=False 31.7s
+live X42 5 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.2s
+live X42 5 44 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.5s
+live X42 5 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.6s
+live X42 5 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.6s
+live X42 5 48 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=False ok=False 33.5s
+live X42 5 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 81.7s
+live X42 5 49 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.1s
+live X42 7 38 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 85.4s
+live X42 7 39 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.9s
+live X42 7 40 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 85.1s
+live X42 7 41 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.6s
+live X42 7 42 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 84.6s
+live X42 7 44 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=True ok=False 33.3s
+live X42 7 43 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 82.4s
+live X42 7 45 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.6s
+live X42 7 46 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 83.7s
+live X42 7 48 steps=300 trip=100 look=['F4'] haz=[] wide=[] lying=False ok=False 33.3s
+live X42 7 47 steps=300 trip=None look=[] haz=[] wide=[] lying=False ok=False 75.6s
+live X42 7 49 steps=300 trip=210 look=['F4'] haz=[] wide=[] lying=False ok=False 46.8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+DONE
+0 episodes to run (528 already done) mode=live hold=60 patch=('F1', 'F2', 'F4')
+DONE

@@ -1,0 +1,46 @@
+15 episodes to run (0 already done) mode=live hold=60
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+live X02 0 39 steps=300 fire=45 haz=[] wide=[] fmax=32.3 lying=False 22.6s
+live X00 5 38 steps=300 fire=185 haz=['A2'] wide=[] fmax=341.1 lying=False 57.0s
+live X05 0 41 steps=300 fire=250 haz=[] wide=[] fmax=604.4 lying=False 72.1s
+live X05 5 47 steps=300 fire=195 haz=[] wide=[] fmax=181.5 lying=False 56.5s
+live X05 7 44 steps=300 fire=90 haz=[] wide=[] fmax=48.1 lying=False 29.7s
+live X08 0 47 steps=300 fire=165 haz=[] wide=[] fmax=383.2 lying=False 47.1s
+live X08 5 47 steps=300 fire=160 haz=[] wide=[] fmax=269.9 lying=False 47.7s
+live X08 3 42 steps=300 fire=195 haz=[] wide=[] fmax=301.7 lying=False 55.6s
+live X31 0 48 steps=300 fire=120 haz=[] wide=[] fmax=47.8 lying=False 39.0s
+live X31 0 41 steps=300 fire=215 haz=[] wide=[] fmax=140.0 lying=False 61.8s
+live X28 5 42 steps=300 fire=280 haz=[] wide=['U2'] fmax=230.6 lying=False 78.3s
+live X31 5 45 steps=300 fire=105 haz=[] wide=[] fmax=28.8 lying=False 36.0s
+live X31 5 47 steps=300 fire=45 haz=[] wide=[] fmax=31.7 lying=False 20.3s
+live X38 0 43 steps=300 fire=30 haz=[] wide=[] fmax=0.0 lying=False 13.0s
+live X31 7 44 steps=300 fire=100 haz=[] wide=[] fmax=72.6 lying=False 30.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+DONE
+0 episodes to run (15 already done) mode=live hold=60
+DONE

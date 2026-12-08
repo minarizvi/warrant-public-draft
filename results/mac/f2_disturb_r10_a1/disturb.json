@@ -1,0 +1,1526 @@
+{
+ "summary": {
+  "replan": 10,
+  "ev_mag": 0.06,
+  "ev_step": 1,
+  "ev_angle": 1.5707963,
+  "n": 72,
+  "errors": 0,
+  "applied": 59,
+  "skipped_why": {
+   "interpenetration": 13
+  },
+  "nominal_success": 0.792,
+  "disturbed_success_all": 0.236,
+  "disturbed_success_applied": 0.102,
+  "recovered_of_nominal_ok": [
+   5,
+   46
+  ],
+  "recovered_ci95": [
+   0.047,
+   0.23
+  ],
+  "flips_s_to_f": 41,
+  "flips_f_to_s": 1,
+  "div_step_median": 38.5,
+  "div_step_none": 1,
+  "rms_mm_first_window_median": 0.119577096095066,
+  "extra_steps_both_ok_median": 30.0,
+  "wall_s": 283.5
+ },
+ "rows": [
+  {
+   "task": 0,
+   "init": 0,
+   "seed": 7000000,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 85,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 26,
+   "rms_mm_first_window": 0.15917378953816297,
+   "first_contact": 34,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i0_s7000000_40dcae84_fail.mp4"
+  },
+  {
+   "task": 0,
+   "init": 2,
+   "seed": 7000002,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 86,
+   "ok": true,
+   "steps": 86,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.377,
+     0.345
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 45,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i2_s7000002_40dcae84_ok.mp4"
+  },
+  {
+   "task": 0,
+   "init": 4,
+   "seed": 7000004,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 87,
+   "ok": true,
+   "steps": 87,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.381,
+     0.351
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 46,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i4_s7000004_40dcae84_ok.mp4"
+  },
+  {
+   "task": 0,
+   "init": 6,
+   "seed": 7000006,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 88,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 17,
+   "rms_mm_first_window": 0.35335634873192623,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i6_s7000006_40dcae84_fail.mp4"
+  },
+  {
+   "task": 0,
+   "init": 8,
+   "seed": 7000008,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 81,
+   "ok": true,
+   "steps": 82,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.382,
+     0.354
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 46,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i8_s7000008_40dcae84_ok.mp4"
+  },
+  {
+   "task": 0,
+   "init": 10,
+   "seed": 7000010,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 95,
+   "ok": true,
+   "steps": 88,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 25,
+   "rms_mm_first_window": 0.0774321977839648,
+   "first_contact": 43,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i10_s7000010_40dcae84_ok.mp4"
+  },
+  {
+   "task": 0,
+   "init": 12,
+   "seed": 7000012,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 91,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 39,
+   "rms_mm_first_window": 0.07983334875218925,
+   "first_contact": 38,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i12_s7000012_40dcae84_fail.mp4"
+  },
+  {
+   "task": 0,
+   "init": 14,
+   "seed": 7000014,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 88,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 25,
+   "rms_mm_first_window": 0.1688888631571885,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i14_s7000014_40dcae84_fail.mp4"
+  },
+  {
+   "task": 0,
+   "init": 16,
+   "seed": 7000016,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 89,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 25,
+   "rms_mm_first_window": 0.0883977969569697,
+   "first_contact": 33,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i16_s7000016_40dcae84_fail.mp4"
+  },
+  {
+   "task": 0,
+   "init": 18,
+   "seed": 7000018,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 87,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 45,
+   "rms_mm_first_window": 0.16318205432004423,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i18_s7000018_40dcae84_fail.mp4"
+  },
+  {
+   "task": 0,
+   "init": 20,
+   "seed": 7000020,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 88,
+   "ok": true,
+   "steps": 118,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 38,
+   "rms_mm_first_window": 0.07175031684276403,
+   "first_contact": 36,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i20_s7000020_40dcae84_ok.mp4"
+  },
+  {
+   "task": 0,
+   "init": 22,
+   "seed": 7000022,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 84,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 28,
+   "rms_mm_first_window": 0.21596554441052096,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t0_i22_s7000022_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 0,
+   "seed": 7001000,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 87,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 24,
+   "rms_mm_first_window": 0.12604615027858618,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i0_s7001000_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 2,
+   "seed": 7001002,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 94,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 44,
+   "rms_mm_first_window": 0.13817342344618977,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i2_s7001002_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 4,
+   "seed": 7001004,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 27,
+   "rms_mm_first_window": 0.17916061942154243,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i4_s7001004_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 6,
+   "seed": 7001006,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 95,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 37,
+   "rms_mm_first_window": 0.119577096095066,
+   "first_contact": 34,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i6_s7001006_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 8,
+   "seed": 7001008,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 50,
+   "rms_mm_first_window": 0.055370252761149256,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i8_s7001008_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 10,
+   "seed": 7001010,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 85,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 48,
+   "rms_mm_first_window": 0.17622555649940536,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i10_s7001010_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 12,
+   "seed": 7001012,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 90,
+   "ok": true,
+   "steps": 100,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 21,
+   "rms_mm_first_window": 0.09513615977332988,
+   "first_contact": 37,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i12_s7001012_40dcae84_ok.mp4"
+  },
+  {
+   "task": 1,
+   "init": 14,
+   "seed": 7001014,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 87,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 53,
+   "rms_mm_first_window": 0.13911655077237234,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i14_s7001014_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 16,
+   "seed": 7001016,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 87,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 25,
+   "rms_mm_first_window": 0.1021151238241831,
+   "first_contact": 37,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i16_s7001016_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 18,
+   "seed": 7001018,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 90,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 42,
+   "rms_mm_first_window": 0.09535235172592278,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i18_s7001018_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 20,
+   "seed": 7001020,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 82,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 35,
+   "rms_mm_first_window": 0.14948496249662563,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i20_s7001020_40dcae84_fail.mp4"
+  },
+  {
+   "task": 1,
+   "init": 22,
+   "seed": 7001022,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 92,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 21,
+   "rms_mm_first_window": 0.10143261879395477,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t1_i22_s7001022_40dcae84_fail.mp4"
+  },
+  {
+   "task": 2,
+   "init": 0,
+   "seed": 7002000,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 87,
+   "ok": true,
+   "steps": 87,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.284,
+     0.337
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 33,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i0_s7002000_40dcae84_ok.mp4"
+  },
+  {
+   "task": 2,
+   "init": 2,
+   "seed": 7002002,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 75,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 29,
+   "rms_mm_first_window": 0.3099644024592194,
+   "first_contact": 28,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i2_s7002002_40dcae84_fail.mp4"
+  },
+  {
+   "task": 2,
+   "init": 4,
+   "seed": 7002004,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 85,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 47,
+   "rms_mm_first_window": 0.11996335644615148,
+   "first_contact": 40,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i4_s7002004_40dcae84_fail.mp4"
+  },
+  {
+   "task": 2,
+   "init": 6,
+   "seed": 7002006,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 151,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 29,
+   "rms_mm_first_window": 0.1328882218935429,
+   "first_contact": 88,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i6_s7002006_40dcae84_fail.mp4"
+  },
+  {
+   "task": 2,
+   "init": 8,
+   "seed": 7002008,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 86,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.08425750670299045,
+   "first_contact": 35,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i8_s7002008_40dcae84_fail.mp4"
+  },
+  {
+   "task": 2,
+   "init": 10,
+   "seed": 7002010,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 84,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 23,
+   "rms_mm_first_window": 0.15492891855761776,
+   "first_contact": 28,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i10_s7002010_40dcae84_fail.mp4"
+  },
+  {
+   "task": 2,
+   "init": 12,
+   "seed": 7002012,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 86,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 71,
+   "rms_mm_first_window": 0.18992056414093064,
+   "first_contact": 33,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i12_s7002012_40dcae84_fail.mp4"
+  },
+  {
+   "task": 2,
+   "init": 14,
+   "seed": 7002014,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 82,
+   "ok": true,
+   "steps": 83,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.25,
+     0.306
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 34,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i14_s7002014_40dcae84_ok.mp4"
+  },
+  {
+   "task": 2,
+   "init": 16,
+   "seed": 7002016,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 84,
+   "ok": true,
+   "steps": 82,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.276,
+     0.332
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 37,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i16_s7002016_40dcae84_ok.mp4"
+  },
+  {
+   "task": 2,
+   "init": 18,
+   "seed": 7002018,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 88,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 27,
+   "rms_mm_first_window": 0.137782189262179,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i18_s7002018_40dcae84_fail.mp4"
+  },
+  {
+   "task": 2,
+   "init": 20,
+   "seed": 7002020,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 80,
+   "ok": true,
+   "steps": 80,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.288,
+     0.342
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 39,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i20_s7002020_40dcae84_ok.mp4"
+  },
+  {
+   "task": 2,
+   "init": 22,
+   "seed": 7002022,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 77,
+   "ok": true,
+   "steps": 77,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.281,
+     0.336
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 35,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t2_i22_s7002022_40dcae84_ok.mp4"
+  },
+  {
+   "task": 3,
+   "init": 0,
+   "seed": 7003000,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 27,
+   "rms_mm_first_window": 0.08067017211409652,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i0_s7003000_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 2,
+   "seed": 7003002,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 26,
+   "rms_mm_first_window": 0.05742029373663842,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i2_s7003002_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 4,
+   "seed": 7003004,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 39,
+   "rms_mm_first_window": 0.13183667699447543,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i4_s7003004_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 6,
+   "seed": 7003006,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 39,
+   "rms_mm_first_window": 0.13227471077965333,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i6_s7003006_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 8,
+   "seed": 7003008,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 90,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 43,
+   "rms_mm_first_window": 0.07009713617287669,
+   "first_contact": 40,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i8_s7003008_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 10,
+   "seed": 7003010,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 89,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 40,
+   "rms_mm_first_window": 0.046366239701526375,
+   "first_contact": 39,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i10_s7003010_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 12,
+   "seed": 7003012,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 47,
+   "rms_mm_first_window": 0.07740626478116193,
+   "first_contact": 120,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i12_s7003012_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 14,
+   "seed": 7003014,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 42,
+   "rms_mm_first_window": 0.12140046007671833,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i14_s7003014_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 16,
+   "seed": 7003016,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 123,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 23,
+   "rms_mm_first_window": 0.17124475969981792,
+   "first_contact": 43,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i16_s7003016_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 18,
+   "seed": 7003018,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 89,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 37,
+   "rms_mm_first_window": 0.144239442611811,
+   "first_contact": 39,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i18_s7003018_40dcae84_fail.mp4"
+  },
+  {
+   "task": 3,
+   "init": 20,
+   "seed": 7003020,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 138,
+   "ok": true,
+   "steps": 254,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 25,
+   "rms_mm_first_window": 0.0682870423095122,
+   "first_contact": 39,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i20_s7003020_40dcae84_ok.mp4"
+  },
+  {
+   "task": 3,
+   "init": 22,
+   "seed": 7003022,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 35,
+   "rms_mm_first_window": 0.12171821999395008,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t3_i22_s7003022_40dcae84_fail.mp4"
+  },
+  {
+   "task": 4,
+   "init": 0,
+   "seed": 7004000,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 79,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 37,
+   "rms_mm_first_window": 0.0860689505955364,
+   "first_contact": 35,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i0_s7004000_40dcae84_fail.mp4"
+  },
+  {
+   "task": 4,
+   "init": 2,
+   "seed": 7004002,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 83,
+   "ok": true,
+   "steps": 82,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.156,
+     0.173
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 45,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i2_s7004002_40dcae84_ok.mp4"
+  },
+  {
+   "task": 4,
+   "init": 4,
+   "seed": 7004004,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 75,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 69,
+   "rms_mm_first_window": 0.033107002438319995,
+   "first_contact": 41,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i4_s7004004_40dcae84_fail.mp4"
+  },
+  {
+   "task": 4,
+   "init": 6,
+   "seed": 7004006,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 74,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 45,
+   "rms_mm_first_window": 0.08063953376706445,
+   "first_contact": 31,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i6_s7004006_40dcae84_fail.mp4"
+  },
+  {
+   "task": 4,
+   "init": 8,
+   "seed": 7004008,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 75,
+   "ok": true,
+   "steps": 75,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.146,
+     0.166
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 39,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i8_s7004008_40dcae84_ok.mp4"
+  },
+  {
+   "task": 4,
+   "init": 10,
+   "seed": 7004010,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 32,
+   "rms_mm_first_window": 0.1072480800403661,
+   "first_contact": 31,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i10_s7004010_40dcae84_fail.mp4"
+  },
+  {
+   "task": 4,
+   "init": 12,
+   "seed": 7004012,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 78,
+   "ok": true,
+   "steps": 151,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 35,
+   "rms_mm_first_window": 0.12223002930626402,
+   "first_contact": 34,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i12_s7004012_40dcae84_ok.mp4"
+  },
+  {
+   "task": 4,
+   "init": 14,
+   "seed": 7004014,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 74,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 31,
+   "rms_mm_first_window": 0.11444113293430666,
+   "first_contact": 28,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i14_s7004014_40dcae84_fail.mp4"
+  },
+  {
+   "task": 4,
+   "init": 16,
+   "seed": 7004016,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.149,
+     0.169
+    ]
+   },
+   "div_step": 176,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 35,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i16_s7004016_40dcae84_fail.mp4"
+  },
+  {
+   "task": 4,
+   "init": 18,
+   "seed": 7004018,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.163,
+     0.181
+    ]
+   },
+   "div_step": 200,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 39,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i18_s7004018_40dcae84_fail.mp4"
+  },
+  {
+   "task": 4,
+   "init": 20,
+   "seed": 7004020,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 75,
+   "ok": true,
+   "steps": 75,
+   "applied": false,
+   "event": {
+    "t": 1,
+    "kind": "interaction_skipped",
+    "why": "interpenetration",
+    "goal_dist": [
+     0.128,
+     0.155
+    ]
+   },
+   "div_step": null,
+   "rms_mm_first_window": 0.0,
+   "first_contact": 40,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i20_s7004020_40dcae84_ok.mp4"
+  },
+  {
+   "task": 4,
+   "init": 22,
+   "seed": 7004022,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 74,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 65,
+   "rms_mm_first_window": 0.07496460328097806,
+   "first_contact": 42,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t4_i22_s7004022_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 0,
+   "seed": 7005000,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 136,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 58,
+   "rms_mm_first_window": 0.13346122437974448,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i0_s7005000_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 2,
+   "seed": 7005002,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 160,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 49,
+   "rms_mm_first_window": 0.2651793049483466,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i2_s7005002_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 4,
+   "seed": 7005004,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 62,
+   "rms_mm_first_window": 0.08313564032933671,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i4_s7005004_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 6,
+   "seed": 7005006,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 129,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 38,
+   "rms_mm_first_window": 0.04121050469363002,
+   "first_contact": 79,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i6_s7005006_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 8,
+   "seed": 7005008,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 150,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 56,
+   "rms_mm_first_window": 0.07453175649657968,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i8_s7005008_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 10,
+   "seed": 7005010,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 152,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 55,
+   "rms_mm_first_window": 0.11102020278633401,
+   "first_contact": 85,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i10_s7005010_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 12,
+   "seed": 7005012,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 143,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 67,
+   "rms_mm_first_window": 0.0414467913337291,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i12_s7005012_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 14,
+   "seed": 7005014,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 140,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 46,
+   "rms_mm_first_window": 0.1197975422569442,
+   "first_contact": null,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i14_s7005014_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 16,
+   "seed": 7005016,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 51,
+   "rms_mm_first_window": 0.20806674366327224,
+   "first_contact": 90,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i16_s7005016_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 18,
+   "seed": 7005018,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 142,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 39,
+   "rms_mm_first_window": 0.1861686629171087,
+   "first_contact": 77,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i18_s7005018_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 20,
+   "seed": 7005020,
+   "error": null,
+   "nominal_ok": true,
+   "steps_nominal": 218,
+   "ok": false,
+   "steps": 300,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 57,
+   "rms_mm_first_window": 0.08762060947805683,
+   "first_contact": 53,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i20_s7005020_40dcae84_fail.mp4"
+  },
+  {
+   "task": 5,
+   "init": 22,
+   "seed": 7005022,
+   "error": null,
+   "nominal_ok": false,
+   "steps_nominal": 300,
+   "ok": true,
+   "steps": 154,
+   "applied": true,
+   "event": {
+    "t": 1,
+    "kind": "interaction",
+    "mag": 0.06
+   },
+   "div_step": 68,
+   "rms_mm_first_window": 0.11771891919665418,
+   "first_contact": 72,
+   "video": "/Users/user/Downloads/warrant/warrant-rt/results/mac/f2_disturb_r10_a1/videos/t5_i22_s7005022_40dcae84_ok.mp4"
+  }
+ ]
+}

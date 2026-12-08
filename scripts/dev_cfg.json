@@ -1,0 +1,2 @@
+{"n_calib": 20, "search_budget": 90, "batch": 30, "p_nominal_group": 0.5, "n_confirm": 3, "min_fail": 2,
+ "confirm_cap": 12, "n_ablate": 3, "restore_frac": 0.5, "ablate_cap": 8, "max_crash_share": 0.05, "max_invalid_share": 0.25}

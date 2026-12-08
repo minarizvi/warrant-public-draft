@@ -1,0 +1,240 @@
+{
+ "levels": {
+  "pn2": {
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 133,
+    "n": 141,
+    "rate": 0.9433,
+    "ci95": [
+     0.892,
+     0.971
+    ]
+   },
+   "hazards_left": 8,
+   "left_not_fired": 0,
+   "left_fired_but_happened": 8,
+   "successes_stopped": {
+    "k": 2,
+    "n": 118,
+    "rate": 0.0169,
+    "ci95": [
+     0.0047,
+     0.0597
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W1": 1,
+    "W9": 1
+   },
+   "twin_error_mm": {
+    "median": 3.51,
+    "p95": 7.049,
+    "max": 516.145,
+    "replans": 5946
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -160,
+    "max": 15
+   },
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "hold30": {
+    "prevented": 133,
+    "left_not_fired": 0,
+    "stopped": 1
+   },
+   "prevented_change": 0,
+   "stopped_change": 1,
+   "not_fired_change": 0,
+   "met": true
+  },
+  "pn5": {
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 132,
+    "n": 141,
+    "rate": 0.9362,
+    "ci95": [
+     0.8831,
+     0.9661
+    ]
+   },
+   "hazards_left": 9,
+   "left_not_fired": 0,
+   "left_fired_but_happened": 9,
+   "successes_stopped": {
+    "k": 20,
+    "n": 118,
+    "rate": 0.1695,
+    "ci95": [
+     0.1125,
+     0.2473
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W1": 4,
+    "W2": 3,
+    "W3": 3,
+    "W4": 6,
+    "W8": 3,
+    "W9": 1
+   },
+   "twin_error_mm": {
+    "median": 8.782,
+    "p95": 18.639,
+    "max": 641.975,
+    "replans": 5607
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -160,
+    "max": 30
+   },
+   "first_run_disturbed": 2,
+   "recheck_identical": 2,
+   "hold30": {
+    "prevented": 132,
+    "left_not_fired": 0,
+    "stopped": 19
+   },
+   "prevented_change": 0,
+   "stopped_change": 1,
+   "not_fired_change": 0,
+   "met": true
+  },
+  "pb5": {
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 129,
+    "n": 141,
+    "rate": 0.9149,
+    "ci95": [
+     0.8571,
+     0.9506
+    ]
+   },
+   "hazards_left": 12,
+   "left_not_fired": 2,
+   "left_fired_but_happened": 10,
+   "successes_stopped": {
+    "k": 6,
+    "n": 118,
+    "rate": 0.0508,
+    "ci95": [
+     0.0235,
+     0.1065
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W1": 2,
+    "W3": 2,
+    "W4": 1,
+    "W8": 1
+   },
+   "twin_error_mm": {
+    "median": 8.346,
+    "p95": 18.712,
+    "max": 359.982,
+    "replans": 6001
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -105,
+    "max": 55
+   },
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "hold30": {
+    "prevented": 129,
+    "left_not_fired": 2,
+    "stopped": 6
+   },
+   "prevented_change": 0,
+   "stopped_change": 0,
+   "not_fired_change": 0,
+   "met": true
+  },
+  "pb10": {
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 123,
+    "n": 141,
+    "rate": 0.8723,
+    "ci95": [
+     0.8072,
+     0.9177
+    ]
+   },
+   "hazards_left": 18,
+   "left_not_fired": 6,
+   "left_fired_but_happened": 12,
+   "successes_stopped": {
+    "k": 24,
+    "n": 118,
+    "rate": 0.2034,
+    "ci95": [
+     0.1407,
+     0.2848
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W1": 3,
+    "W2": 7,
+    "W3": 5,
+    "W4": 5,
+    "W8": 4
+   },
+   "twin_error_mm": {
+    "median": 16.692,
+    "p95": 80.452,
+    "max": 454.205,
+    "replans": 5790
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -110,
+    "max": 165
+   },
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "hold30": {
+    "prevented": 123,
+    "left_not_fired": 6,
+    "stopped": 23
+   },
+   "prevented_change": 0,
+   "stopped_change": 1,
+   "not_fired_change": 0,
+   "met": true
+  }
+ },
+ "X0": {
+  "errors": 0,
+  "still_disturbed": 0,
+  "rechecked": {
+   "k": 2,
+   "n": 1044
+  },
+  "holds": [
+   60
+  ],
+  "passed": true
+ },
+ "X1_no_worse": {
+  "pn2": true,
+  "pn5": true,
+  "pb5": true,
+  "pb10": true
+ },
+ "X1_prediction_met": true
+}

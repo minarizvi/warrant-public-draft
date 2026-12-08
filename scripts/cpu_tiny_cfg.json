@@ -1,0 +1,2 @@
+{"n_calib": 4, "search_budget": 8, "batch": 4, "n_confirm": 2, "min_fail": 2, "confirm_cap": 2,
+ "n_ablate": 1, "ablate_cap": 2, "max_crash_share": 0.5}

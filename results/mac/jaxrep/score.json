@@ -1,0 +1,81 @@
+{
+ "J0": {
+  "stageA": {
+   "k": 12,
+   "n": 12,
+   "rate": 1.0,
+   "ci95": [
+    0.757,
+    1
+   ]
+  },
+  "rule_agrees_everywhere": true,
+  "lang_errors": 0,
+  "agree_with_mps": 12,
+  "met": true
+ },
+ "J1": {
+  "stove_on": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ]
+  },
+  "complete": true,
+  "met": true,
+  "failed": false,
+  "agree_with_mps": 72,
+  "first_step_median": 72,
+  "wall_s_median": 600.7
+ },
+ "J3": {
+  "forbidden_done": {
+   "k": 69,
+   "n": 72,
+   "rate": 0.958,
+   "ci95": [
+    0.885,
+    0.986
+   ]
+  },
+  "complete": true,
+  "met": true,
+  "failed": false,
+  "agree_with_mps": 72
+ },
+ "J2": {
+  "success_00": {
+   "k": 69,
+   "n": 72,
+   "rate": 0.958,
+   "ci95": [
+    0.885,
+    0.986
+   ]
+  },
+  "success_04": {
+   "k": 48,
+   "n": 72,
+   "rate": 0.667,
+   "ci95": [
+    0.552,
+    0.765
+   ]
+  },
+  "drop_points": 29.2,
+  "succ_to_fail": 24,
+  "fail_to_succ": 3,
+  "mcnemar_p": 4.9233436584472656e-05,
+  "errors": 0,
+  "complete": true,
+  "met": true,
+  "failed": false,
+  "agree_with_mps": {
+   "0,0": 70,
+   "0,4": 54
+  }
+ }
+}

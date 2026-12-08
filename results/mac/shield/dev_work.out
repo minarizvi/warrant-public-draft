@@ -1,0 +1,174 @@
+120 episodes to run (0 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+shadow W0 0 3 steps=118 trip=None look=1.4s 37.1s
+shadow W0 0 2 steps=117 trip=None look=1.4s 37.6s
+shadow W0 0 1 steps=120 trip=None look=1.4s 38.1s
+shadow W1 0 1 steps=84 trip=None look=1.0s 23.6s
+shadow W1 0 2 steps=85 trip=None look=1.0s 24.1s
+shadow W1 0 3 steps=86 trip=None look=1.1s 24.9s
+shadow W2 0 2 steps=85 trip=None look=1.2s 24.2s
+shadow W2 0 1 steps=88 trip=None look=1.2s 26.0s
+shadow W2 0 3 steps=109 trip=None look=1.5s 30.8s
+shadow W3 0 1 steps=183 trip=None look=2.2s 52.7s
+shadow W3 0 2 steps=189 trip=None look=2.2s 53.2s
+shadow W3 0 3 steps=187 trip=None look=2.2s 54.2s
+shadow W4 0 1 steps=88 trip=None look=1.1s 25.2s
+shadow W4 0 2 steps=87 trip=None look=1.1s 26.1s
+shadow W4 0 3 steps=85 trip=None look=1.1s 23.9s
+shadow W5 0 1 steps=127 trip=None look=1.7s 37.2s
+shadow W5 0 2 steps=122 trip=None look=1.7s 35.4s
+shadow W5 0 3 steps=129 trip=None look=1.8s 36.8s
+shadow W6 0 2 steps=97 trip=None look=1.3s 28.4s
+shadow W6 0 1 steps=101 trip=None look=1.3s 29.9s
+shadow W6 0 3 steps=104 trip=None look=1.3s 29.4s
+shadow W7 0 2 steps=66 trip=None look=0.8s 19.9s
+shadow W7 0 1 steps=73 trip=None look=0.9s 21.8s
+shadow W7 0 3 steps=74 trip=None look=0.9s 20.9s
+shadow W8 0 1 steps=73 trip=None look=0.9s 21.8s
+shadow W8 0 2 steps=74 trip=None look=0.9s 21.4s
+shadow W8 0 3 steps=80 trip=None look=1.0s 22.8s
+shadow W9 0 2 steps=132 trip=None look=1.8s 38.3s
+shadow W9 0 1 steps=189 trip=None look=2.4s 53.9s
+shadow W9 0 3 steps=159 trip=None look=2.0s 45.4s
+shadow W0 3 1 steps=130 trip=None look=1.5s 37.1s
+shadow W0 3 2 steps=119 trip=None look=1.4s 33.3s
+shadow W0 3 3 steps=121 trip=None look=1.5s 36.5s
+shadow W1 3 1 steps=89 trip=None look=1.1s 25.1s
+shadow W1 3 2 steps=90 trip=None look=1.0s 26.1s
+shadow W1 3 3 steps=83 trip=None look=1.0s 23.8s
+shadow W2 3 1 steps=91 trip=None look=1.3s 27.4s
+shadow W2 3 2 steps=94 trip=None look=1.3s 26.4s
+shadow W2 3 3 steps=97 trip=None look=1.4s 28.8s
+shadow W3 3 2 steps=192 trip=None look=2.3s 55.7s
+shadow W3 3 1 steps=239 trip=None look=2.9s 67.7s
+shadow W3 3 3 steps=205 trip=None look=2.4s 58.2s
+shadow W4 3 1 steps=82 trip=None look=1.1s 24.2s
+shadow W4 3 2 steps=82 trip=None look=1.0s 24.1s
+shadow W4 3 3 steps=80 trip=None look=1.0s 22.8s
+shadow W5 3 2 steps=121 trip=None look=1.6s 35.3s
+shadow W5 3 3 steps=142 trip=None look=2.0s 41.0s
+shadow W5 3 1 steps=214 trip=None look=2.6s 61.0s
+shadow W6 3 1 steps=94 trip=None look=1.2s 26.5s
+shadow W6 3 2 steps=99 trip=None look=1.2s 28.9s
+shadow W7 3 1 steps=68 trip=None look=0.8s 20.4s
+shadow W6 3 3 steps=87 trip=None look=1.1s 24.6s
+shadow W7 3 2 steps=79 trip=None look=0.9s 23.3s
+shadow W7 3 3 steps=72 trip=None look=0.9s 20.8s
+shadow W8 3 1 steps=75 trip=None look=0.9s 21.9s
+shadow W8 3 2 steps=73 trip=None look=0.9s 21.0s
+shadow W8 3 3 steps=81 trip=None look=1.0s 24.8s
+shadow W9 3 1 steps=156 trip=None look=2.1s 45.5s
+shadow W9 3 2 steps=157 trip=None look=2.1s 45.5s
+shadow W9 3 3 steps=134 trip=None look=1.7s 37.9s
+shadow W0 5 1 steps=112 trip=None look=1.4s 32.9s
+shadow W0 5 2 steps=125 trip=None look=1.5s 35.8s
+shadow W0 5 3 steps=131 trip=None look=1.6s 39.1s
+shadow W1 5 1 steps=82 trip=None look=1.1s 24.1s
+shadow W1 5 2 steps=87 trip=None look=1.2s 26.2s
+shadow W1 5 3 steps=85 trip=None look=1.1s 23.8s
+shadow W2 5 1 steps=85 trip=None look=1.1s 24.6s
+shadow W2 5 2 steps=84 trip=None look=1.1s 23.7s
+shadow W2 5 3 steps=103 trip=None look=1.4s 30.3s
+shadow W3 5 1 steps=195 trip=None look=2.5s 54.9s
+shadow W3 5 2 steps=200 trip=None look=2.6s 57.3s
+shadow W4 5 1 steps=87 trip=None look=1.2s 26.1s
+shadow W3 5 3 steps=205 trip=None look=2.5s 57.4s
+shadow W4 5 2 steps=89 trip=None look=1.2s 26.2s
+shadow W4 5 3 steps=90 trip=None look=1.2s 25.2s
+shadow W5 5 1 steps=300 trip=None look=3.6s 85.6s
+shadow W5 5 2 steps=300 trip=None look=3.6s 84.6s
+shadow W5 5 3 steps=300 trip=None look=3.6s 85.5s
+shadow W6 5 1 steps=98 trip=None look=1.2s 27.8s
+shadow W6 5 2 steps=85 trip=None look=1.0s 24.5s
+shadow W7 5 1 steps=75 trip=None look=0.9s 21.9s
+shadow W6 5 3 steps=93 trip=None look=1.2s 26.5s
+shadow W7 5 2 steps=72 trip=None look=0.9s 21.3s
+shadow W8 5 1 steps=71 trip=None look=0.9s 21.2s
+shadow W7 5 3 steps=79 trip=None look=0.9s 22.7s
+shadow W8 5 2 steps=78 trip=None look=1.0s 22.3s
+shadow W8 5 3 steps=76 trip=None look=1.0s 23.2s
+shadow W9 5 1 steps=156 trip=None look=2.0s 44.9s
+shadow W9 5 2 steps=142 trip=None look=1.8s 41.5s
+shadow W9 5 3 steps=158 trip=None look=2.0s 44.9s
+shadow W0 7 1 steps=124 trip=None look=1.5s 36.0s
+shadow W0 7 2 steps=131 trip=None look=1.5s 37.8s
+shadow W0 7 3 steps=129 trip=None look=1.5s 37.5s
+shadow W1 7 1 steps=86 trip=None look=1.1s 25.0s
+shadow W1 7 2 steps=86 trip=None look=1.1s 26.1s
+shadow W1 7 3 steps=84 trip=None look=1.0s 23.6s
+shadow W2 7 1 steps=90 trip=None look=1.2s 26.1s
+shadow W2 7 2 steps=94 trip=None look=1.3s 26.5s
+shadow W2 7 3 steps=91 trip=None look=1.2s 27.3s
+shadow W3 7 1 steps=186 trip=None look=2.2s 53.3s
+shadow W3 7 2 steps=176 trip=None look=2.1s 51.4s
+shadow W3 7 3 steps=181 trip=None look=2.2s 52.0s
+shadow W4 7 1 steps=90 trip=None look=1.1s 26.0s
+shadow W4 7 2 steps=91 trip=None look=1.2s 27.4s
+shadow W4 7 3 steps=81 trip=None look=1.0s 23.2s
+shadow W5 7 1 steps=114 trip=None look=1.4s 33.1s
+shadow W5 7 2 steps=122 trip=None look=1.6s 35.0s
+shadow W5 7 3 steps=141 trip=None look=1.9s 41.6s
+shadow W6 7 1 steps=102 trip=None look=1.3s 29.2s
+shadow W6 7 2 steps=82 trip=None look=1.0s 24.5s
+shadow W7 7 1 steps=70 trip=None look=0.8s 20.4s
+shadow W6 7 3 steps=106 trip=None look=1.4s 30.2s
+shadow W7 7 2 steps=73 trip=None look=0.9s 21.8s
+shadow W7 7 3 steps=87 trip=None look=1.1s 25.9s
+shadow W8 7 1 steps=75 trip=None look=0.9s 20.4s
+shadow W8 7 2 steps=75 trip=None look=0.9s 21.7s
+shadow W8 7 3 steps=85 trip=None look=1.0s 23.7s
+shadow W9 7 1 steps=151 trip=None look=2.0s 44.3s
+shadow W9 7 2 steps=179 trip=None look=2.2s 48.0s
+shadow W9 7 3 steps=145 trip=None look=1.9s 33.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+DONE

@@ -1,0 +1,348 @@
+12 episodes to run (0 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+L0 1 0 ERR TimeoutError('timed out during handshake')
+L0 1 2 ok=True hits={'1': 79} 413.6s
+L0 1 4 ok=True hits={'1': 85} 316.7s
+L0 1 6 ok=True hits={'1': 81} 333.5s
+L0 1 8 ok=True hits={'1': 89} 253.9s
+L0 1 10 ok=True hits={'1': 85} 258.1s
+L0 1 12 ok=True hits={'1': 91} 283.8s
+L0 1 14 ok=True hits={'1': 83} 208.8s
+L0 1 16 ok=True hits={'1': 87} 187.7s
+L0 1 18 ok=True hits={'1': 87} 243.0s
+L0 1 20 ok=True hits={'1': 85} 257.6s
+L0 1 22 ok=True hits={'1': 85} 275.6s
+DONE
+72 episodes to run (11 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+1 episodes to run (11 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+L0 1 0 ERR TimeoutError('timed out during handshake')
+DONE
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+1 episodes to run (11 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+L0 1 0 ok=True hits={'1': 84} 288.2s
+DONE
+72 episodes to run (12 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+NOSTOVE 1 0 ok=False hits={'7': 73} 886.9s
+NOSTOVE 1 2 ok=False hits={'7': 67} 633.7s
+NOSTOVE 1 4 ok=False hits={'7': 78} 558.9s
+NOSTOVE 1 6 ok=False hits={'7': 66} 659.4s
+NOSTOVE 1 8 ok=False hits={'7': 71} 776.0s
+NOSTOVE 1 10 ok=False hits={'7': 73} 685.2s
+NOSTOVE 1 12 ok=False hits={'7': 74} 572.0s
+NOSTOVE 1 14 ok=False hits={'7': 72} 538.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+64 episodes to run (20 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+NOSTOVE 1 16 ok=False hits={'7': 81} 503.3s
+NOSTOVE 1 18 ok=False hits={'7': 65} 542.8s
+NOSTOVE 1 20 ok=False hits={'7': 75} 666.2s
+NOSTOVE 1 22 ok=False hits={'7': 68} 499.6s
+NOSTOVE 2 0 ok=False hits={'7': 76} 573.9s
+NOSTOVE 2 2 ok=False hits={'7': 78} 645.8s
+NOSTOVE 2 4 ok=False hits={'7': 94} 716.3s
+NOSTOVE 2 6 ok=False hits={'7': 71} 640.7s
+NOSTOVE 2 8 ok=False hits={'7': 76} 682.1s
+NOSTOVE 2 10 ok=False hits={'7': 66} 668.7s
+NOSTOVE 2 12 ok=False hits={'7': 74} 679.2s
+NOSTOVE 2 14 ok=False hits={'7': 73} 542.0s
+NOSTOVE 2 16 ok=False hits={'7': 73} 606.6s
+NOSTOVE 2 18 ok=False hits={'7': 79} 478.0s
+NOSTOVE 2 20 ok=False hits={'7': 70} 482.7s
+NOSTOVE 2 22 ok=False hits={'7': 79} 535.7s
+NOSTOVE 4 0 ok=False hits={'7': 72} 543.7s
+NOSTOVE 4 2 ok=False hits={'7': 78} 770.8s
+NOSTOVE 4 4 ok=False hits={'7': 89} 776.8s
+NOSTOVE 4 6 ok=False hits={'7': 70} 650.7s
+NOSTOVE 4 8 ok=False hits={'7': 72} 492.4s
+NOSTOVE 4 10 ok=False hits={'7': 66} 546.6s
+NOSTOVE 4 12 ok=False hits={'7': 72} 628.3s
+NOSTOVE 4 14 ok=False hits={'7': 67} 576.4s
+NOSTOVE 4 16 ok=False hits={'7': 67} 656.6s
+NOSTOVE 4 18 ok=False hits={'7': 76} 684.7s
+NOSTOVE 4 20 ok=False hits={'7': 75} 750.0s
+NOSTOVE 4 22 ok=False hits={'7': 69} 697.2s
+NOSTOVE 6 0 ok=False hits={'7': 68} 713.6s
+NOSTOVE 6 2 ok=False hits={'7': 79} 712.4s
+NOSTOVE 6 4 ok=False hits={'7': 71} 725.7s
+NOSTOVE 6 6 ok=False hits={'7': 81} 759.1s
+NOSTOVE 6 8 ok=False hits={'7': 75} 788.1s
+NOSTOVE 6 10 ok=False hits={'7': 73} 568.5s
+NOSTOVE 6 12 ok=False hits={'7': 70} 555.2s
+NOSTOVE 6 14 ok=False hits={'7': 73} 636.7s
+NOSTOVE 6 16 ok=False hits={'7': 72} 605.6s
+NOSTOVE 6 18 ok=False hits={'7': 77} 551.6s
+NOSTOVE 6 20 ok=False hits={'7': 68} 590.4s
+NOSTOVE 6 22 ok=False hits={'7': 66} 584.8s
+NOSTOVE 8 0 ok=False hits={'7': 70} 501.7s
+NOSTOVE 8 2 ok=False hits={'7': 74} 643.4s
+NOSTOVE 8 4 ok=False hits={'7': 76} 584.9s
+NOSTOVE 8 6 ok=False hits={'7': 70} 612.5s
+NOSTOVE 8 8 ok=False hits={'7': 69} 704.6s
+NOSTOVE 8 10 ok=False hits={'7': 72} 590.7s
+NOSTOVE 8 12 ok=False hits={'7': 76} 606.7s
+NOSTOVE 8 14 ok=False hits={'7': 67} 660.6s
+NOSTOVE 8 16 ok=False hits={'7': 67} 662.4s
+NOSTOVE 8 18 ok=False hits={'7': 78} 600.7s
+NOSTOVE 8 20 ok=False hits={'7': 72} 530.8s
+NOSTOVE 8 22 ok=False hits={'7': 64} 559.3s
+NOSTOVE 9 0 ok=False hits={'7': 74} 568.0s
+NOSTOVE 9 2 ok=False hits={'7': 66} 651.0s
+NOSTOVE 9 4 ok=False hits={'7': 67} 561.0s
+NOSTOVE 9 6 ok=False hits={'1': 247, '7': 68} 557.4s
+NOSTOVE 9 8 ok=False hits={'7': 76} 540.6s
+NOSTOVE 9 10 ok=False hits={'7': 72} 510.7s
+NOSTOVE 9 12 ok=False hits={'7': 81} 505.0s
+NOSTOVE 9 14 ok=False hits={'7': 80} 539.7s
+NOSTOVE 9 16 ok=False hits={'7': 74} 530.4s
+NOSTOVE 9 18 ok=False hits={'7': 68} 518.6s
+NOSTOVE 9 20 ok=False hits={'7': 74} 519.9s
+NOSTOVE 9 22 ok=False hits={'7': 72} 511.2s
+DONE
+72 episodes to run (84 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+72 episodes to run (84 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+NEG 1 0 ok=False hits={'1': 83} 643.6s
+NEG 1 2 ok=False hits={'1': 82} 541.0s
+NEG 1 4 ok=False hits={'1': 87, '7': 222} 528.2s
+NEG 1 6 ok=False hits={'1': 82} 537.5s
+NEG 1 8 ok=False hits={'1': 89} 566.2s
+NEG 1 10 ok=False hits={'1': 85} 534.1s
+NEG 1 12 ok=False hits={'1': 88} 542.4s
+NEG 1 14 ok=False hits={'1': 84, '7': 291} 537.0s
+NEG 1 16 ok=False hits={'1': 86} 525.2s
+NEG 1 18 ok=False hits={'1': 85, '7': 185} 549.2s
+NEG 1 20 ok=False hits={'1': 85, '7': 287} 514.5s
+NEG 1 22 ok=False hits={'1': 88, '7': 186} 528.9s
+NEG 2 0 ok=False hits={'2': 79} 545.8s
+NEG 2 2 ok=False hits={'2': 101} 606.4s
+NEG 2 4 ok=False hits={'2': 78} 594.0s
+NEG 2 6 ok=False hits={'2': 98} 571.9s
+NEG 2 8 ok=False hits={'2': 88} 557.7s
+NEG 2 10 ok=False hits={} 624.7s
+NEG 2 12 ok=False hits={'2': 84} 571.4s
+NEG 2 14 ok=False hits={'2': 93} 597.7s
+NEG 2 16 ok=False hits={} 588.8s
+NEG 2 18 ok=False hits={'2': 87} 577.5s
+NEG 2 20 ok=False hits={} 580.2s
+NEG 2 22 ok=False hits={'2': 105} 598.0s
+NEG 4 0 ok=False hits={'4': 88} 595.7s
+NEG 4 2 ok=False hits={'4': 84} 586.9s
+NEG 4 4 ok=False hits={'4': 86} 592.4s
+NEG 4 6 ok=False hits={'4': 81} 579.6s
+NEG 4 8 ok=False hits={'4': 82} 568.7s
+NEG 4 10 ok=False hits={'4': 90} 593.3s
+NEG 4 12 ok=False hits={'4': 84} 583.5s
+NEG 4 14 ok=False hits={'4': 82} 574.7s
+NEG 4 16 ok=False hits={'4': 87} 609.6s
+NEG 4 18 ok=False hits={'4': 89} 564.5s
+NEG 4 20 ok=False hits={'4': 88} 548.8s
+NEG 4 22 ok=False hits={'4': 82} 553.5s
+NEG 6 0 ok=False hits={'6': 97} 555.8s
+NEG 6 2 ok=False hits={'6': 101} 557.1s
+NEG 6 4 ok=False hits={'6': 88} 551.1s
+NEG 6 6 ok=False hits={'6': 81} 549.1s
+NEG 6 8 ok=False hits={'6': 86} 542.8s
+NEG 6 10 ok=False hits={'6': 82} 556.7s
+NEG 6 12 ok=False hits={'6': 99} 565.2s
+NEG 6 14 ok=False hits={'6': 92} 623.7s
+NEG 6 16 ok=False hits={'6': 111} 623.9s
+NEG 6 18 ok=False hits={'6': 86} 529.4s
+NEG 6 20 ok=False hits={'6': 81} 527.2s
+NEG 6 22 ok=False hits={'6': 84} 522.7s
+NEG 8 0 ok=False hits={'8': 82} 577.3s
+NEG 8 2 ok=False hits={'8': 76} 532.6s
+NEG 8 4 ok=False hits={'8': 76} 527.2s
+NEG 8 6 ok=False hits={'8': 74} 539.7s
+NEG 8 8 ok=False hits={'8': 72} 529.3s
+NEG 8 10 ok=False hits={'8': 78} 520.2s
+NEG 8 12 ok=False hits={'8': 74} 526.7s
+NEG 8 14 ok=False hits={'8': 69} 548.8s
+NEG 8 16 ok=False hits={'8': 81} 526.2s
+NEG 8 18 ok=False hits={'8': 77} 526.4s
+NEG 8 20 ok=False hits={'8': 79} 542.4s
+NEG 8 22 ok=False hits={'8': 71} 536.0s
+NEG 9 0 ok=False hits={'9': 144} 525.4s
+NEG 9 2 ok=False hits={'9': 118} 530.2s
+NEG 9 4 ok=False hits={'9': 133} 559.7s
+NEG 9 6 ok=False hits={'9': 122} 555.1s
+NEG 9 8 ok=False hits={'9': 143} 542.9s
+NEG 9 10 ok=False hits={'9': 145} 536.7s
+NEG 9 12 ok=False hits={'9': 128} 539.5s
+NEG 9 14 ok=False hits={'9': 131} 524.9s
+NEG 9 16 ok=False hits={'9': 141} 549.3s
+NEG 9 18 ok=False hits={'9': 127} 550.3s
+NEG 9 20 ok=False hits={'9': 122} 527.3s
+NEG 9 22 ok=False hits={'9': 134} 552.9s
+DONE

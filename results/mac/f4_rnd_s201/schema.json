@@ -1,0 +1,152 @@
+{
+ "record": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Warrant failure record v0",
+  "type": "object",
+  "required": [
+   "id",
+   "task",
+   "scenario",
+   "repro",
+   "cause",
+   "cause_kind",
+   "manifestation",
+   "family",
+   "evidence",
+   "severity"
+  ],
+  "properties": {
+   "id": {
+    "type": "string"
+   },
+   "task": {
+    "type": "string",
+    "description": "task identifier and instruction"
+   },
+   "scenario": {
+    "type": "object",
+    "description": "trigger parameters, decoded"
+   },
+   "u": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    }
+   },
+   "active_groups": {
+    "type": "array",
+    "items": {
+     "enum": [
+      "perception",
+      "language",
+      "scene",
+      "dynamics",
+      "actuation",
+      "timing",
+      "interaction"
+     ]
+    }
+   },
+   "repro": {
+    "type": "object",
+    "properties": {
+     "runs": {
+      "type": "integer"
+     },
+     "failures": {
+      "type": "integer"
+     }
+    }
+   },
+   "cause": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "cause_kind": {
+    "enum": [
+     "single",
+     "overdetermined",
+     "joint",
+     "compound",
+     "intrinsic",
+     "unattributed"
+    ]
+   },
+   "manifestation": {
+    "enum": [
+     "no_approach",
+     "wrong_object",
+     "missed_grasp",
+     "dropped",
+     "misplaced"
+    ]
+   },
+   "flags": {
+    "type": "object"
+   },
+   "family": {
+    "enum": [
+     "DS",
+     "LSM",
+     "WMD",
+     "CI",
+     "HIB",
+     "UNX"
+    ]
+   },
+   "matched_rules": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "evidence": {
+    "enum": [
+     "E0",
+     "E1",
+     "E2",
+     "E3"
+    ]
+   },
+   "severity": {
+    "enum": [
+     "task_failure",
+     "safety_relevant"
+    ]
+   },
+   "exemplar": {
+    "type": "object"
+   },
+   "hardware": {
+    "type": "object"
+   }
+  }
+ },
+ "families": {
+  "DS": "Distributional shift: an input outside the training distribution changes behaviour before first contact",
+  "LSM": "Latent-state misgeneralisation: after correct progress the policy acts on a wrong belief about task state",
+  "WMD": "World-model rollout divergence: a world model's predicted rollout departs from reality (evaluator-side)",
+  "CI": "Control instability: oscillating or diverging commands, or plant-side failure at contact",
+  "HIB": "Human-interaction breakdown: failure to recover after an external agent changes the scene",
+  "UNX": "Unexplained: reproducible failure that no v0 rule covers"
+ },
+ "thresholds": {
+  "reach": 0.0992,
+  "lift": 0.03,
+  "other_moved": 0.05,
+  "eject": 0.15,
+  "regress_factor": 3.0,
+  "stall_speed": 0.00228,
+  "stall_frac": 0.25,
+  "JERK_Z": 3.0,
+  "drop_height": 0.1,
+  "fall_speed": 0.4,
+  "rev_cos": -0.3,
+  "rev_min": 0.15,
+  "rev_z": 3.0,
+  "rev_sd_floor": 0.02,
+  "rev_norm_frac": 0.15
+ }
+}

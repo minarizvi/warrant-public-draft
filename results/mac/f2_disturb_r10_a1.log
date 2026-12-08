@@ -1,0 +1,44 @@
+nominal done 0s
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+disturbed done 283s
+{
+ "replan": 10,
+ "ev_mag": 0.06,
+ "ev_step": 1,
+ "ev_angle": 1.5707963,
+ "n": 72,
+ "errors": 0,
+ "applied": 59,
+ "skipped_why": {
+  "interpenetration": 13
+ },
+ "nominal_success": 0.792,
+ "disturbed_success_all": 0.236,
+ "disturbed_success_applied": 0.102,
+ "recovered_of_nominal_ok": [
+  5,
+  46
+ ],
+ "recovered_ci95": [
+  0.047,
+  0.23
+ ],
+ "flips_s_to_f": 41,
+ "flips_f_to_s": 1,
+ "div_step_median": 38.5,
+ "div_step_none": 1,
+ "rms_mm_first_window_median": 0.119577096095066,
+ "extra_steps_both_ok_median": 30.0,
+ "wall_s": 283.5
+}

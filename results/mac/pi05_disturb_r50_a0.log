@@ -1,0 +1,51 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+nominal done 365s
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+disturbed done 779s
+{
+ "replan": 50,
+ "ev_mag": 0.06,
+ "ev_step": 1,
+ "ev_angle": 0.0,
+ "n": 72,
+ "errors": 0,
+ "applied": 26,
+ "skipped_why": {
+  "interpenetration": 34,
+  "toward the goal": 12
+ },
+ "nominal_success": 0.972,
+ "disturbed_success_all": 0.917,
+ "disturbed_success_applied": 0.808,
+ "recovered_of_nominal_ok": [
+  20,
+  25
+ ],
+ "recovered_ci95": [
+  0.609,
+  0.911
+ ],
+ "flips_s_to_f": 5,
+ "flips_f_to_s": 1,
+ "div_step_median": 24.0,
+ "div_step_none": 0,
+ "rms_mm_first_window_median": 34.19309251081873,
+ "extra_steps_both_ok_median": 6.5,
+ "wall_s": 778.8
+}

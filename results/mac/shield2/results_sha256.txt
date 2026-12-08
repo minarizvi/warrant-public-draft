@@ -1,0 +1,15 @@
+9ac4f0dd1409fee9f0c627a34bea417f8b2999f905219e8bacd4da1b1340c8e1  results/mac/shield2/test/an0.03/rows.jsonl
+ce2e8974bff8d10a26c5c0cc66b38b28da0fa8acebe8eb7ba0f38b740b354be2  results/mac/shield2/test/an0.1/rows.jsonl
+c821c6121ebd7a61a9381517751fb95c9231d91809944b9a15d456d35ea45f6f  results/mac/shield2/test/an0.3/rows.jsonl
+324ddee018bc7169ee8d81abd6e0d5deccfec2ce0fdf023249ef09f7514dcced  results/mac/shield2/test/an1/rows.jsonl
+b2be5e2c1fe8c0112cc583e26d7d56c59a540f043a9312c26ebf5b766d09a8f9  results/mac/shield2/test/exact/rows.jsonl
+1aa0b02819cf7f6e750e4ed6f912837fce322ae8fb513d86d8bf16834f27f95d  results/mac/shield2/test/fric0.5/rows.jsonl
+3cad530a04adeb355ccb087c4ab02d790b8a6a8588d7b638e444336767493730  results/mac/shield2/test/fric0.8/rows.jsonl
+034c0ec3ca027285f677754d919f89312dd36735381748494370edaf003e3bc0  results/mac/shield2/test/fric1.25/rows.jsonl
+074d7f81b973e3171b647903457cf943e4057fdf030e4d4a6e266c2a6b6ed4a1  results/mac/shield2/test/fric2/rows.jsonl
+62143e267456fe9d1a389f2794474b924f340193c95fad461fcd6866b676960c  results/mac/shield2/score.json
+e927321fabe26864799aced52449fea19d4ff7f11c789566b6017dd5882e85b3  results/mac/shield2/run.log
+a5ad6d3d3c54b8f4d92c2522e058fb80001e018df1dfb0b35579809e7e6e0550  results/mac/shield2/diag/exact_a/rows.jsonl
+643cac3e2c960fa85f9746cf1c648720255b6bf96c70c188a7401b6e02d00647  results/mac/shield2/diag/fric0.5_a/rows.jsonl
+d3f808fe9b74dce6e9526aea7930f73acc214fdedb6dce200d362a46b072d5e7  results/mac/shield2/diag/fric0.5_b/rows.jsonl
+5b4722db94d379e4bae8c7e748a463ac55b171ae4603fbc99ad0ce68b75021a2  results/mac/shield2/diag/fric0.5_first143/rows.jsonl

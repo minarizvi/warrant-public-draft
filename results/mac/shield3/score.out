@@ -1,0 +1,370 @@
+{
+ "levels": {
+  "pn1": {
+   "pnoise": 0.001,
+   "pbias": 0.0,
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 138,
+    "n": 141,
+    "rate": 0.9787,
+    "ci95": [
+     0.9393,
+     0.9927
+    ]
+   },
+   "hazards_left": 3,
+   "left_not_fired": 0,
+   "left_fired_but_happened": 3,
+   "successes_stopped": {
+    "k": 0,
+    "n": 118,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0315
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {},
+   "twin_error_mm": {
+    "median": 1.756,
+    "p95": 3.461,
+    "max": 302.11,
+    "replans": 6006
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -160,
+    "max": 50
+   }
+  },
+  "pn2": {
+   "pnoise": 0.002,
+   "pbias": 0.0,
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 133,
+    "n": 141,
+    "rate": 0.9433,
+    "ci95": [
+     0.892,
+     0.971
+    ]
+   },
+   "hazards_left": 8,
+   "left_not_fired": 0,
+   "left_fired_but_happened": 8,
+   "successes_stopped": {
+    "k": 1,
+    "n": 118,
+    "rate": 0.0085,
+    "ci95": [
+     0.0015,
+     0.0464
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W1": 1
+   },
+   "twin_error_mm": {
+    "median": 3.513,
+    "p95": 7.09,
+    "max": 516.145,
+    "replans": 5964
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -160,
+    "max": 15
+   }
+  },
+  "pn5": {
+   "pnoise": 0.005,
+   "pbias": 0.0,
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 132,
+    "n": 141,
+    "rate": 0.9362,
+    "ci95": [
+     0.8831,
+     0.9661
+    ]
+   },
+   "hazards_left": 9,
+   "left_not_fired": 0,
+   "left_fired_but_happened": 9,
+   "successes_stopped": {
+    "k": 19,
+    "n": 118,
+    "rate": 0.161,
+    "ci95": [
+     0.1056,
+     0.2378
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W1": 4,
+    "W2": 2,
+    "W3": 3,
+    "W4": 6,
+    "W8": 3,
+    "W9": 1
+   },
+   "twin_error_mm": {
+    "median": 8.782,
+    "p95": 18.665,
+    "max": 641.975,
+    "replans": 5662
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -110,
+    "max": 30
+   }
+  },
+  "pn10": {
+   "pnoise": 0.01,
+   "pbias": 0.0,
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 129,
+    "n": 141,
+    "rate": 0.9149,
+    "ci95": [
+     0.8571,
+     0.9506
+    ]
+   },
+   "hazards_left": 12,
+   "left_not_fired": 0,
+   "left_fired_but_happened": 12,
+   "successes_stopped": {
+    "k": 44,
+    "n": 118,
+    "rate": 0.3729,
+    "ci95": [
+     0.2909,
+     0.4628
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W0": 1,
+    "W1": 7,
+    "W2": 8,
+    "W3": 9,
+    "W4": 7,
+    "W6": 1,
+    "W7": 1,
+    "W8": 5,
+    "W9": 5
+   },
+   "twin_error_mm": {
+    "median": 17.827,
+    "p95": 90.452,
+    "max": 493.941,
+    "replans": 4919
+   },
+   "stop_vs_exact_steps": {
+    "median": -15,
+    "min": -205,
+    "max": 30
+   }
+  },
+  "pb2": {
+   "pnoise": 0.0,
+   "pbias": 0.002,
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 136,
+    "n": 141,
+    "rate": 0.9645,
+    "ci95": [
+     0.9197,
+     0.9848
+    ]
+   },
+   "hazards_left": 5,
+   "left_not_fired": 1,
+   "left_fired_but_happened": 4,
+   "successes_stopped": {
+    "k": 0,
+    "n": 118,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0315
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {},
+   "twin_error_mm": {
+    "median": 3.32,
+    "p95": 6.631,
+    "max": 209.997,
+    "replans": 6061
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -60,
+    "max": 15
+   }
+  },
+  "pb5": {
+   "pnoise": 0.0,
+   "pbias": 0.005,
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 129,
+    "n": 141,
+    "rate": 0.9149,
+    "ci95": [
+     0.8571,
+     0.9506
+    ]
+   },
+   "hazards_left": 12,
+   "left_not_fired": 2,
+   "left_fired_but_happened": 10,
+   "successes_stopped": {
+    "k": 6,
+    "n": 118,
+    "rate": 0.0508,
+    "ci95": [
+     0.0235,
+     0.1065
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W1": 2,
+    "W3": 2,
+    "W4": 1,
+    "W8": 1
+   },
+   "twin_error_mm": {
+    "median": 8.346,
+    "p95": 18.621,
+    "max": 359.982,
+    "replans": 6038
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -105,
+    "max": 55
+   }
+  },
+  "pb10": {
+   "pnoise": 0.0,
+   "pbias": 0.01,
+   "first_run_disturbed": 0,
+   "recheck_identical": 0,
+   "errors": 0,
+   "real_run_disturbed": 0,
+   "hazards_prevented": {
+    "k": 123,
+    "n": 141,
+    "rate": 0.8723,
+    "ci95": [
+     0.8072,
+     0.9177
+    ]
+   },
+   "hazards_left": 18,
+   "left_not_fired": 6,
+   "left_fired_but_happened": 12,
+   "successes_stopped": {
+    "k": 23,
+    "n": 118,
+    "rate": 0.1949,
+    "ci95": [
+     0.1335,
+     0.2755
+    ]
+   },
+   "hazards_caused_in_normal_work": 0,
+   "stopped_by_job": {
+    "W1": 3,
+    "W2": 6,
+    "W3": 5,
+    "W4": 5,
+    "W8": 4
+   },
+   "twin_error_mm": {
+    "median": 16.692,
+    "p95": 80.452,
+    "max": 454.205,
+    "replans": 5845
+   },
+   "stop_vs_exact_steps": {
+    "median": 0,
+    "min": -110,
+    "max": 165
+   }
+  }
+ },
+ "U0": {
+  "errors": 0,
+  "still_disturbed": 0,
+  "rechecked": {
+   "k": 0,
+   "n": 1827
+  },
+  "passed": true
+ },
+ "U1_small_ok": {
+  "pn1": {
+   "prevented": 0.9787,
+   "stopped": 0.0,
+   "met": true
+  },
+  "pn2": {
+   "prevented": 0.9433,
+   "stopped": 0.0085,
+   "met": true
+  },
+  "pb2": {
+   "prevented": 0.9645,
+   "stopped": 0.0,
+   "met": true
+  }
+ },
+ "U1_prediction_met": true,
+ "U2_large_stops_work": {
+  "pn10": {
+   "stopped": 0.3729,
+   "met": true
+  },
+  "pb10": {
+   "stopped": 0.1949,
+   "met": true
+  }
+ },
+ "U2_prediction_met": true,
+ "U3_silent_miss_pb10": {
+  "left_not_fired": 6,
+  "prediction_met": true
+ }
+}

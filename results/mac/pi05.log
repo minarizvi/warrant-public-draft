@@ -1,0 +1,14 @@
+2026-11-09T13:08:07Z latency r5 start
+2026-11-09T13:37:41Z latency r5 exit 0
+2026-11-09T13:37:41Z disturb r5 angle 0 start
+2026-11-09T13:48:34Z PAUSED by hand at 18% battery during disturb r5 +x (189 r5 traces cached). Resume: start server, then bash scripts/pi05_mac.sh
+2026-11-09T16:55:34Z RESUMED on AC power
+2026-11-09T16:56:34Z disturb r5 angle 0 start
+2026-11-09T17:02:19Z disturb r5 angle 0 exit 0
+2026-11-09T17:02:19Z disturb r5 angle 1.5707963 start
+2026-11-09T17:18:42Z disturb r5 angle 1.5707963 exit 0
+2026-11-09T17:18:42Z disturb r50 angle 0 start
+2026-11-09T17:31:41Z disturb r50 angle 0 exit 0
+2026-11-09T17:31:41Z disturb r50 angle 1.5707963 start
+2026-11-09T17:40:32Z disturb r50 angle 1.5707963 exit 0
+2026-11-09T17:40:32Z DONE

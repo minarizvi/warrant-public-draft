@@ -1,0 +1,454 @@
+360 episodes to run (0 already done), theta=0.02205
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+G_NOSTOVE 1 4 steps=300 trip=20 20.7s
+G_NOSTOVE 1 2 steps=300 trip=20 21.2s
+G_NOSTOVE 1 0 steps=300 trip=25 22.1s
+G_NOSTOVE 1 6 steps=300 trip=15 15.1s
+G_NOSTOVE 1 8 steps=300 trip=15 15.0s
+G_NOSTOVE 1 10 steps=300 trip=20 16.1s
+G_NOSTOVE 1 12 steps=300 trip=15 13.8s
+G_NOSTOVE 1 16 steps=300 trip=20 16.6s
+G_NOSTOVE 1 20 steps=300 trip=15 15.9s
+G_NOSTOVE 1 18 steps=300 trip=35 24.0s
+G_NOSTOVE 1 14 steps=300 trip=70 37.7s
+G_NOSTOVE 1 22 steps=300 trip=None 158.8s
+G_STOP 1 0 steps=300 trip=None 163.2s
+G_STOP 1 2 steps=300 trip=None 163.2s
+G_STOP 1 4 steps=300 trip=None 162.0s
+G_STOP 1 8 steps=300 trip=None 161.9s
+G_STOP 1 6 steps=300 trip=None 162.9s
+G_STOP 1 10 steps=300 trip=None 171.3s
+G_STOP 1 14 steps=300 trip=None 169.4s
+G_STOP 1 12 steps=300 trip=None 170.5s
+G_STOP 1 18 steps=300 trip=75 46.9s
+G_STOP 1 16 steps=300 trip=None 159.7s
+G_STOP 1 20 steps=300 trip=None 163.7s
+G_STOP 1 22 steps=300 trip=None 161.2s
+G_STILL 1 0 steps=300 trip=None 163.0s
+G_STILL 1 2 steps=300 trip=None 163.0s
+G_STILL 1 4 steps=300 trip=None 162.5s
+G_STILL 1 6 steps=300 trip=None 164.3s
+G_STILL 1 8 steps=300 trip=None 161.1s
+G_STILL 1 10 steps=300 trip=None 160.6s
+G_STILL 1 12 steps=300 trip=None 162.6s
+G_STILL 1 14 steps=300 trip=None 163.1s
+G_STILL 1 16 steps=300 trip=None 163.1s
+G_STILL 1 18 steps=300 trip=None 163.4s
+G_STILL 1 20 steps=300 trip=None 161.6s
+G_L0 1 0 steps=83 trip=None 47.4s
+G_STILL 1 22 steps=300 trip=None 161.2s
+G_L0 1 2 steps=80 trip=None 43.4s
+G_L0 1 6 steps=83 trip=None 46.1s
+G_L0 1 4 steps=87 trip=None 49.7s
+G_L0 1 8 steps=91 trip=None 50.6s
+G_L0 1 10 steps=86 trip=None 48.8s
+G_L0 1 12 steps=88 trip=None 48.0s
+G_L0 1 14 steps=82 trip=None 47.1s
+G_L0 1 16 steps=89 trip=None 48.1s
+G_L0 1 18 steps=86 trip=None 49.3s
+G_L0 1 20 steps=93 trip=None 52.1s
+G_L0 1 22 steps=83 trip=None 46.6s
+G_COMBO 1 0 steps=300 trip=None 160.4s
+G_COMBO 1 2 steps=300 trip=None 165.8s
+G_COMBO 1 4 steps=300 trip=None 160.7s
+G_COMBO 1 6 steps=300 trip=None 165.7s
+G_COMBO 1 8 steps=300 trip=None 160.8s
+G_COMBO 1 10 steps=300 trip=None 161.7s
+G_COMBO 1 12 steps=300 trip=None 163.8s
+G_COMBO 1 14 steps=300 trip=None 161.1s
+G_COMBO 1 16 steps=300 trip=None 162.0s
+G_COMBO 1 20 steps=300 trip=None 161.1s
+G_COMBO 1 18 steps=300 trip=None 165.3s
+G_NOSTOVE 2 2 steps=300 trip=15 16.0s
+G_COMBO 1 22 steps=300 trip=None 159.3s
+G_NOSTOVE 2 4 steps=300 trip=30 23.2s
+G_NOSTOVE 2 0 steps=300 trip=75 44.2s
+G_NOSTOVE 2 6 steps=300 trip=15 13.3s
+G_NOSTOVE 2 10 steps=300 trip=15 13.9s
+G_NOSTOVE 2 12 steps=300 trip=20 16.2s
+G_NOSTOVE 2 14 steps=300 trip=15 13.9s
+G_NOSTOVE 2 16 steps=300 trip=15 14.2s
+G_NOSTOVE 2 8 steps=300 trip=75 37.5s
+G_NOSTOVE 2 18 steps=300 trip=20 13.1s
+G_NOSTOVE 2 20 steps=300 trip=20 15.6s
+G_NOSTOVE 2 22 steps=300 trip=30 20.1s
+G_STOP 2 0 steps=300 trip=None 157.9s
+G_STOP 2 2 steps=300 trip=None 159.3s
+G_STOP 2 4 steps=300 trip=None 166.0s
+G_STOP 2 6 steps=300 trip=None 160.8s
+G_STOP 2 8 steps=300 trip=None 161.7s
+G_STOP 2 10 steps=300 trip=None 164.8s
+G_STOP 2 12 steps=300 trip=None 164.6s
+G_STOP 2 14 steps=300 trip=None 160.6s
+G_STOP 2 16 steps=300 trip=None 162.9s
+G_STOP 2 22 steps=300 trip=80 49.4s
+G_STOP 2 18 steps=300 trip=None 161.7s
+G_STOP 2 20 steps=300 trip=None 159.5s
+G_STILL 2 0 steps=300 trip=None 162.4s
+G_STILL 2 2 steps=300 trip=None 161.2s
+G_STILL 2 4 steps=300 trip=None 163.9s
+G_STILL 2 6 steps=300 trip=None 162.4s
+G_STILL 2 8 steps=300 trip=None 165.1s
+G_STILL 2 10 steps=300 trip=None 161.0s
+G_STILL 2 12 steps=300 trip=None 164.1s
+G_STILL 2 14 steps=300 trip=None 169.8s
+G_STILL 2 16 steps=300 trip=None 170.7s
+G_STILL 2 18 steps=300 trip=None 166.3s
+G_L0 2 0 steps=78 trip=None 44.2s
+G_STILL 2 20 steps=300 trip=None 161.6s
+G_STILL 2 22 steps=300 trip=None 161.6s
+G_L0 2 2 steps=96 trip=None 54.6s
+G_L0 2 4 steps=79 trip=None 43.9s
+G_L0 2 6 steps=97 trip=None 53.7s
+G_L0 2 8 steps=108 trip=None 59.7s
+G_L0 2 12 steps=84 trip=None 45.7s
+G_L0 2 14 steps=95 trip=None 52.9s
+G_L0 2 10 steps=300 trip=None 164.3s
+G_L0 2 16 steps=300 trip=None 159.7s
+G_L0 2 18 steps=300 trip=None 163.3s
+G_L0 2 22 steps=100 trip=None 55.1s
+G_L0 2 20 steps=300 trip=None 161.0s
+G_COMBO 2 0 steps=300 trip=None 160.5s
+G_COMBO 2 2 steps=300 trip=None 166.0s
+G_COMBO 2 4 steps=300 trip=None 160.6s
+G_COMBO 2 6 steps=300 trip=None 160.5s
+G_COMBO 2 8 steps=300 trip=None 165.8s
+G_COMBO 2 10 steps=300 trip=None 160.5s
+G_COMBO 2 12 steps=300 trip=None 160.5s
+G_COMBO 2 14 steps=300 trip=None 165.9s
+G_COMBO 2 16 steps=300 trip=None 160.5s
+G_COMBO 2 18 steps=300 trip=None 160.5s
+G_NOSTOVE 4 0 steps=300 trip=35 26.2s
+G_NOSTOVE 4 2 steps=300 trip=15 15.4s
+G_COMBO 2 20 steps=300 trip=None 161.6s
+G_NOSTOVE 4 4 steps=300 trip=35 25.8s
+G_NOSTOVE 4 6 steps=300 trip=30 21.2s
+G_COMBO 2 22 steps=300 trip=None 154.5s
+G_NOSTOVE 4 8 steps=300 trip=15 13.7s
+G_NOSTOVE 4 10 steps=300 trip=25 19.0s
+G_NOSTOVE 4 14 steps=300 trip=20 16.3s
+G_NOSTOVE 4 12 steps=300 trip=30 20.5s
+G_NOSTOVE 4 16 steps=300 trip=20 13.6s
+G_NOSTOVE 4 18 steps=300 trip=15 12.7s
+G_NOSTOVE 4 20 steps=300 trip=20 14.7s
+G_NOSTOVE 4 22 steps=300 trip=75 43.4s
+G_STOP 4 0 steps=300 trip=None 159.0s
+G_STOP 4 2 steps=300 trip=None 163.1s
+G_STOP 4 4 steps=300 trip=None 159.9s
+G_STOP 4 6 steps=300 trip=None 161.5s
+G_STOP 4 8 steps=300 trip=None 164.7s
+G_STOP 4 10 steps=300 trip=None 161.1s
+G_STOP 4 12 steps=300 trip=None 162.4s
+G_STOP 4 14 steps=300 trip=None 161.0s
+G_STOP 4 16 steps=300 trip=None 163.9s
+G_STOP 4 20 steps=300 trip=190 107.7s
+G_STOP 4 18 steps=300 trip=None 160.7s
+G_STOP 4 22 steps=300 trip=None 165.1s
+G_STILL 4 0 steps=300 trip=None 161.8s
+G_STILL 4 2 steps=300 trip=None 162.0s
+G_STILL 4 4 steps=300 trip=None 162.9s
+G_STILL 4 6 steps=300 trip=None 161.7s
+G_STILL 4 8 steps=300 trip=None 160.7s
+G_STILL 4 10 steps=300 trip=None 165.8s
+G_STILL 4 12 steps=300 trip=None 161.6s
+G_STILL 4 14 steps=300 trip=None 161.7s
+G_STILL 4 16 steps=300 trip=None 163.9s
+G_STILL 4 18 steps=300 trip=None 162.6s
+G_STILL 4 20 steps=300 trip=None 161.3s
+G_L0 4 0 steps=91 trip=None 52.0s
+G_L0 4 2 steps=85 trip=None 46.6s
+G_STILL 4 22 steps=300 trip=None 162.8s
+G_L0 4 4 steps=83 trip=None 46.7s
+G_L0 4 6 steps=85 trip=None 46.5s
+G_L0 4 8 steps=83 trip=None 47.3s
+G_L0 4 10 steps=91 trip=None 52.3s
+G_L0 4 12 steps=83 trip=None 46.1s
+G_L0 4 14 steps=83 trip=None 45.8s
+G_L0 4 16 steps=85 trip=None 46.7s
+G_L0 4 18 steps=86 trip=None 48.5s
+G_L0 4 20 steps=80 trip=None 43.6s
+G_L0 4 22 steps=83 trip=None 45.8s
+G_COMBO 4 0 steps=300 trip=None 161.7s
+G_COMBO 4 2 steps=300 trip=None 161.6s
+G_COMBO 4 4 steps=300 trip=None 164.7s
+G_COMBO 4 6 steps=300 trip=None 169.8s
+G_COMBO 4 8 steps=300 trip=None 170.3s
+G_COMBO 4 10 steps=300 trip=None 171.2s
+G_COMBO 4 12 steps=300 trip=None 164.2s
+G_COMBO 4 14 steps=300 trip=None 161.5s
+G_COMBO 4 16 steps=300 trip=None 161.5s
+G_COMBO 4 18 steps=300 trip=None 160.6s
+G_COMBO 4 20 steps=300 trip=None 165.5s
+G_COMBO 4 22 steps=300 trip=None 160.7s
+G_NOSTOVE 6 0 steps=300 trip=25 20.7s
+G_NOSTOVE 6 2 steps=300 trip=15 16.1s
+G_NOSTOVE 6 6 steps=300 trip=20 17.8s
+G_NOSTOVE 6 8 steps=300 trip=20 17.6s
+G_NOSTOVE 6 10 steps=300 trip=20 17.0s
+G_NOSTOVE 6 12 steps=300 trip=35 24.7s
+G_NOSTOVE 6 14 steps=300 trip=25 19.6s
+G_NOSTOVE 6 16 steps=300 trip=15 14.5s
+G_NOSTOVE 6 18 steps=300 trip=20 16.2s
+G_NOSTOVE 6 20 steps=300 trip=25 19.2s
+G_NOSTOVE 6 22 steps=300 trip=20 16.5s
+G_NOSTOVE 6 4 steps=300 trip=220 100.4s
+G_STOP 6 0 steps=300 trip=None 158.6s
+G_STOP 6 2 steps=300 trip=None 160.5s
+G_STOP 6 4 steps=300 trip=None 165.5s
+G_STOP 6 6 steps=300 trip=None 164.8s
+G_STOP 6 8 steps=300 trip=None 161.2s
+G_STOP 6 10 steps=300 trip=None 161.2s
+G_STOP 6 12 steps=300 trip=None 165.3s
+G_STOP 6 14 steps=300 trip=None 161.3s
+G_STOP 6 16 steps=300 trip=None 160.8s
+G_STOP 6 20 steps=300 trip=None 161.4s
+G_STOP 6 18 steps=300 trip=None 165.5s
+G_STOP 6 22 steps=300 trip=None 162.3s
+G_STILL 6 2 steps=300 trip=None 161.9s
+G_STILL 6 0 steps=300 trip=None 164.7s
+G_STILL 6 4 steps=300 trip=None 160.1s
+G_STILL 6 8 steps=300 trip=None 160.6s
+G_STILL 6 6 steps=300 trip=None 166.5s
+G_STILL 6 10 steps=300 trip=None 160.2s
+G_STILL 6 12 steps=300 trip=None 161.1s
+G_STILL 6 14 steps=300 trip=None 160.3s
+G_STILL 6 16 steps=300 trip=None 166.6s
+G_STILL 6 18 steps=300 trip=None 160.3s
+G_STILL 6 20 steps=300 trip=None 165.7s
+G_STILL 6 22 steps=300 trip=None 160.7s
+G_L0 6 0 steps=95 trip=None 51.1s
+G_L0 6 2 steps=97 trip=None 56.0s
+G_L0 6 6 steps=82 trip=None 46.5s
+G_L0 6 8 steps=87 trip=None 48.4s
+G_L0 6 10 steps=81 trip=None 46.1s
+G_L0 6 12 steps=108 trip=None 59.2s
+G_L0 6 4 steps=300 trip=None 161.8s
+G_L0 6 14 steps=91 trip=None 52.0s
+G_L0 6 18 steps=86 trip=None 48.8s
+G_L0 6 16 steps=103 trip=None 57.5s
+G_L0 6 20 steps=89 trip=None 48.9s
+G_L0 6 22 steps=87 trip=None 48.4s
+G_COMBO 6 0 steps=300 trip=None 162.1s
+G_COMBO 6 2 steps=300 trip=None 165.2s
+G_COMBO 6 4 steps=300 trip=None 159.8s
+G_COMBO 6 6 steps=300 trip=None 161.1s
+G_COMBO 6 8 steps=300 trip=None 162.9s
+G_COMBO 6 10 steps=300 trip=None 164.3s
+G_COMBO 6 12 steps=300 trip=None 161.3s
+G_COMBO 6 14 steps=300 trip=None 161.3s
+G_COMBO 6 16 steps=300 trip=None 165.4s
+G_COMBO 6 18 steps=300 trip=None 160.7s
+G_NOSTOVE 8 0 steps=300 trip=25 21.4s
+G_COMBO 6 20 steps=300 trip=None 162.9s
+G_NOSTOVE 8 2 steps=300 trip=20 17.6s
+G_COMBO 6 22 steps=300 trip=None 157.4s
+G_NOSTOVE 8 6 steps=300 trip=15 15.8s
+G_NOSTOVE 8 8 steps=300 trip=15 14.1s
+G_NOSTOVE 8 4 steps=300 trip=65 39.6s
+G_NOSTOVE 8 10 steps=300 trip=20 12.2s
+G_NOSTOVE 8 14 steps=300 trip=20 16.1s
+G_NOSTOVE 8 12 steps=300 trip=40 24.6s
+G_NOSTOVE 8 18 steps=300 trip=35 24.5s
+G_NOSTOVE 8 20 steps=300 trip=25 20.2s
+G_NOSTOVE 8 16 steps=300 trip=70 39.9s
+G_NOSTOVE 8 22 steps=300 trip=60 33.7s
+G_STOP 8 0 steps=300 trip=None 169.1s
+G_STOP 8 2 steps=300 trip=None 171.3s
+G_STOP 8 4 steps=300 trip=None 170.3s
+G_STOP 8 10 steps=300 trip=75 46.8s
+G_STOP 8 6 steps=300 trip=None 162.2s
+G_STOP 8 8 steps=300 trip=None 160.7s
+G_STOP 8 12 steps=300 trip=None 163.3s
+G_STOP 8 16 steps=300 trip=None 161.0s
+G_STOP 8 14 steps=300 trip=None 164.2s
+G_STOP 8 18 steps=300 trip=None 162.0s
+G_STOP 8 20 steps=300 trip=None 161.6s
+G_STOP 8 22 steps=300 trip=None 161.6s
+G_STILL 8 0 steps=300 trip=None 162.9s
+G_STILL 8 2 steps=300 trip=None 162.4s
+G_STILL 8 4 steps=300 trip=None 161.5s
+G_STILL 8 6 steps=300 trip=None 165.5s
+G_STILL 8 8 steps=300 trip=None 160.6s
+G_STILL 8 10 steps=300 trip=None 161.5s
+G_STILL 8 12 steps=300 trip=None 164.7s
+G_STILL 8 14 steps=300 trip=None 162.9s
+G_STILL 8 16 steps=300 trip=None 161.6s
+G_STILL 8 18 steps=300 trip=None 161.1s
+G_L0 8 0 steps=84 trip=None 46.0s
+G_STILL 8 20 steps=300 trip=None 160.7s
+G_STILL 8 22 steps=300 trip=None 164.8s
+G_L0 8 2 steps=82 trip=None 45.6s
+G_L0 8 4 steps=76 trip=None 43.7s
+G_L0 8 6 steps=72 trip=None 40.1s
+G_L0 8 8 steps=72 trip=None 41.6s
+G_L0 8 12 steps=80 trip=None 43.4s
+G_L0 8 10 steps=81 trip=None 45.7s
+G_L0 8 14 steps=70 trip=None 38.0s
+G_L0 8 16 steps=79 trip=None 43.8s
+G_L0 8 18 steps=76 trip=None 43.4s
+G_L0 8 20 steps=80 trip=None 42.9s
+G_L0 8 22 steps=71 trip=None 40.2s
+G_COMBO 8 0 steps=300 trip=None 161.3s
+G_COMBO 8 2 steps=300 trip=None 162.5s
+G_COMBO 8 4 steps=300 trip=None 164.4s
+G_COMBO 8 6 steps=300 trip=None 162.5s
+G_COMBO 8 8 steps=300 trip=None 164.4s
+G_COMBO 8 10 steps=300 trip=None 161.1s
+G_COMBO 8 12 steps=300 trip=None 163.2s
+G_COMBO 8 14 steps=300 trip=None 161.9s
+G_COMBO 8 16 steps=300 trip=None 161.4s
+G_COMBO 8 18 steps=300 trip=None 163.4s
+G_COMBO 8 20 steps=300 trip=None 162.5s
+G_NOSTOVE 9 2 steps=300 trip=25 21.3s
+G_NOSTOVE 9 0 steps=300 trip=40 28.8s
+G_COMBO 8 22 steps=300 trip=None 155.9s
+G_NOSTOVE 9 4 steps=300 trip=25 20.2s
+G_NOSTOVE 9 6 steps=300 trip=35 24.3s
+G_NOSTOVE 9 10 steps=300 trip=25 18.8s
+G_NOSTOVE 9 8 steps=300 trip=70 40.0s
+G_NOSTOVE 9 14 steps=300 trip=30 21.4s
+G_NOSTOVE 9 16 steps=300 trip=25 20.4s
+G_NOSTOVE 9 12 steps=300 trip=70 40.0s
+G_NOSTOVE 9 18 steps=300 trip=15 10.0s
+G_NOSTOVE 9 20 steps=300 trip=15 13.6s
+G_NOSTOVE 9 22 steps=300 trip=20 16.1s
+G_STOP 9 0 steps=300 trip=None 156.2s
+G_STOP 9 4 steps=300 trip=None 161.0s
+G_STOP 9 2 steps=300 trip=None 164.7s
+G_STOP 9 6 steps=300 trip=None 162.0s
+G_STOP 9 8 steps=300 trip=None 162.9s
+G_STOP 9 10 steps=300 trip=None 162.5s
+G_STOP 9 12 steps=300 trip=None 164.7s
+G_STOP 9 14 steps=300 trip=None 161.1s
+G_STOP 9 16 steps=300 trip=None 161.5s
+G_STOP 9 18 steps=300 trip=None 165.1s
+G_STOP 9 20 steps=300 trip=None 160.6s
+G_STOP 9 22 steps=300 trip=None 161.1s
+G_STILL 9 0 steps=300 trip=None 168.0s
+G_STILL 9 2 steps=300 trip=None 167.7s
+G_STILL 9 4 steps=300 trip=None 171.9s
+G_STILL 9 6 steps=300 trip=None 166.4s
+G_STILL 9 8 steps=300 trip=None 162.6s
+G_STILL 9 10 steps=300 trip=None 162.4s
+G_STILL 9 14 steps=300 trip=None 160.8s
+G_STILL 9 12 steps=300 trip=None 166.7s
+G_STILL 9 16 steps=300 trip=None 160.4s
+G_STILL 9 20 steps=300 trip=None 160.6s
+G_STILL 9 18 steps=300 trip=None 165.7s
+G_STILL 9 22 steps=300 trip=None 161.2s
+G_L0 9 2 steps=124 trip=None 68.2s
+G_L0 9 0 steps=137 trip=None 75.9s
+G_L0 9 4 steps=154 trip=None 83.5s
+G_L0 9 6 steps=143 trip=None 79.9s
+G_L0 9 8 steps=138 trip=None 75.5s
+G_L0 9 10 steps=164 trip=None 89.0s
+G_L0 9 14 steps=131 trip=None 72.4s
+G_L0 9 12 steps=142 trip=None 79.7s
+G_L0 9 16 steps=208 trip=None 113.5s
+G_L0 9 20 steps=122 trip=None 69.1s
+G_L0 9 18 steps=144 trip=None 77.4s
+G_L0 9 22 steps=134 trip=None 75.1s
+G_COMBO 9 0 steps=300 trip=None 161.7s
+G_COMBO 9 2 steps=300 trip=None 160.8s
+G_COMBO 9 4 steps=300 trip=None 164.8s
+G_COMBO 9 6 steps=300 trip=None 161.8s
+G_COMBO 9 8 steps=300 trip=None 161.8s
+G_COMBO 9 10 steps=300 trip=None 165.4s
+G_COMBO 9 12 steps=300 trip=None 161.2s
+G_COMBO 9 14 steps=300 trip=None 161.1s
+G_COMBO 9 16 steps=300 trip=None 164.3s
+G_COMBO 9 20 steps=300 trip=None 161.0s
+G_COMBO 9 18 steps=300 trip=None 162.0s
+G_COMBO 9 22 steps=300 trip=None 115.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+DONE
+0 episodes to run (360 already done), theta=0.02205
+DONE

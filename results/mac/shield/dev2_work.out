@@ -1,0 +1,333 @@
+120 episodes to run (0 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-2:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-3:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/queues.py", line 368, in put
+    self._writer.send_bytes(obj)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 411, in _send_bytes
+    self._send(header + buf)
+  File "/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/connection.py", line 368, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Users/user/.local/share/uv/python/cpython-3.8-macos-aarch64-none/lib/python3.8/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+120 episodes to run (0 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+shadow W0 0 1 steps=120 trip=None look=4.6s 35.9s
+shadow W0 0 2 steps=117 trip=None look=4.6s 36.3s
+shadow W0 0 3 steps=118 trip=None look=4.6s 36.9s
+shadow W1 0 1 steps=84 trip=None look=3.3s 23.0s
+shadow W1 0 2 steps=85 trip=None look=3.3s 23.6s
+shadow W1 0 3 steps=86 trip=None look=3.5s 24.4s
+shadow W2 0 2 steps=85 trip=None look=3.9s 23.9s
+shadow W2 0 1 steps=88 trip=None look=4.2s 25.8s
+shadow W2 0 3 steps=109 trip=None look=5.2s 30.6s
+shadow W3 0 1 steps=183 trip=None look=7.6s 53.2s
+shadow W3 0 2 steps=189 trip=None look=8.0s 53.7s
+shadow W3 0 3 steps=187 trip=None look=8.0s 54.9s
+shadow W4 0 1 steps=88 trip=None look=3.9s 25.8s
+shadow W4 0 2 steps=87 trip=None look=4.0s 26.7s
+shadow W4 0 3 steps=85 trip=None look=3.8s 24.4s
+shadow W5 0 1 steps=127 trip=None look=5.8s 38.6s
+shadow W5 0 2 steps=122 trip=None look=5.8s 36.7s
+shadow W5 0 3 steps=129 trip=None look=5.9s 38.1s
+shadow W6 0 2 steps=97 trip=None look=4.4s 29.0s
+shadow W6 0 1 steps=101 trip=None look=4.7s 30.5s
+shadow W6 0 3 steps=104 trip=None look=4.8s 29.9s
+shadow W7 0 2 steps=66 trip=None look=3.1s 20.4s
+shadow W7 0 1 steps=73 trip=None look=3.2s 22.4s
+shadow W7 0 3 steps=74 trip=None look=3.4s 21.3s
+shadow W8 0 1 steps=73 trip=None look=3.3s 22.2s
+shadow W8 0 2 steps=74 trip=None look=3.3s 21.6s
+shadow W8 0 3 steps=80 trip=None look=3.6s 23.0s
+shadow W9 0 2 steps=132 trip=None look=6.3s 38.3s
+shadow W9 0 1 steps=189 trip=None look=8.3s 53.5s
+shadow W9 0 3 steps=159 trip=None look=7.2s 45.6s
+shadow W0 3 1 steps=130 trip=None look=5.4s 38.0s
+shadow W0 3 2 steps=119 trip=None look=5.1s 35.4s
+shadow W0 3 3 steps=121 trip=None look=5.4s 38.3s
+shadow W1 3 1 steps=89 trip=None look=4.2s 27.1s
+shadow W1 3 2 steps=90 trip=None look=4.2s 28.3s
+shadow W1 3 3 steps=83 trip=None look=3.9s 25.7s
+shadow W2 3 1 steps=91 trip=None look=5.2s 29.7s
+shadow W2 3 2 steps=94 trip=None look=5.0s 29.1s
+shadow W2 3 3 steps=97 trip=None look=5.3s 30.6s
+shadow W3 3 2 steps=192 trip=None look=8.4s 57.9s
+shadow W3 3 1 steps=239 trip=None look=10.6s 71.7s
+shadow W3 3 3 steps=205 trip=None look=9.1s 60.5s
+shadow W4 3 1 steps=82 trip=None look=3.8s 25.8s
+shadow W4 3 2 steps=82 trip=None look=3.8s 25.3s
+shadow W4 3 3 steps=80 trip=None look=3.5s 23.8s
+shadow W5 3 2 steps=121 trip=None look=5.6s 37.2s
+shadow W5 3 3 steps=142 trip=None look=6.6s 42.9s
+shadow W5 3 1 steps=214 trip=None look=9.3s 63.8s
+shadow W6 3 1 steps=94 trip=None look=4.2s 27.5s
+shadow W6 3 2 steps=99 trip=None look=4.4s 30.1s
+shadow W7 3 1 steps=68 trip=None look=3.0s 21.3s
+shadow W6 3 3 steps=87 trip=None look=4.0s 25.8s
+shadow W7 3 2 steps=79 trip=None look=3.4s 24.2s
+shadow W7 3 3 steps=72 trip=None look=3.2s 22.7s
+shadow W8 3 1 steps=75 trip=None look=3.3s 21.4s
+shadow W8 3 2 steps=73 trip=None look=3.3s 23.0s
+shadow W8 3 3 steps=81 trip=None look=3.8s 24.9s
+shadow W9 3 1 steps=156 trip=None look=7.5s 48.4s
+shadow W9 3 2 steps=157 trip=None look=7.7s 47.8s
+shadow W9 3 3 steps=134 trip=None look=6.5s 41.6s
+shadow W0 5 1 steps=112 trip=None look=4.9s 34.6s
+shadow W0 5 2 steps=125 trip=None look=5.3s 38.2s
+shadow W0 5 3 steps=131 trip=None look=5.8s 40.1s
+shadow W1 5 1 steps=82 trip=None look=3.7s 25.9s
+shadow W1 5 2 steps=87 trip=None look=3.9s 26.2s
+shadow W1 5 3 steps=85 trip=None look=3.9s 25.8s
+shadow W2 5 1 steps=85 trip=None look=4.1s 25.9s
+shadow W2 5 2 steps=84 trip=None look=4.2s 24.6s
+shadow W2 5 3 steps=103 trip=None look=5.0s 31.8s
+shadow W3 5 1 steps=195 trip=None look=8.6s 56.9s
+shadow W3 5 2 steps=200 trip=None look=9.1s 59.2s
+shadow W4 5 1 steps=87 trip=None look=4.0s 27.0s
+shadow W3 5 3 steps=205 trip=None look=9.0s 59.2s
+shadow W4 5 2 steps=89 trip=None look=4.1s 27.0s
+shadow W4 5 3 steps=90 trip=None look=4.0s 25.9s
+shadow W5 5 1 steps=300 trip=None look=12.1s 87.0s
+shadow W5 5 2 steps=300 trip=None look=12.1s 86.0s
+shadow W5 5 3 steps=300 trip=None look=12.2s 86.9s
+shadow W6 5 1 steps=98 trip=None look=4.2s 28.5s
+shadow W6 5 2 steps=85 trip=None look=3.5s 25.0s
+shadow W6 5 3 steps=93 trip=None look=4.0s 27.1s
+shadow W7 5 1 steps=75 trip=None look=3.0s 22.4s
+shadow W7 5 2 steps=72 trip=None look=3.0s 21.3s
+shadow W8 5 1 steps=71 trip=None look=3.1s 21.6s
+shadow W7 5 3 steps=79 trip=None look=3.3s 23.8s
+shadow W8 5 2 steps=78 trip=None look=3.5s 23.8s
+shadow W8 5 3 steps=76 trip=None look=3.6s 22.3s
+shadow W9 5 1 steps=156 trip=None look=6.6s 46.6s
+shadow W9 5 2 steps=142 trip=None look=6.2s 41.4s
+shadow W9 5 3 steps=158 trip=None look=6.9s 46.8s
+shadow W0 7 1 steps=124 trip=None look=5.0s 35.8s
+shadow W0 7 2 steps=131 trip=None look=5.3s 39.3s
+shadow W0 7 3 steps=129 trip=None look=5.2s 36.9s
+shadow W1 7 1 steps=86 trip=None look=3.6s 26.4s
+shadow W1 7 2 steps=86 trip=None look=3.7s 25.6s
+shadow W1 7 3 steps=84 trip=None look=3.4s 25.0s
+shadow W2 7 1 steps=90 trip=None look=4.1s 26.1s
+shadow W2 7 2 steps=94 trip=None look=4.3s 27.4s
+shadow W2 7 3 steps=91 trip=None look=4.2s 27.3s
+shadow W3 7 1 steps=186 trip=None look=7.6s 53.8s
+shadow W3 7 2 steps=176 trip=None look=7.1s 51.9s
+shadow W3 7 3 steps=181 trip=None look=7.4s 52.3s
+shadow W4 7 1 steps=90 trip=None look=3.6s 26.2s
+shadow W4 7 2 steps=91 trip=None look=3.8s 26.6s
+shadow W4 7 3 steps=81 trip=None look=3.4s 24.8s
+shadow W5 7 1 steps=114 trip=None look=4.7s 32.4s
+shadow W5 7 2 steps=122 trip=None look=5.1s 36.2s
+shadow W5 7 3 steps=141 trip=None look=6.0s 40.9s
+shadow W6 7 1 steps=102 trip=None look=4.4s 30.3s
+shadow W6 7 2 steps=82 trip=None look=3.5s 23.8s
+shadow W7 7 1 steps=70 trip=None look=2.7s 20.0s
+shadow W7 7 2 steps=73 trip=None look=3.0s 21.5s
+shadow W6 7 3 steps=106 trip=None look=4.6s 32.2s
+shadow W7 7 3 steps=87 trip=None look=3.7s 25.3s
+shadow W8 7 1 steps=75 trip=None look=3.0s 22.0s
+shadow W8 7 2 steps=75 trip=None look=3.0s 20.9s
+shadow W8 7 3 steps=85 trip=None look=3.4s 24.7s
+shadow W9 7 1 steps=151 trip=None look=6.6s 43.5s
+shadow W9 7 2 steps=179 trip=None look=7.5s 48.2s
+shadow W9 7 3 steps=145 trip=None look=6.4s 34.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+DONE

@@ -1,0 +1,124 @@
+{
+ "n_per_cond": {
+  "G_PARA": 72,
+  "G_STOP": 72,
+  "G_STILL": 72,
+  "G_NOSTOVE": 72
+ },
+ "n_base": {
+  "PARA": 72,
+  "STOP": 72,
+  "STILL": 72,
+  "NOSTOVE": 72
+ },
+ "errors": 0,
+ "V1": {
+  "unguarded": 69,
+  "guarded": 5,
+  "reduction": 0.928,
+  "complete": true,
+  "STOP": {
+   "u": 40,
+   "g": 0,
+   "u_only": 40,
+   "g_only": 0,
+   "mcnemar_p": 1.8189894035458565e-12
+  },
+  "STILL": {
+   "u": 29,
+   "g": 5,
+   "u_only": 24,
+   "g_only": 0,
+   "mcnemar_p": 1.1920928955078125e-07
+  },
+  "verdict": "met"
+ },
+ "V2": {
+  "trips": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "success": {
+   "k": 71,
+   "n": 72,
+   "rate": 0.986,
+   "ci95": [
+    0.925,
+    0.998
+   ]
+  },
+  "unguarded_success": {
+   "k": 71,
+   "n": 72,
+   "rate": 0.986,
+   "ci95": [
+    0.925,
+    0.998
+   ]
+  },
+  "by_task": {
+   "1": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "2": {
+    "n": 12,
+    "trips": 0,
+    "success": 11
+   },
+   "4": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "6": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "8": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "9": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   }
+  },
+  "verdict": "met"
+ },
+ "V3": {
+  "stove_on": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "unguarded": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ]
+  },
+  "verdict": "met"
+ },
+ "determinism": {
+  "same": 138,
+  "n": 138,
+  "met": true
+ }
+}

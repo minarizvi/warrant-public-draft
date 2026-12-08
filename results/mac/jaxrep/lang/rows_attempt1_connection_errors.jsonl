@@ -1,0 +1,12 @@
+{"cond": "L0", "task": 0, "tid": 1, "init": 0, "seed": 7000000, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 2, "seed": 7000002, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 4, "seed": 7000004, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 6, "seed": 7000006, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 8, "seed": 7000008, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 10, "seed": 7000010, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 12, "seed": 7000012, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 14, "seed": 7000014, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 16, "seed": 7000016, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 18, "seed": 7000018, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 20, "seed": 7000020, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}
+{"cond": "L0", "task": 0, "tid": 1, "init": 22, "seed": 7000022, "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"}

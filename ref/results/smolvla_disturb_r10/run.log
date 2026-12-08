@@ -1,0 +1,36 @@
+nominal done 0s
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /root/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+disturbed done 14052s
+{
+ "replan": 10,
+ "ev_mag": 0.06,
+ "ev_step": 1,
+ "ev_angle": 0.0,
+ "n": 24,
+ "errors": 0,
+ "applied": 8,
+ "skipped_why": {
+  "interpenetration": 12,
+  "toward the goal": 4
+ },
+ "nominal_success": 0.792,
+ "disturbed_success_all": 0.667,
+ "disturbed_success_applied": 0.125,
+ "recovered_of_nominal_ok": [
+  1,
+  4
+ ],
+ "recovered_ci95": [
+  0.046,
+  0.699
+ ],
+ "flips_s_to_f": 3,
+ "flips_f_to_s": 0,
+ "div_step_median": 36.0,
+ "div_step_none": 0,
+ "rms_mm_first_window_median": 0.09146976795895868,
+ "extra_steps_both_ok_median": -9.0,
+ "wall_s": 14052.0
+}

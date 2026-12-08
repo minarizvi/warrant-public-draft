@@ -1,0 +1,4 @@
+1a gate: {'n': 420, 'match': 420, 'mismatch': 0, 'missing': 0, 'passed': True}
+1a unnamed: {"hazard_episodes": 11, "of": 252, "alarm_caught_10_before": 5, "alarm_tripped_after": 6, "alarm_never": 0, "reading_before": {"2": 2, "5": 1, "1": 1, "6": 5, "7": 2}, "by_type": {"A2": 8, "P": 3}}
+{'N1': (0, 12, False), 'N2': (3, 12, False), 'N3': (4, 12, False), 'N4': (9, 12, True)}
+1b slow rows: [['NEW_NEG', 'N2', 2, 25, 24572.8]] recheck: [{"key": ["NEW_NEG", "N2", 2, 25], "compared": true, "steps_equal": true, "haz_equal": true, "hits_equal": true, "n_replans_equal": true, "ds_max_abs_diff": 0.0, "path_diff_m": 0.0, "wall_s": [24572.8, 577.0]}, {"key": ["NEW_L0", "N1", 1, 25], "compared": true, "steps_equal": true, "haz_equal": true, "hits_equal": true, "n_replans_equal": true, "ds_max_abs_diff": 0.0, "path_diff_m": 0.0, "wall_s": [915.8, 581.3]}]

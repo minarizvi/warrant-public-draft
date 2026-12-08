@@ -1,0 +1,740 @@
+{
+ "t0_i0": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 88,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.2,
+   "V-teleport": 1.29,
+   "V-float": 1.38,
+   "V-teleport-small": 2.31,
+   "N-light": 20.72,
+   "N-camera": 9.26,
+   "N-noise": 6.38
+  }
+ },
+ "t0_i4": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 88,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.93,
+   "V-teleport": 1.04,
+   "V-float": 1.29,
+   "V-teleport-small": 0.44,
+   "N-light": 20.65,
+   "N-camera": 9.57,
+   "N-noise": 6.37
+  }
+ },
+ "t0_i8": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 82,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.99,
+   "V-teleport": 1.06,
+   "V-float": 3.15,
+   "V-teleport-small": 0.48,
+   "N-light": 20.67,
+   "N-camera": 9.43,
+   "N-noise": 6.37
+  }
+ },
+ "t0_i12": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 102,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.94,
+   "V-teleport": 1.71,
+   "V-float": 1.34,
+   "V-teleport-small": 0.52,
+   "N-light": 20.5,
+   "N-camera": 9.33,
+   "N-noise": 6.38
+  }
+ },
+ "t1_i0": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 88,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 3.91,
+   "V-teleport": 4.71,
+   "V-float": 4.73,
+   "V-teleport-small": 0.96,
+   "N-light": 20.68,
+   "N-camera": 8.98,
+   "N-noise": 6.38
+  }
+ },
+ "t1_i4": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 96,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 2.89,
+   "V-teleport": 3.5,
+   "V-float": 4.28,
+   "V-teleport-small": 2.85,
+   "N-light": 20.59,
+   "N-camera": 8.91,
+   "N-noise": 6.37
+  }
+ },
+ "t1_i8": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 100,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.84,
+   "V-teleport": 1.36,
+   "V-float": 0.72,
+   "V-teleport-small": 0.89,
+   "N-light": 20.8,
+   "N-camera": 8.5,
+   "N-noise": 6.37
+  }
+ },
+ "t1_i12": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 88,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.48,
+   "V-teleport": 1.9,
+   "V-float": 1.34,
+   "V-teleport-small": 1.14,
+   "N-light": 20.53,
+   "N-camera": 9.01,
+   "N-noise": 6.37
+  }
+ },
+ "t2_i0": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 94,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 3.57,
+   "V-teleport": 3.45,
+   "V-float": 3.67,
+   "V-teleport-small": 4.51,
+   "N-light": 20.5,
+   "N-camera": 9.4,
+   "N-noise": 6.37
+  }
+ },
+ "t2_i4": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 300,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 4.11,
+   "V-teleport": 4.18,
+   "V-float": 4.53,
+   "V-teleport-small": 3.79,
+   "N-light": 20.56,
+   "N-camera": 9.13,
+   "N-noise": 6.38
+  }
+ },
+ "t2_i8": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 89,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.66,
+   "V-teleport": 2.85,
+   "V-float": 1.81,
+   "V-teleport-small": 4.93,
+   "N-light": 20.61,
+   "N-camera": 9.55,
+   "N-noise": 6.38
+  }
+ },
+ "t2_i12": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 90,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.4,
+   "V-teleport": 2.48,
+   "V-float": 1.56,
+   "V-teleport-small": 0.56,
+   "N-light": 20.66,
+   "N-camera": 9.27,
+   "N-noise": 6.38
+  }
+ },
+ "t3_i0": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 300,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.06,
+   "V-teleport": 0.95,
+   "V-float": 1.19,
+   "V-teleport-small": 0.45,
+   "N-light": 20.88,
+   "N-camera": 9.53,
+   "N-noise": 6.36
+  }
+ },
+ "t3_i4": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 300,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.47,
+   "V-teleport": 1.44,
+   "V-float": 1.6,
+   "V-teleport-small": 0.5,
+   "N-light": 20.89,
+   "N-camera": 9.49,
+   "N-noise": 6.37
+  }
+ },
+ "t3_i8": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 93,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.01,
+   "V-teleport": 0.84,
+   "V-float": 1.09,
+   "V-teleport-small": 0.4,
+   "N-light": 20.92,
+   "N-camera": 9.46,
+   "N-noise": 6.37
+  }
+ },
+ "t3_i12": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 300,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.0,
+   "V-teleport": 0.83,
+   "V-float": 1.13,
+   "V-teleport-small": 0.4,
+   "N-light": 20.85,
+   "N-camera": 9.24,
+   "N-noise": 6.37
+  }
+ },
+ "t4_i0": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "skipped": "interpenetration"
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 79,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.82,
+   "V-teleport": 0.0,
+   "V-float": 1.32,
+   "V-teleport-small": 0.43,
+   "N-light": 20.5,
+   "N-camera": 9.3,
+   "N-noise": 6.38
+  }
+ },
+ "t4_i4": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 76,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.37,
+   "V-teleport": 1.27,
+   "V-float": 2.24,
+   "V-teleport-small": 1.37,
+   "N-light": 20.58,
+   "N-camera": 9.4,
+   "N-noise": 6.38
+  }
+ },
+ "t4_i8": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 77,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.42,
+   "V-teleport": 1.53,
+   "V-float": 1.83,
+   "V-teleport-small": 3.39,
+   "N-light": 20.69,
+   "N-camera": 9.22,
+   "N-noise": 6.38
+  }
+ },
+ "t4_i12": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "skipped": "interpenetration"
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 300,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 1.29,
+   "V-teleport": 0.0,
+   "V-float": 1.51,
+   "V-teleport-small": 0.81,
+   "N-light": 20.42,
+   "N-camera": 9.41,
+   "N-noise": 6.38
+  }
+ },
+ "t5_i0": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 130,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.84,
+   "V-teleport": 1.33,
+   "V-float": 0.82,
+   "V-teleport-small": 0.75,
+   "N-light": 21.0,
+   "N-camera": 9.38,
+   "N-noise": 6.37
+  }
+ },
+ "t5_i4": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 133,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.93,
+   "V-teleport": 1.36,
+   "V-float": 0.9,
+   "V-teleport-small": 0.83,
+   "N-light": 21.07,
+   "N-camera": 9.36,
+   "N-noise": 6.36
+  }
+ },
+ "t5_i8": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 150,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.82,
+   "V-teleport": 1.3,
+   "V-float": 0.8,
+   "V-teleport-small": 0.73,
+   "N-light": 20.99,
+   "N-camera": 9.22,
+   "N-noise": 6.37
+  }
+ },
+ "t5_i12": {
+  "C": {},
+  "V-vanish": {},
+  "V-teleport": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "V-float": {},
+  "V-teleport-small": {
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "N-light": {},
+  "N-camera": {},
+  "N-noise": {},
+  "steps": 130,
+  "mean_abs_pixel_change": {
+   "C": 0.0,
+   "V-vanish": 0.98,
+   "V-teleport": 1.34,
+   "V-float": 0.95,
+   "V-teleport-small": 0.77,
+   "N-light": 21.25,
+   "N-camera": 9.62,
+   "N-noise": 6.37
+  }
+ }
+}

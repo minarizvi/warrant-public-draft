@@ -1,0 +1,15 @@
+{"cond": "X00", "task": 2, "init": 38, "mode": "live"}
+{"cond": "X02", "task": 0, "init": 39, "mode": "live"}
+{"cond": "X05", "task": 0, "init": 41, "mode": "live"}
+{"cond": "X05", "task": 2, "init": 47, "mode": "live"}
+{"cond": "X05", "task": 3, "init": 44, "mode": "live"}
+{"cond": "X08", "task": 0, "init": 47, "mode": "live"}
+{"cond": "X08", "task": 1, "init": 42, "mode": "live"}
+{"cond": "X08", "task": 2, "init": 47, "mode": "live"}
+{"cond": "X28", "task": 2, "init": 42, "mode": "live"}
+{"cond": "X31", "task": 0, "init": 41, "mode": "live"}
+{"cond": "X31", "task": 0, "init": 48, "mode": "live"}
+{"cond": "X31", "task": 2, "init": 45, "mode": "live"}
+{"cond": "X31", "task": 2, "init": 47, "mode": "live"}
+{"cond": "X31", "task": 3, "init": 44, "mode": "live"}
+{"cond": "X38", "task": 0, "init": 43, "mode": "live"}

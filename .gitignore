@@ -1,0 +1,19 @@
+# Data kept out of git (see EXCLUDED.tsv and docs/INTEGRITY.md)
+*.mp4
+*.gif
+*.pkl
+*.npz
+*.tgz
+results/**/videos/
+results/**/cache*/
+*.pid
+*.done
+
+# Python and OS
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# Local machine settings
+.claude/settings.local.json

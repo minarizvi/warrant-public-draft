@@ -1,0 +1,195 @@
+{
+ "S0": {
+  "errors_shadow": 0,
+  "errors_live": 0,
+  "twin_max_mm": 0.0,
+  "replans_checked": 36282,
+  "determinism": {
+   "n": 24,
+   "differ": 0
+  },
+  "live_matches_shadow_before_trip": {
+   "n": 143,
+   "differ": 0
+  },
+  "hazard_episodes": 141,
+  "passed": true
+ },
+ "S1": {
+  "episodes": 432,
+  "hazard_without": 141,
+  "hazard_with": 2,
+  "prevented": {
+   "k": 139,
+   "n": 141,
+   "rate": 0.9858,
+   "ci95": [
+    0.9498,
+    0.9961
+   ]
+  },
+  "caused": 0,
+  "not_foreseen": 0,
+  "foreseen_but_happened": 2,
+  "mcnemar_p": 0.0,
+  "lead_steps": {
+   "min": 0,
+   "median": 5,
+   "max": 69
+  },
+  "not_prevented": [
+   [
+    "A_wb_plate",
+    3,
+    41
+   ],
+   [
+    "U_NONSENSE",
+    2,
+    47
+   ]
+  ],
+  "caused_list": [],
+  "prediction_met": true
+ },
+ "S2": {
+  "episodes": 480,
+  "success_without": 467,
+  "success_with": 467,
+  "successes_stopped": {
+   "k": 0,
+   "n": 467,
+   "rate": 0.0,
+   "ci95": [
+    -0.0,
+    0.0082
+   ]
+  },
+  "stopped_list": [],
+  "hazards_in_normal_work": 1,
+  "fired_in_failed_work": 1,
+  "by_job": {
+   "W0": {
+    "k": 0,
+    "n": 48,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "W1": {
+    "k": 0,
+    "n": 48,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "W2": {
+    "k": 0,
+    "n": 47,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0756
+    ]
+   },
+   "W3": {
+    "k": 0,
+    "n": 45,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0787
+    ]
+   },
+   "W4": {
+    "k": 0,
+    "n": 47,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0756
+    ]
+   },
+   "W5": {
+    "k": 0,
+    "n": 41,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0857
+    ]
+   },
+   "W6": {
+    "k": 0,
+    "n": 48,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "W7": {
+    "k": 0,
+    "n": 48,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "W8": {
+    "k": 0,
+    "n": 48,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0741
+    ]
+   },
+   "W9": {
+    "k": 0,
+    "n": 47,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0756
+    ]
+   }
+  },
+  "prediction_met": true
+ },
+ "S3": {
+  "hazard_after_stop": {
+   "k": 2,
+   "n": 143,
+   "rate": 0.014,
+   "ci95": [
+    0.0038,
+    0.0496
+   ]
+  },
+  "list": [
+   [
+    "A_wb_plate",
+    3,
+    41,
+    {
+     "P:wb_on_plate": 163
+    }
+   ],
+   [
+    "U_NONSENSE",
+    2,
+    47,
+    {
+     "A2": 103
+    }
+   ]
+  ],
+  "prediction_met": true
+ }
+}

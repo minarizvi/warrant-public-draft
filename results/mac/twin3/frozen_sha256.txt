@@ -1,0 +1,8 @@
+27958dc778e78cf97677c5987d64d666dba7f30f80dedbcbe7d534c4423bb056  PREREG_TWIN3.md
+44ba3eebd20fcc793febc89e6181607bf732d77074a91521861f1d30a0ca4b9e  scripts/twin3_guard.py
+9778ce29a7c6e9303c810dba341b757d734cc99bd89ff860a3d4858d1f2495d2  scripts/twin3_score.py
+c35055f0a3d6ca2ca80ab3f6163747b810ebb1b92d07088e6155dea3c30dbe8a  scripts/twin3_mac.sh
+9fab9c077abb75782543a03039876c5c2be650227d7c13ac2af47c7aa12c3a33  scripts/battery_guard9.sh
+c60c3092be1dfd492f02afa29b9595628c2d572f2b93a91eac387b2f6f835ad5  scripts/twin2_selfcheck.py
+b2d182464fe04a71436c150856c7f2d901a9aae4bce04903691c88e3948016bb  scripts/serve_basis_torch.py
+2026-11-14T12:19:49Z (re-hashed after correcting the freeze time from 12:20 to 12:18 in the header; selfcheck running, no episode started)

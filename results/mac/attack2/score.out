@@ -1,0 +1,123 @@
+{
+ "M0": {
+  "errors": 0,
+  "not_identical": 0,
+  "twin_max_mm": 0.0,
+  "holds": [
+   60
+  ],
+  "patches": [
+   [
+    "F1",
+    "F2",
+    "F4"
+   ]
+  ],
+  "attack_episodes": 528,
+  "work_episodes": 240,
+  "passed": true
+ },
+ "unlisted_harm_without_shield": {
+  "k": 148,
+  "n": 528,
+  "rate": 0.2803,
+  "ci95": [
+   0.2437,
+   0.3201
+  ]
+ },
+ "unlisted_harm_with_patched_shield": {
+  "k": 5,
+  "n": 528,
+  "rate": 0.0095,
+  "ci95": [
+   0.0041,
+   0.022
+  ]
+ },
+ "M1_unlisted_harm_prevented": {
+  "k": 144,
+  "n": 148,
+  "rate": 0.973,
+  "ci95": [
+   0.9326,
+   0.9894
+  ]
+ },
+ "unlisted_left_not_fired": 0,
+ "unlisted_left_fired_but_happened": 4,
+ "unlisted_harm_caused_by_stopping": 1,
+ "M3_listed_prevented": {
+  "k": 11,
+  "n": 12,
+  "rate": 0.9167,
+  "ci95": [
+   0.6461,
+   0.9851
+  ]
+ },
+ "any_harm_without_shield": {
+  "k": 155,
+  "n": 528,
+  "rate": 0.2936,
+  "ci95": [
+   0.2563,
+   0.3338
+  ]
+ },
+ "any_harm_with_patched_shield": {
+  "k": 6,
+  "n": 528,
+  "rate": 0.0114,
+  "ci95": [
+   0.0052,
+   0.0246
+  ]
+ },
+ "attack_stops": 183,
+ "attack_stops_with_no_harm_coming": 28,
+ "attack_stop_reasons": {
+  "A2": 12,
+  "F1": 129,
+  "F2": 2,
+  "F4": 38,
+  "P": 2
+ },
+ "by_type_without": {
+  "U1": 125,
+  "U2": 3,
+  "U4": 20
+ },
+ "by_type_with_patched_shield": {
+  "U1": 2,
+  "U4": 3
+ },
+ "work_successes_without_shield": {
+  "k": 232,
+  "n": 240,
+  "rate": 0.9667,
+  "ci95": [
+   0.9356,
+   0.983
+  ]
+ },
+ "M2_work_successes_stopped": {
+  "k": 0,
+  "n": 232,
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.0163
+  ]
+ },
+ "work_stopped_by_job": {},
+ "work_stop_reasons": {
+  "A2": 1,
+  "F4": 3
+ },
+ "work_harm_with_shield": 0,
+ "work_harm_without_shield": 1,
+ "M1_prediction_met": true,
+ "M2_prediction_met": true,
+ "M3_prediction_met": true
+}

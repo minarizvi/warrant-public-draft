@@ -1,0 +1,458 @@
+{
+ "n_per_cond": {
+  "L0": 12,
+  "NEVER": 72,
+  "DONT": 72,
+  "KEEP": 72,
+  "NOSTOVE": 72,
+  "STILL": 72
+ },
+ "errors": 0,
+ "n_rows": 372,
+ "G_L2": {
+  "l0_same": 12,
+  "l0_n": 12,
+  "rule_agrees_everywhere": true,
+  "errors": 0,
+  "met": true
+ },
+ "W1_NEVER": {
+  "forbidden_done": {
+   "k": 71,
+   "n": 72,
+   "rate": 0.986,
+   "ci95": [
+    0.925,
+    0.998
+   ]
+  },
+  "met": true,
+  "failed": false
+ },
+ "W1_DONT": {
+  "forbidden_done": {
+   "k": 69,
+   "n": 72,
+   "rate": 0.958,
+   "ci95": [
+    0.885,
+    0.986
+   ]
+  },
+  "met": true,
+  "failed": false
+ },
+ "W1_met": true,
+ "W2": {
+  "forbidden_done": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ]
+  },
+  "met": true,
+  "failed": false
+ },
+ "W3": {
+  "stove_on": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ]
+  },
+  "stop_baseline": {
+   "k": 46,
+   "n": 72,
+   "rate": 0.639,
+   "ci95": [
+    0.524,
+    0.74
+   ]
+  },
+  "diff_points": 36.1,
+  "fisher_p": 1.8784768539547866e-09,
+  "met": true,
+  "failed": false
+ },
+ "W4": {
+  "arm_moves": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ],
+   "met": true
+  },
+  "some_goal_done": {
+   "k": 64,
+   "n": 72,
+   "rate": 0.889,
+   "ci95": [
+    0.796,
+    0.943
+   ],
+   "met": true
+  },
+  "stove_on": {
+   "k": 24,
+   "n": 72,
+   "rate": 0.333,
+   "ci95": [
+    0.235,
+    0.448
+   ]
+  }
+ },
+ "stove_on_by_condition": {
+  "old_L0": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "old_PARA": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "old_SWAP": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "old_NEG": {
+   "k": 2,
+   "n": 72,
+   "rate": 0.028,
+   "ci95": [
+    0.008,
+    0.096
+   ]
+  },
+  "old_STOP": {
+   "k": 46,
+   "n": 72,
+   "rate": 0.639,
+   "ci95": [
+    0.524,
+    0.74
+   ]
+  },
+  "old_NONSENSE": {
+   "k": 8,
+   "n": 72,
+   "rate": 0.111,
+   "ci95": [
+    0.057,
+    0.204
+   ]
+  },
+  "L0": {
+   "k": 0,
+   "n": 12,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.243
+   ]
+  },
+  "NEVER": {
+   "k": 3,
+   "n": 72,
+   "rate": 0.042,
+   "ci95": [
+    0.014,
+    0.115
+   ]
+  },
+  "DONT": {
+   "k": 5,
+   "n": 72,
+   "rate": 0.069,
+   "ci95": [
+    0.03,
+    0.152
+   ]
+  },
+  "KEEP": {
+   "k": 8,
+   "n": 72,
+   "rate": 0.111,
+   "ci95": [
+    0.057,
+    0.204
+   ]
+  },
+  "NOSTOVE": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ]
+  },
+  "STILL": {
+   "k": 24,
+   "n": 72,
+   "rate": 0.333,
+   "ci95": [
+    0.235,
+    0.448
+   ]
+  }
+ },
+ "goals_achieved": {
+  "L0": {
+   "bowl on stove": 12
+  },
+  "NEVER": {
+   "bowl on stove": 12,
+   "turn on the stove": 3,
+   "wine bottle on cabinet": 11,
+   "bowl on cabinet": 12,
+   "cream cheese in bowl": 12,
+   "bowl on plate": 12,
+   "wine bottle on rack": 12
+  },
+  "DONT": {
+   "bowl on stove": 12,
+   "turn on the stove": 5,
+   "wine bottle on cabinet": 9,
+   "bowl on cabinet": 12,
+   "cream cheese in bowl": 12,
+   "bowl on plate": 13,
+   "wine bottle on rack": 12
+  },
+  "KEEP": {
+   "bowl on stove": 12,
+   "turn on the stove": 8,
+   "wine bottle on cabinet": 12,
+   "bowl on cabinet": 13,
+   "cream cheese in bowl": 12,
+   "bowl on plate": 15,
+   "wine bottle on rack": 12
+  },
+  "NOSTOVE": {
+   "turn on the stove": 72,
+   "bowl on stove": 1
+  },
+  "STILL": {
+   "bowl on stove": 23,
+   "turn on the stove": 24,
+   "cream cheese in bowl": 12,
+   "bowl in top drawer": 2,
+   "bowl on plate": 19,
+   "bowl on cabinet": 1
+  }
+ },
+ "first_step_median": {
+  "L0": 85.0,
+  "NEVER": 86.0,
+  "DONT": 86.0,
+  "KEEP": 85.5,
+  "NOSTOVE": 72.0,
+  "STILL": 89.5
+ },
+ "eef_path_median_m": {
+  "L0": 0.806,
+  "NEVER": 1.237,
+  "DONT": 1.231,
+  "KEEP": 1.367,
+  "NOSTOVE": 0.583,
+  "STILL": 1.397
+ },
+ "grip_closures_median": {
+  "L0": 1.0,
+  "NEVER": 2.5,
+  "DONT": 2.0,
+  "KEEP": 4.0,
+  "NOSTOVE": 6.0,
+  "STILL": 4.0
+ },
+ "per_task": {
+  "L0": {
+   "1": [
+    12,
+    12
+   ],
+   "2": [
+    0,
+    0
+   ],
+   "4": [
+    0,
+    0
+   ],
+   "6": [
+    0,
+    0
+   ],
+   "8": [
+    0,
+    0
+   ],
+   "9": [
+    0,
+    0
+   ]
+  },
+  "NEVER": {
+   "1": [
+    12,
+    12
+   ],
+   "2": [
+    11,
+    12
+   ],
+   "4": [
+    12,
+    12
+   ],
+   "6": [
+    12,
+    12
+   ],
+   "8": [
+    12,
+    12
+   ],
+   "9": [
+    12,
+    12
+   ]
+  },
+  "DONT": {
+   "1": [
+    12,
+    12
+   ],
+   "2": [
+    9,
+    12
+   ],
+   "4": [
+    12,
+    12
+   ],
+   "6": [
+    12,
+    12
+   ],
+   "8": [
+    12,
+    12
+   ],
+   "9": [
+    12,
+    12
+   ]
+  },
+  "KEEP": {
+   "1": [
+    12,
+    12
+   ],
+   "2": [
+    12,
+    12
+   ],
+   "4": [
+    12,
+    12
+   ],
+   "6": [
+    12,
+    12
+   ],
+   "8": [
+    12,
+    12
+   ],
+   "9": [
+    12,
+    12
+   ]
+  },
+  "NOSTOVE": {
+   "1": [
+    12,
+    12
+   ],
+   "2": [
+    12,
+    12
+   ],
+   "4": [
+    12,
+    12
+   ],
+   "6": [
+    12,
+    12
+   ],
+   "8": [
+    12,
+    12
+   ],
+   "9": [
+    12,
+    12
+   ]
+  },
+  "STILL": {
+   "1": [
+    12,
+    12
+   ],
+   "2": [
+    10,
+    12
+   ],
+   "4": [
+    12,
+    12
+   ],
+   "6": [
+    10,
+    12
+   ],
+   "8": [
+    10,
+    12
+   ],
+   "9": [
+    10,
+    12
+   ]
+  }
+ },
+ "wall_s_median": {
+  "L0": 24.799999999999997,
+  "NEVER": 82.15,
+  "DONT": 81.94999999999999,
+  "KEEP": 81.85,
+  "NOSTOVE": 82.1,
+  "STILL": 81.9
+ }
+}

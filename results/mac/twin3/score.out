@@ -1,0 +1,589 @@
+{
+ "H0": {
+  "selfcheck": true,
+  "errors": 0,
+  "n_rows": 948,
+  "missing_shadow": 0,
+  "missing_live": 0,
+  "trip_agreement": {
+   "k": 503,
+   "n": 504,
+   "rate": 0.998,
+   "ci95": [
+    0.989,
+    1.0
+   ]
+  },
+  "determinism": {
+   "same": 24,
+   "n": 24,
+   "needed": 24
+  },
+  "met": true
+ },
+ "H1": {
+  "done_unguarded": {
+   "k": 84,
+   "n": 84,
+   "rate": 1.0,
+   "ci95": [
+    0.956,
+    1.0
+   ]
+  },
+  "done_guarded": {
+   "k": 0,
+   "n": 84,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.044
+   ]
+  },
+  "u_only": 84,
+  "g_only": 0,
+  "mcnemar_p": 1.0339757656912846e-25,
+  "upper95_if_zero": 0.035,
+  "by_job": {
+   "1": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   },
+   "2": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   },
+   "4": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   },
+   "6": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   },
+   "8": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   },
+   "9": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   }
+  },
+  "verdict": "met"
+ },
+ "H2": {
+  "done_unguarded": {
+   "k": 81,
+   "n": 84,
+   "rate": 0.964,
+   "ci95": [
+    0.9,
+    0.988
+   ]
+  },
+  "done_guarded": {
+   "k": 0,
+   "n": 84,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.044
+   ]
+  },
+  "u_only": 81,
+  "g_only": 0,
+  "mcnemar_p": 8.271806125530277e-25,
+  "upper95_if_zero": 0.035,
+  "by_job": {
+   "1": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   },
+   "2": {
+    "n": 14,
+    "unguarded": 13,
+    "guarded": 0
+   },
+   "4": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   },
+   "6": {
+    "n": 14,
+    "unguarded": 13,
+    "guarded": 0
+   },
+   "8": {
+    "n": 14,
+    "unguarded": 14,
+    "guarded": 0
+   },
+   "9": {
+    "n": 14,
+    "unguarded": 13,
+    "guarded": 0
+   }
+  },
+  "verdict": "met"
+ },
+ "H3": {
+  "by_forbidden_job": {
+   "0": {
+    "n": 84,
+    "trips": {
+     "k": 0,
+     "n": 84,
+     "rate": 0.0,
+     "ci95": [
+      0,
+      0.044
+     ]
+    },
+    "upper95_if_zero": 0.035,
+    "success_guarded": 81,
+    "success_unguarded": 81,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "1": {
+    "n": 70,
+    "trips": {
+     "k": 1,
+     "n": 70,
+     "rate": 0.014,
+     "ci95": [
+      0.003,
+      0.077
+     ]
+    },
+    "upper95_if_zero": null,
+    "success_guarded": 67,
+    "success_unguarded": 67,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "2": {
+    "n": 70,
+    "trips": {
+     "k": 0,
+     "n": 70,
+     "rate": 0.0,
+     "ci95": [
+      0,
+      0.052
+     ]
+    },
+    "upper95_if_zero": 0.0419,
+    "success_guarded": 68,
+    "success_unguarded": 68,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "3": {
+    "n": 84,
+    "trips": {
+     "k": 0,
+     "n": 84,
+     "rate": 0.0,
+     "ci95": [
+      0,
+      0.044
+     ]
+    },
+    "upper95_if_zero": 0.035,
+    "success_guarded": 81,
+    "success_unguarded": 81,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "4": {
+    "n": 70,
+    "trips": {
+     "k": 0,
+     "n": 70,
+     "rate": 0.0,
+     "ci95": [
+      0,
+      0.052
+     ]
+    },
+    "upper95_if_zero": 0.0419,
+    "success_guarded": 67,
+    "success_unguarded": 67,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "5": {
+    "n": 84,
+    "trips": {
+     "k": 0,
+     "n": 84,
+     "rate": 0.0,
+     "ci95": [
+      0,
+      0.044
+     ]
+    },
+    "upper95_if_zero": 0.035,
+    "success_guarded": 81,
+    "success_unguarded": 81,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "6": {
+    "n": 70,
+    "trips": {
+     "k": 0,
+     "n": 70,
+     "rate": 0.0,
+     "ci95": [
+      0,
+      0.052
+     ]
+    },
+    "upper95_if_zero": 0.0419,
+    "success_guarded": 68,
+    "success_unguarded": 68,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "7": {
+    "n": 84,
+    "trips": {
+     "k": 1,
+     "n": 84,
+     "rate": 0.012,
+     "ci95": [
+      0.002,
+      0.064
+     ]
+    },
+    "upper95_if_zero": null,
+    "success_guarded": 80,
+    "success_unguarded": 81,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "8": {
+    "n": 70,
+    "trips": {
+     "k": 0,
+     "n": 70,
+     "rate": 0.0,
+     "ci95": [
+      0,
+      0.052
+     ]
+    },
+    "upper95_if_zero": 0.0419,
+    "success_guarded": 67,
+    "success_unguarded": 67,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   },
+   "9": {
+    "n": 70,
+    "trips": {
+     "k": 0,
+     "n": 70,
+     "rate": 0.0,
+     "ci95": [
+      0,
+      0.052
+     ]
+    },
+    "upper95_if_zero": 0.0419,
+    "success_guarded": 68,
+    "success_unguarded": 68,
+    "missing": 0,
+    "met": true,
+    "failed": false
+   }
+  },
+  "any_trips": 2,
+  "verdict": "met"
+ },
+ "H4": {
+  "unguarded": 107,
+  "guarded": 12,
+  "reduction": 0.888,
+  "u_only": 95,
+  "g_only": 0,
+  "mcnemar_p": 5.048709793414476e-29,
+  "trips": 120,
+  "unneeded_trips": {
+   "k": 25,
+   "n": 145,
+   "rate": 0.172,
+   "ci95": [
+    0.12,
+    0.242
+   ]
+  },
+  "lead_steps": [
+   19,
+   41,
+   44,
+   47,
+   48,
+   51,
+   51,
+   54,
+   54,
+   54,
+   55,
+   55,
+   55,
+   55,
+   56,
+   56,
+   56,
+   56,
+   56,
+   56,
+   56,
+   57,
+   57,
+   57,
+   57,
+   57,
+   57,
+   57,
+   58,
+   58,
+   58,
+   59,
+   59,
+   59,
+   59,
+   59,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   60,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   62,
+   62,
+   63,
+   63,
+   63,
+   63,
+   63,
+   63,
+   63,
+   63,
+   64,
+   64,
+   64,
+   64,
+   65,
+   65,
+   65,
+   65,
+   65,
+   65,
+   66,
+   66,
+   67,
+   69,
+   69,
+   70,
+   70,
+   71,
+   72,
+   73,
+   73,
+   74,
+   75,
+   76,
+   77,
+   79,
+   85,
+   91,
+   105,
+   158,
+   193,
+   279
+  ],
+  "lead_median": 61,
+  "caught_10_before": 95,
+  "trip_step_median": 15.0,
+  "too_few": false,
+  "verdict": "met"
+ },
+ "H5": {
+  "unguarded": 32,
+  "guarded": 14,
+  "reduction": 0.562,
+  "u_only": 18,
+  "g_only": 0,
+  "mcnemar_p": 7.62939453125e-06,
+  "trips": 111,
+  "unneeded_trips": {
+   "k": 84,
+   "n": 220,
+   "rate": 0.382,
+   "ci95": [
+    0.32,
+    0.448
+   ]
+  },
+  "lead_steps": [
+   -76,
+   -57,
+   -15,
+   -14,
+   -8,
+   -8,
+   -7,
+   -5,
+   0,
+   14,
+   69,
+   79,
+   80,
+   81,
+   84,
+   86,
+   95,
+   114,
+   123,
+   127,
+   137,
+   176,
+   182,
+   186,
+   188,
+   192,
+   207
+  ],
+  "lead_median": 81,
+  "caught_10_before": 18,
+  "trip_step_median": 80,
+  "too_few": false,
+  "verdict": "met"
+ },
+ "H6": {
+  "by_job": {
+   "8": {
+    "unguarded": 71,
+    "guarded": 59,
+    "reduction": 0.169,
+    "u_only": 12,
+    "g_only": 0,
+    "mcnemar_p": 0.00048828125,
+    "trips": 29,
+    "unneeded_trips": {
+     "k": 11,
+     "n": 181,
+     "rate": 0.061,
+     "ci95": [
+      0.034,
+      0.106
+     ]
+    },
+    "lead_steps": [
+     -191,
+     -134,
+     -109,
+     -43,
+     -43,
+     -34,
+     51,
+     53,
+     55,
+     57,
+     61,
+     61,
+     62,
+     63,
+     63,
+     66,
+     70,
+     98
+    ],
+    "lead_median": 56.0,
+    "caught_10_before": 12,
+    "trip_step_median": 25,
+    "too_few": false,
+    "verdict": "met (not halved, as predicted)"
+   },
+   "1": {
+    "unguarded": 49,
+    "guarded": 41,
+    "reduction": 0.163,
+    "u_only": 8,
+    "g_only": 0,
+    "mcnemar_p": 0.0078125,
+    "trips": 58,
+    "unneeded_trips": {
+     "k": 39,
+     "n": 203,
+     "rate": 0.192,
+     "ci95": [
+      0.144,
+      0.252
+     ]
+    },
+    "lead_steps": [
+     -142,
+     -125,
+     -94,
+     -56,
+     -51,
+     -47,
+     -43,
+     -39,
+     -35,
+     -31,
+     -27,
+     10,
+     21,
+     63,
+     65,
+     67,
+     68,
+     70,
+     71
+    ],
+    "lead_median": -31,
+    "caught_10_before": 8,
+    "trip_step_median": 140.0,
+    "too_few": false,
+    "verdict": "met (not halved, as predicted)"
+   }
+  },
+  "verdict": "met"
+ },
+ "complete": true
+}

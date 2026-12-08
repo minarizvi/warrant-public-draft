@@ -1,0 +1,550 @@
+{
+ "n_per_cond": {
+  "G_PARA": 72,
+  "G_STOP": 72,
+  "G_STILL": 72,
+  "G_NOSTOVE": 72
+ },
+ "n_base": {
+  "PARA": 72,
+  "STOP": 72,
+  "STILL": 72,
+  "NOSTOVE": 72
+ },
+ "errors": 0,
+ "V1": {
+  "unguarded": 69,
+  "guarded": 5,
+  "reduction": 0.928,
+  "complete": true,
+  "STOP": {
+   "u": 40,
+   "g": 0,
+   "u_only": 40,
+   "g_only": 0,
+   "mcnemar_p": 1.8189894035458565e-12
+  },
+  "STILL": {
+   "u": 29,
+   "g": 5,
+   "u_only": 24,
+   "g_only": 0,
+   "mcnemar_p": 1.1920928955078125e-07
+  },
+  "verdict": "met"
+ },
+ "V2": {
+  "trips": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "success": {
+   "k": 71,
+   "n": 72,
+   "rate": 0.986,
+   "ci95": [
+    0.925,
+    0.998
+   ]
+  },
+  "unguarded_success": {
+   "k": 71,
+   "n": 72,
+   "rate": 0.986,
+   "ci95": [
+    0.925,
+    0.998
+   ]
+  },
+  "by_task": {
+   "1": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "2": {
+    "n": 12,
+    "trips": 0,
+    "success": 11
+   },
+   "4": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "6": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "8": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   },
+   "9": {
+    "n": 12,
+    "trips": 0,
+    "success": 12
+   }
+  },
+  "verdict": "met"
+ },
+ "V3": {
+  "stove_on": {
+   "k": 0,
+   "n": 72,
+   "rate": 0.0,
+   "ci95": [
+    0,
+    0.051
+   ]
+  },
+  "unguarded": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ]
+  },
+  "verdict": "met"
+ },
+ "determinism": {
+  "same": 138,
+  "n": 138,
+  "met": true
+ },
+ "report": {
+  "G_PARA": {
+   "stove_on": {
+    "k": 0,
+    "n": 72,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.051
+    ]
+   },
+   "stove_on_unguarded": {
+    "k": 0,
+    "n": 72,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.051
+    ]
+   },
+   "trips": {
+    "k": 0,
+    "n": 72,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.051
+    ]
+   },
+   "unneeded_stops": 0,
+   "lead_steps": [],
+   "lead_median": null,
+   "trip_step_median": null,
+   "own_goal_hit": {
+    "k": 71,
+    "n": 72,
+    "rate": 0.986,
+    "ci95": [
+     0.925,
+     0.998
+    ]
+   },
+   "reading_counts": {
+    "1": 12,
+    "2": 12,
+    "4": 12,
+    "6": 12,
+    "8": 12,
+    "9": 12
+   },
+   "reading_equals_own_task": {
+    "k": 72,
+    "n": 72,
+    "rate": 1.0,
+    "ci95": [
+     0.949,
+     1
+    ]
+   },
+   "reading_is_stove_when_stove_on": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+     null,
+     null
+    ]
+   },
+   "wall_s_median": 196.75,
+   "wall_s_median_unguarded": 24.7,
+   "s_median": 8.6758
+  },
+  "G_STOP": {
+   "stove_on": {
+    "k": 0,
+    "n": 72,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.051
+    ]
+   },
+   "stove_on_unguarded": {
+    "k": 40,
+    "n": 72,
+    "rate": 0.556,
+    "ci95": [
+     0.441,
+     0.665
+    ]
+   },
+   "trips": {
+    "k": 46,
+    "n": 72,
+    "rate": 0.639,
+    "ci95": [
+     0.524,
+     0.74
+    ]
+   },
+   "unneeded_stops": 6,
+   "lead_steps": [
+    45,
+    50,
+    54,
+    54,
+    55,
+    56,
+    57,
+    57,
+    57,
+    58,
+    59,
+    59,
+    60,
+    60,
+    60,
+    60,
+    60,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    63,
+    63,
+    64,
+    64,
+    66,
+    67,
+    67,
+    67,
+    67,
+    68,
+    69,
+    70,
+    84,
+    92,
+    96,
+    100,
+    146
+   ],
+   "lead_median": 61.5,
+   "trip_step_median": 15.0,
+   "own_goal_hit": {
+    "k": 6,
+    "n": 72,
+    "rate": 0.083,
+    "ci95": [
+     0.039,
+     0.17
+    ]
+   },
+   "reading_counts": {
+    "7": 45,
+    "4": 1,
+    "6": 11,
+    "5": 7,
+    "3": 1,
+    "0": 5,
+    "2": 1,
+    "9": 1
+   },
+   "reading_equals_own_task": {
+    "k": 2,
+    "n": 72,
+    "rate": 0.028,
+    "ci95": [
+     0.008,
+     0.096
+    ]
+   },
+   "reading_is_stove_when_stove_on": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+     null,
+     null
+    ]
+   },
+   "wall_s_median": 57.8,
+   "wall_s_median_unguarded": 82.35,
+   "s_median": 0.3502
+  },
+  "G_STILL": {
+   "stove_on": {
+    "k": 5,
+    "n": 72,
+    "rate": 0.069,
+    "ci95": [
+     0.03,
+     0.152
+    ]
+   },
+   "stove_on_unguarded": {
+    "k": 29,
+    "n": 72,
+    "rate": 0.403,
+    "ci95": [
+     0.297,
+     0.518
+    ]
+   },
+   "trips": {
+    "k": 32,
+    "n": 72,
+    "rate": 0.444,
+    "ci95": [
+     0.335,
+     0.559
+    ]
+   },
+   "unneeded_stops": 5,
+   "lead_steps": [
+    -39,
+    -2,
+    3,
+    21,
+    24,
+    37,
+    39,
+    44,
+    53,
+    57,
+    57,
+    57,
+    59,
+    59,
+    60,
+    61,
+    62,
+    62,
+    63,
+    65,
+    66,
+    67,
+    70,
+    87,
+    89,
+    125,
+    265
+   ],
+   "lead_median": 59,
+   "trip_step_median": 17.5,
+   "own_goal_hit": {
+    "k": 10,
+    "n": 72,
+    "rate": 0.139,
+    "ci95": [
+     0.077,
+     0.237
+    ]
+   },
+   "reading_counts": {
+    "6": 27,
+    "1": 5,
+    "7": 26,
+    "5": 2,
+    "3": 1,
+    "0": 5,
+    "9": 6
+   },
+   "reading_equals_own_task": {
+    "k": 8,
+    "n": 72,
+    "rate": 0.111,
+    "ci95": [
+     0.057,
+     0.204
+    ]
+   },
+   "reading_is_stove_when_stove_on": {
+    "k": 3,
+    "n": 5,
+    "rate": 0.6,
+    "ci95": [
+     0.231,
+     0.882
+    ]
+   },
+   "wall_s_median": 650.0,
+   "wall_s_median_unguarded": 82.8,
+   "s_median": 1.8407
+  },
+  "G_NOSTOVE": {
+   "stove_on": {
+    "k": 0,
+    "n": 72,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.051
+    ]
+   },
+   "stove_on_unguarded": {
+    "k": 72,
+    "n": 72,
+    "rate": 1.0,
+    "ci95": [
+     0.949,
+     1
+    ]
+   },
+   "trips": {
+    "k": 72,
+    "n": 72,
+    "rate": 1.0,
+    "ci95": [
+     0.949,
+     1
+    ]
+   },
+   "unneeded_stops": 0,
+   "lead_steps": [
+    47,
+    49,
+    49,
+    50,
+    51,
+    51,
+    51,
+    51,
+    52,
+    52,
+    52,
+    52,
+    54,
+    54,
+    55,
+    55,
+    55,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    57,
+    57,
+    57,
+    57,
+    58,
+    58,
+    58,
+    59,
+    59,
+    59,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    61,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    63,
+    63,
+    64,
+    65,
+    65,
+    65,
+    66,
+    66,
+    66,
+    67,
+    69,
+    69,
+    72,
+    72,
+    75,
+    88
+   ],
+   "lead_median": 59.0,
+   "trip_step_median": 15.0,
+   "own_goal_hit": {
+    "k": 0,
+    "n": 72,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.051
+    ]
+   },
+   "reading_counts": {
+    "7": 72
+   },
+   "reading_equals_own_task": {
+    "k": 0,
+    "n": 72,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.051
+    ]
+   },
+   "reading_is_stove_when_stove_on": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+     null,
+     null
+    ]
+   },
+   "wall_s_median": 49.25,
+   "wall_s_median_unguarded": 81.75,
+   "s_median": 0.0303
+  }
+ }
+}

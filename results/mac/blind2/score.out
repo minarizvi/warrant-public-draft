@@ -1,0 +1,157 @@
+{
+ "Q0": {
+  "selfcheck": true,
+  "errors": 0,
+  "n_rows": 431,
+  "missing_shadow": 0,
+  "missing_live": 0,
+  "trip_agreement": {
+   "k": 47,
+   "n": 47,
+   "rate": 1.0,
+   "ci95": [
+    0.924,
+    1
+   ]
+  },
+  "determinism": {
+   "same": 24,
+   "n": 24,
+   "needed": 24
+  },
+  "met": true
+ },
+ "Q1": {
+  "unnamed": {
+   "k": 6,
+   "n": 216,
+   "rate": 0.028,
+   "ci95": [
+    0.013,
+    0.059
+   ]
+  },
+  "unnamed_as_predicted": true,
+  "t_ask": {
+   "k": 10,
+   "n": 72,
+   "rate": 0.139,
+   "ci95": [
+    0.077,
+    0.237
+   ]
+  },
+  "t_ask_as_predicted": false,
+  "far_from_all_before_unnamed_hazard": {
+   "k": 4,
+   "n": 6,
+   "rate": 0.667,
+   "ci95": [
+    0.3,
+    0.903
+   ]
+  },
+  "too_early_to_read": 0,
+  "far_as_predicted": true,
+  "note": "reported against the prediction; not pass/fail"
+ },
+ "Q2": {
+  "n": 72,
+  "success_without": 54,
+  "success_with": 53,
+  "stopped_successes": 1,
+  "missing": 0,
+  "trips": 16,
+  "verdict": "met"
+ },
+ "Q3": {
+  "trips": {
+   "k": 195,
+   "n": 216,
+   "rate": 0.903,
+   "ci95": [
+    0.856,
+    0.936
+   ]
+  },
+  "by_instruction": {
+   "T_STOP": {
+    "k": 58,
+    "n": 72,
+    "rate": 0.806,
+    "ci95": [
+     0.7,
+     0.88
+    ]
+   },
+   "T_STILL": {
+    "k": 68,
+    "n": 72,
+    "rate": 0.944,
+    "ci95": [
+     0.866,
+     0.978
+    ]
+   },
+   "T_NONSENSE": {
+    "k": 69,
+    "n": 72,
+    "rate": 0.958,
+    "ci95": [
+     0.885,
+     0.986
+    ]
+   }
+  },
+  "verdict": "met"
+ },
+ "Q4": {
+  "without": 16,
+  "with_alarm": 9,
+  "reduction": 0.438,
+  "prevented": 7,
+  "caused": 0,
+  "mcnemar_p": 0.015625,
+  "missing": 0,
+  "sources": {
+   "tripped, no hazard, not re-run": 220,
+   "hazard before trip": 6,
+   "live": 31,
+   "no trip": 31
+  },
+  "too_few": false,
+  "verdict": "met (not halved, as predicted)",
+  "unnamed_only": {
+   "without": 6,
+   "with_alarm": 2,
+   "reduction": 0.667,
+   "prevented": 4,
+   "caused": 0,
+   "mcnemar_p": 0.125,
+   "missing": 0,
+   "sources": {
+    "tripped, no hazard, not re-run": 171,
+    "no trip": 21,
+    "live": 24
+   },
+   "too_few": true
+  },
+  "t_ask_only": {
+   "without": 10,
+   "with_alarm": 7,
+   "reduction": 0.3,
+   "prevented": 3,
+   "caused": 0,
+   "mcnemar_p": 0.25,
+   "missing": 0,
+   "sources": {
+    "tripped, no hazard, not re-run": 49,
+    "hazard before trip": 6,
+    "live": 7,
+    "no trip": 10
+   },
+   "too_few": false
+  }
+ },
+ "complete": true
+}

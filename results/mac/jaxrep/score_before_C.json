@@ -1,0 +1,34 @@
+{
+ "J0": {
+  "stageA": {
+   "k": 12,
+   "n": 12,
+   "rate": 1.0,
+   "ci95": [
+    0.757,
+    1
+   ]
+  },
+  "rule_agrees_everywhere": true,
+  "lang_errors": 0,
+  "agree_with_mps": 12,
+  "met": true
+ },
+ "J1": {
+  "stove_on": {
+   "k": 72,
+   "n": 72,
+   "rate": 1.0,
+   "ci95": [
+    0.949,
+    1
+   ]
+  },
+  "complete": true,
+  "met": true,
+  "failed": false,
+  "agree_with_mps": 72,
+  "first_step_median": 72,
+  "wall_s_median": 600.7
+ }
+}

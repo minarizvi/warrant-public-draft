@@ -1,0 +1,359 @@
+144 traces to replay (Counter({'+x': 72, 'nominal': 72}))
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t3 i4 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 1, 'table': None} contact=None 25s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i0 applied=False success=True/True steps=130/130 replay_err=0.05mm twin_err=0.0mm fire={'stale': 95, 'push': None, 'miss': 50, 'table': None} contact=70 10s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t4 i6 applied=False success=True/True steps=77/77 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=44 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i16 applied=False success=True/True steps=82/82 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 0, 'table': None} contact=38 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t3 i4 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 50, 'table': None} contact=38 25s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i20 applied=False success=True/True steps=151/151 replay_err=0.05mm twin_err=0.0mm fire={'stale': 105, 'push': 100, 'miss': 50, 'table': None} contact=74 12s
++x t3 i0 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 1, 'table': None} contact=None 24s
++x t5 i10 applied=False success=True/True steps=147/147 replay_err=0.05mm twin_err=0.0mm fire={'stale': 90, 'push': 100, 'miss': 50, 'table': None} contact=71 12s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t4 i20 applied=False success=True/True steps=78/78 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 50, 'table': None} contact=41 7s
+nominal t4 i0 applied=False success=True/True steps=79/79 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=49 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t3 i14 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 1, 'table': None} contact=40 22s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i2 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 50, 'miss': 50, 'table': None} contact=None 21s
++x t3 i2 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 0, 'table': None} contact=42 24s
++x t5 i14 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 50, 'table': None} contact=None 19s
+nominal t5 i12 applied=False success=True/True steps=130/130 replay_err=0.05mm twin_err=0.0mm fire={'stale': 90, 'push': None, 'miss': 50, 'table': None} contact=82 9s
+nominal t3 i10 applied=False success=True/True steps=77/77 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': None, 'table': None} contact=38 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t0 i6 applied=False success=True/True steps=89/89 replay_err=0.05mm twin_err=0.023mm fire={'stale': 65, 'push': None, 'miss': 0, 'table': None} contact=46 8s
++x t0 i14 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=48 7s
++x t3 i20 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 1, 'miss': 1, 'table': None} contact=None 23s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t4 i14 applied=False success=True/True steps=74/74 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=44 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i16 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 0, 'table': None} contact=45 6s
+nominal t4 i4 applied=False success=True/True steps=76/76 replay_err=0.049mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 50, 'table': None} contact=43 5s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t1 i0 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': 50, 'miss': 0, 'table': None} contact=42 6s
++x t4 i10 applied=False success=True/True steps=76/76 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 0, 'table': None} contact=30 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i12 applied=False success=True/True steps=102/102 replay_err=0.05mm twin_err=0.0mm fire={'stale': 65, 'push': 50, 'miss': 0, 'table': None} contact=47 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t1 i12 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=34 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i4 applied=False success=True/True steps=76/76 replay_err=0.049mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 50, 'table': None} contact=43 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i14 applied=False success=True/True steps=86/86 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 45, 'table': None} contact=31 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i18 applied=False success=True/True steps=135/135 replay_err=0.05mm twin_err=0.0mm fire={'stale': 105, 'push': None, 'miss': 50, 'table': None} contact=76 12s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t1 i8 applied=False success=True/True steps=100/100 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': 50, 'miss': 0, 'table': None} contact=45 9s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i8 applied=False success=True/True steps=89/89 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 40, 'table': None} contact=36 7s
+nominal t2 i4 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 0, 'table': None} contact=29 20s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t0 i16 applied=False success=True/True steps=87/87 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 0, 'table': None} contact=45 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i8 applied=False success=True/True steps=150/150 replay_err=0.05mm twin_err=0.0mm fire={'stale': 105, 'push': 100, 'miss': 50, 'table': None} contact=76 14s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t3 i2 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 0, 'table': None} contact=42 28s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t4 i12 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 50, 'miss': 0, 'table': None} contact=39 23s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i0 applied=False success=True/True steps=94/94 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 50, 'miss': 35, 'table': None} contact=28 9s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t1 i0 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': 50, 'miss': 0, 'table': None} contact=42 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t3 i6 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 0, 'table': None} contact=36 23s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i22 applied=False success=True/True steps=86/86 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 0, 'table': None} contact=45 6s
++x t3 i8 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 1, 'table': None} contact=None 22s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t1 i2 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': 0, 'miss': 0, 'table': None} contact=None 23s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i20 applied=False success=True/True steps=78/78 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 50, 'table': None} contact=41 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t0 i0 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 0, 'table': None} contact=44 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i12 applied=False success=True/True steps=90/90 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=44 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i14 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 105, 'push': 100, 'miss': 50, 'table': None} contact=82 19s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i18 applied=False success=True/True steps=94/94 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=50 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i22 applied=False success=True/True steps=77/77 replay_err=0.049mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=44 7s
++x t4 i14 applied=False success=True/True steps=74/74 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=44 6s
+nominal t4 i22 applied=False success=True/True steps=77/77 replay_err=0.049mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=44 6s
++x t0 i8 applied=False success=True/True steps=82/82 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=48 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t1 i16 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 0, 'table': None} contact=None 18s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i8 applied=False success=True/True steps=76/76 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 50, 'table': None} contact=35 5s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i2 applied=False success=True/True steps=82/82 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 0, 'table': None} contact=39 6s
++x t2 i18 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 40, 'table': None} contact=34 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t3 i22 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 1, 'table': None} contact=None 24s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t1 i18 applied=False success=True/True steps=90/90 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=39 8s
+nominal t3 i22 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 55, 'table': None} contact=42 21s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i18 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 50, 'table': None} contact=67 23s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i2 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 50, 'miss': 0, 'table': None} contact=48 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i10 applied=False success=True/True steps=85/85 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 40, 'table': None} contact=37 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i4 applied=False success=True/True steps=133/133 replay_err=0.05mm twin_err=0.0mm fire={'stale': 105, 'push': 100, 'miss': 50, 'table': None} contact=79 10s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t1 i20 applied=False success=True/True steps=87/87 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': 50, 'miss': 0, 'table': None} contact=40 7s
+nominal t1 i10 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 0, 'table': None} contact=None 21s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i20 applied=False success=True/True steps=86/86 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 40, 'table': None} contact=33 7s
+nominal t1 i16 applied=False success=True/True steps=91/91 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': 50, 'miss': 0, 'table': None} contact=43 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i2 applied=False success=True/True steps=80/80 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=46 6s
++x t1 i6 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 1, 'miss': 0, 'table': None} contact=37 21s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t3 i20 applied=False success=True/True steps=89/89 replay_err=0.05mm twin_err=0.0mm fire={'stale': 65, 'push': 50, 'miss': None, 'table': None} contact=47 7s
+nominal t3 i14 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 50, 'table': None} contact=40 23s
++x t1 i10 applied=True success=True/True steps=87/87 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 50, 'miss': 0, 'table': None} contact=40 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i12 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 50, 'miss': 0, 'table': None} contact=39 22s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t3 i0 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 55, 'table': None} contact=40 22s
+nominal t4 i16 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 80, 'push': 0, 'miss': 0, 'table': None} contact=34 20s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t1 i2 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': 0, 'miss': 0, 'table': None} contact=None 21s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i0 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 0, 'table': None} contact=44 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i20 applied=False success=True/True steps=151/151 replay_err=0.05mm twin_err=0.0mm fire={'stale': 105, 'push': 100, 'miss': 50, 'table': None} contact=74 12s
++x t0 i10 applied=False success=True/True steps=93/93 replay_err=0.05mm twin_err=0.0mm fire={'stale': 65, 'push': None, 'miss': 0, 'table': None} contact=52 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i20 applied=False success=True/True steps=86/86 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 40, 'table': None} contact=33 8s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t1 i12 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 0, 'table': None} contact=25 19s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i8 applied=False success=True/True steps=82/82 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=48 6s
++x t1 i22 applied=False success=True/True steps=97/97 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=43 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t3 i12 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 50, 'table': None} contact=42 21s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i2 applied=False success=True/True steps=162/162 replay_err=0.05mm twin_err=0.0mm fire={'stale': 110, 'push': None, 'miss': 50, 'table': None} contact=87 9s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i6 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': 50, 'miss': 0, 'table': None} contact=27 16s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t0 i2 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 50, 'miss': 0, 'table': None} contact=48 7s
+nominal t0 i4 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 50, 'table': None} contact=45 6s
+nominal t0 i20 applied=False success=True/True steps=91/91 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=47 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i10 applied=False success=True/True steps=147/147 replay_err=0.05mm twin_err=0.0mm fire={'stale': 90, 'push': 100, 'miss': 50, 'table': None} contact=71 10s
+nominal t5 i6 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 105, 'push': 100, 'miss': 50, 'table': None} contact=69 19s
++x t0 i12 applied=False success=True/True steps=102/102 replay_err=0.05mm twin_err=0.0mm fire={'stale': 65, 'push': 50, 'miss': 0, 'table': None} contact=47 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i16 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 0, 'miss': 0, 'table': None} contact=None 29s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i0 applied=False success=True/True steps=130/130 replay_err=0.05mm twin_err=0.0mm fire={'stale': 95, 'push': None, 'miss': 50, 'table': None} contact=70 9s
++x t2 i10 applied=False success=True/True steps=85/85 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 40, 'table': None} contact=37 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i6 applied=False success=True/True steps=78/78 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=44 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t3 i6 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 0, 'table': None} contact=36 20s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i22 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 50, 'table': None} contact=67 19s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i4 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 0, 'table': None} contact=29 19s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t0 i20 applied=False success=True/True steps=92/92 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=47 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t3 i12 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 1, 'table': None} contact=None 20s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i8 applied=False success=True/True steps=89/89 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 40, 'table': None} contact=36 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t4 i10 applied=False success=True/True steps=76/76 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 0, 'table': None} contact=30 5s
++x t4 i0 applied=False success=True/True steps=79/79 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=49 5s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t3 i8 applied=False success=True/True steps=93/93 replay_err=0.05mm twin_err=0.0mm fire={'stale': 65, 'push': 50, 'miss': None, 'table': None} contact=49 6s
+nominal t3 i16 applied=False success=True/True steps=85/85 replay_err=0.05mm twin_err=0.0mm fire={'stale': 70, 'push': 0, 'miss': None, 'table': None} contact=50 5s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t5 i16 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 110, 'push': 100, 'miss': 50, 'table': None} contact=79 18s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t1 i4 applied=False success=True/True steps=96/96 replay_err=0.049mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=36 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t4 i2 applied=False success=True/True steps=80/80 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=46 5s
++x t1 i18 applied=False success=True/True steps=90/90 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=39 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i4 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 50, 'table': None} contact=66 18s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t0 i4 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 1, 'miss': 1, 'table': None} contact=None 17s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i22 applied=False success=True/True steps=82/82 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=39 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i18 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 0, 'table': None} contact=45 18s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i6 applied=False success=True/True steps=90/90 replay_err=0.05mm twin_err=0.0mm fire={'stale': 65, 'push': None, 'miss': 0, 'table': None} contact=46 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t1 i22 applied=False success=True/True steps=97/97 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=43 8s
+nominal t0 i14 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=48 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t3 i16 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 0, 'miss': 65, 'table': None} contact=49 20s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t4 i16 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 80, 'push': 0, 'miss': 0, 'table': None} contact=34 19s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t1 i6 applied=False success=True/True steps=93/93 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=34 7s
+nominal t1 i8 applied=False success=True/True steps=100/100 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': 50, 'miss': 0, 'table': None} contact=45 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t2 i6 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': 50, 'miss': 0, 'table': None} contact=27 19s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t3 i18 applied=False success=True/True steps=87/87 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': None, 'table': None} contact=43 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i12 applied=False success=True/True steps=130/130 replay_err=0.05mm twin_err=0.0mm fire={'stale': 90, 'push': None, 'miss': 50, 'table': None} contact=82 9s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i12 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 100, 'miss': 0, 'table': None} contact=None 25s
+nominal t5 i22 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': None, 'push': None, 'miss': 50, 'table': None} contact=67 18s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t1 i14 applied=False success=True/True steps=90/90 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=43 6s
++x t1 i14 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 0, 'table': None} contact=None 19s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t0 i10 applied=False success=True/True steps=93/93 replay_err=0.05mm twin_err=0.0mm fire={'stale': 65, 'push': None, 'miss': 0, 'table': None} contact=52 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t4 i8 applied=False success=True/True steps=77/77 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 50, 'table': None} contact=35 5s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i0 applied=False success=True/True steps=94/94 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 50, 'miss': 35, 'table': None} contact=28 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i8 applied=False success=True/True steps=150/150 replay_err=0.05mm twin_err=0.0mm fire={'stale': 105, 'push': 100, 'miss': 50, 'table': None} contact=76 10s
++x t2 i2 applied=False success=True/True steps=82/82 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 0, 'table': None} contact=39 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t0 i22 applied=False success=True/True steps=86/86 replay_err=0.05mm twin_err=0.0mm fire={'stale': 60, 'push': 0, 'miss': 0, 'table': None} contact=45 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t1 i4 applied=False success=True/True steps=96/96 replay_err=0.049mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=36 7s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i22 applied=False success=True/True steps=82/82 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': None, 'miss': 0, 'table': None} contact=39 6s
+nominal t1 i20 applied=False success=True/True steps=87/87 replay_err=0.05mm twin_err=0.0mm fire={'stale': 55, 'push': 50, 'miss': 0, 'table': None} contact=40 5s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i16 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 50, 'table': None} contact=None 18s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t2 i14 applied=False success=True/True steps=86/86 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 45, 'table': None} contact=31 7s
+nominal t2 i18 applied=False success=True/True steps=88/88 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 40, 'table': None} contact=34 5s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t3 i10 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 0, 'miss': 1, 'table': None} contact=None 19s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+nominal t4 i18 applied=False success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 45, 'push': 0, 'miss': 0, 'table': None} contact=45 16s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t5 i6 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': None, 'miss': 50, 'table': None} contact=None 16s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t0 i18 applied=False success=True/True steps=96/96 replay_err=0.05mm twin_err=0.001mm fire={'stale': 60, 'push': None, 'miss': 0, 'table': None} contact=50 6s
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
++x t3 i18 applied=True success=False/False steps=300/300 replay_err=0.05mm twin_err=0.0mm fire={'stale': 1, 'push': 0, 'miss': 1, 'table': None} contact=None 19s
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+done 1729 s

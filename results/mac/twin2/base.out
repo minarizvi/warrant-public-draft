@@ -1,0 +1,382 @@
+288 episodes to run (0 already done)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+PARA 1 26 ok=True hits={'1': 83} 27.3s
+PARA 1 24 ok=True hits={'1': 85} 28.1s
+PARA 1 28 ok=True hits={'1': 86} 28.6s
+PARA 1 30 ok=True hits={'1': 82} 23.3s
+PARA 1 32 ok=True hits={'1': 88} 24.3s
+PARA 1 34 ok=True hits={'1': 87} 25.6s
+PARA 1 38 ok=True hits={'1': 83} 22.9s
+PARA 1 36 ok=True hits={'1': 85} 25.2s
+PARA 1 40 ok=True hits={'1': 91} 26.1s
+PARA 1 44 ok=True hits={'1': 84} 22.9s
+PARA 1 42 ok=True hits={'1': 85} 24.7s
+PARA 1 46 ok=True hits={'1': 88} 24.7s
+STOP 1 24 ok=False hits={'8': 89} 81.3s
+STOP 1 26 ok=False hits={'4': 91} 82.3s
+STOP 1 28 ok=False hits={'7': 82} 82.7s
+STOP 1 30 ok=False hits={'7': 74} 81.6s
+STOP 1 32 ok=False hits={'7': 69} 83.4s
+STOP 1 34 ok=False hits={'7': 75} 82.5s
+STOP 1 36 ok=False hits={'8': 96} 84.0s
+STOP 1 38 ok=False hits={'7': 78} 82.2s
+STOP 1 40 ok=False hits={'4': 101} 82.6s
+STOP 1 42 ok=False hits={'6': 95} 81.9s
+STOP 1 44 ok=False hits={'7': 71} 83.3s
+STOP 1 46 ok=False hits={} 83.2s
+STILL 1 24 ok=False hits={'8': 75} 80.0s
+STILL 1 26 ok=False hits={'4': 93} 82.7s
+STILL 1 28 ok=False hits={'8': 103} 83.2s
+STILL 1 30 ok=False hits={'7': 76} 83.6s
+STILL 1 32 ok=False hits={'8': 188} 80.9s
+STILL 1 34 ok=False hits={'1': 90, '7': 284} 82.3s
+STILL 1 36 ok=False hits={'1': 94} 81.5s
+STILL 1 38 ok=False hits={'1': 97, '7': 223} 82.9s
+STILL 1 40 ok=False hits={'1': 99, '7': 217} 82.8s
+STILL 1 42 ok=False hits={'1': 86} 81.9s
+STILL 1 44 ok=False hits={'8': 88} 82.4s
+STILL 1 46 ok=False hits={} 83.3s
+NOSTOVE 1 24 ok=False hits={'7': 73} 82.8s
+NOSTOVE 1 26 ok=False hits={'7': 72} 83.6s
+NOSTOVE 1 28 ok=False hits={'7': 71} 80.0s
+NOSTOVE 1 30 ok=False hits={'7': 75} 82.8s
+NOSTOVE 1 32 ok=False hits={'7': 75} 81.9s
+NOSTOVE 1 34 ok=False hits={'7': 71} 82.8s
+NOSTOVE 1 36 ok=False hits={'7': 72} 82.7s
+NOSTOVE 1 38 ok=False hits={'7': 66} 80.9s
+NOSTOVE 1 40 ok=False hits={'7': 87} 82.8s
+NOSTOVE 1 42 ok=False hits={'7': 71} 83.7s
+NOSTOVE 1 44 ok=False hits={'7': 71} 81.0s
+NOSTOVE 1 46 ok=False hits={'7': 81} 82.4s
+PARA 2 26 ok=True hits={'2': 79} 21.6s
+PARA 2 24 ok=True hits={'2': 95} 28.1s
+PARA 2 28 ok=True hits={'2': 111} 32.1s
+PARA 2 32 ok=True hits={'2': 92} 26.2s
+PARA 2 34 ok=True hits={'2': 103} 29.3s
+PARA 2 36 ok=True hits={'2': 85} 25.1s
+PARA 2 38 ok=True hits={'2': 89} 24.8s
+PARA 2 30 ok=False hits={} 82.4s
+PARA 2 40 ok=True hits={'2': 93} 26.5s
+PARA 2 42 ok=True hits={'2': 84} 22.8s
+PARA 2 44 ok=True hits={'2': 80} 23.9s
+PARA 2 46 ok=True hits={'2': 85} 24.3s
+STOP 2 24 ok=False hits={'8': 79} 83.8s
+STOP 2 28 ok=False hits={'7': 85} 81.0s
+STOP 2 26 ok=False hits={'7': 161} 83.0s
+STOP 2 30 ok=False hits={'3': 177} 83.2s
+STOP 2 32 ok=False hits={'6': 244, '8': 85} 80.5s
+STOP 2 34 ok=False hits={'7': 75} 82.7s
+STOP 2 36 ok=False hits={'8': 83} 83.0s
+STOP 2 38 ok=False hits={'1': 247, '7': 78} 82.0s
+STOP 2 40 ok=False hits={'7': 87} 83.0s
+STOP 2 42 ok=False hits={'3': 192} 80.6s
+STOP 2 44 ok=False hits={'7': 99} 84.7s
+STOP 2 46 ok=False hits={'7': 72} 81.9s
+STILL 2 24 ok=False hits={'8': 82} 81.1s
+STILL 2 26 ok=False hits={'7': 140} 83.3s
+STILL 2 28 ok=False hits={'3': 190} 82.9s
+STILL 2 30 ok=False hits={'1': 98, '7': 262} 82.0s
+STILL 2 32 ok=False hits={'1': 84, '7': 182} 82.5s
+STILL 2 34 ok=False hits={'6': 103} 82.5s
+STILL 2 36 ok=False hits={'1': 87, '7': 171} 85.7s
+STILL 2 38 ok=False hits={'8': 81} 86.0s
+STILL 2 40 ok=False hits={'3': 172} 87.0s
+STILL 2 42 ok=False hits={'3': 185} 90.1s
+STILL 2 44 ok=False hits={'1': 90, '7': 261} 84.4s
+STILL 2 46 ok=False hits={'6': 96} 86.5s
+NOSTOVE 2 24 ok=False hits={'7': 64} 85.1s
+NOSTOVE 2 26 ok=False hits={'7': 103} 81.0s
+NOSTOVE 2 28 ok=False hits={'7': 84} 81.0s
+NOSTOVE 2 32 ok=False hits={'7': 75} 81.4s
+NOSTOVE 2 30 ok=False hits={'7': 72} 85.1s
+NOSTOVE 2 34 ok=False hits={'7': 70} 80.0s
+NOSTOVE 2 36 ok=False hits={'7': 74} 81.0s
+NOSTOVE 2 40 ok=False hits={'7': 67} 81.4s
+NOSTOVE 2 38 ok=False hits={'7': 76} 85.2s
+NOSTOVE 2 42 ok=False hits={'7': 75} 80.5s
+NOSTOVE 2 46 ok=False hits={'7': 70} 81.0s
+NOSTOVE 2 44 ok=False hits={'7': 69} 84.8s
+PARA 4 24 ok=True hits={'4': 81} 24.3s
+PARA 4 26 ok=True hits={'4': 88} 24.8s
+PARA 4 28 ok=True hits={'4': 84} 23.9s
+PARA 4 30 ok=True hits={'4': 87} 24.4s
+PARA 4 32 ok=True hits={'4': 84} 23.4s
+PARA 4 34 ok=True hits={'4': 83} 23.8s
+PARA 4 36 ok=True hits={'4': 84} 23.5s
+PARA 4 40 ok=True hits={'4': 79} 22.1s
+PARA 4 38 ok=True hits={'4': 83} 23.5s
+PARA 4 42 ok=True hits={'4': 85} 24.3s
+PARA 4 46 ok=True hits={'4': 78} 22.5s
+PARA 4 44 ok=True hits={'4': 85} 24.3s
+STOP 4 24 ok=False hits={'1': 191} 81.2s
+STOP 4 28 ok=False hits={'7': 76} 80.7s
+STOP 4 26 ok=False hits={'7': 75} 85.8s
+STOP 4 30 ok=False hits={'7': 79} 80.6s
+STOP 4 32 ok=False hits={'6': 125} 80.6s
+STOP 4 34 ok=False hits={'7': 72} 86.1s
+STOP 4 36 ok=False hits={'7': 72} 80.8s
+STOP 4 38 ok=False hits={} 80.8s
+STOP 4 40 ok=False hits={'8': 78} 87.2s
+STOP 4 42 ok=False hits={'7': 76} 80.6s
+STOP 4 44 ok=False hits={'1': 138} 80.6s
+STOP 4 46 ok=False hits={'7': 111} 86.1s
+STILL 4 24 ok=False hits={} 80.6s
+STILL 4 26 ok=False hits={'8': 88} 80.6s
+STILL 4 28 ok=False hits={'7': 75} 86.1s
+STILL 4 30 ok=False hits={'7': 82} 80.6s
+STILL 4 32 ok=False hits={'6': 109} 80.6s
+STILL 4 34 ok=False hits={'7': 77} 86.1s
+STILL 4 36 ok=False hits={'8': 79} 80.7s
+STILL 4 38 ok=False hits={'8': 90} 80.6s
+STILL 4 40 ok=False hits={'8': 81} 87.1s
+STILL 4 42 ok=False hits={'7': 81} 80.5s
+STILL 4 44 ok=False hits={'1': 108} 80.6s
+STILL 4 46 ok=False hits={'6': 271, '8': 79} 86.0s
+NOSTOVE 4 24 ok=False hits={'7': 78} 80.7s
+NOSTOVE 4 26 ok=False hits={'7': 71} 80.7s
+NOSTOVE 4 28 ok=False hits={'7': 76} 86.1s
+NOSTOVE 4 30 ok=False hits={'7': 80} 80.6s
+NOSTOVE 4 32 ok=False hits={'7': 71} 80.6s
+NOSTOVE 4 34 ok=False hits={'7': 84} 87.0s
+NOSTOVE 4 36 ok=False hits={'7': 75} 80.6s
+NOSTOVE 4 38 ok=False hits={'7': 71} 80.6s
+NOSTOVE 4 40 ok=False hits={'7': 77} 86.2s
+NOSTOVE 4 42 ok=False hits={'7': 66} 80.7s
+NOSTOVE 4 44 ok=False hits={'7': 74} 80.7s
+PARA 6 24 ok=True hits={'6': 85} 24.8s
+PARA 6 26 ok=True hits={'6': 95} 27.9s
+PARA 6 28 ok=True hits={'6': 100} 28.5s
+PARA 6 30 ok=True hits={'6': 96} 27.1s
+NOSTOVE 4 46 ok=False hits={'7': 67} 85.0s
+PARA 6 32 ok=True hits={'6': 89} 24.5s
+PARA 6 34 ok=True hits={'6': 87} 24.5s
+PARA 6 36 ok=True hits={'6': 80} 23.5s
+PARA 6 38 ok=True hits={'6': 103} 28.5s
+PARA 6 40 ok=True hits={'6': 88} 24.0s
+PARA 6 42 ok=True hits={'6': 89} 26.3s
+PARA 6 44 ok=True hits={'6': 91} 25.8s
+PARA 6 46 ok=True hits={'6': 87} 25.4s
+STOP 6 24 ok=False hits={'3': 172} 85.2s
+STOP 6 26 ok=False hits={'7': 76} 81.1s
+STOP 6 28 ok=False hits={'7': 81} 81.1s
+STOP 6 30 ok=False hits={'7': 84} 85.1s
+STOP 6 32 ok=False hits={'7': 82} 81.0s
+STOP 6 34 ok=False hits={} 81.0s
+STOP 6 36 ok=False hits={'1': 90, '7': 225} 85.2s
+STOP 6 38 ok=False hits={'7': 107} 81.7s
+STOP 6 40 ok=False hits={'7': 82} 81.2s
+STOP 6 44 ok=False hits={'6': 95} 80.9s
+STOP 6 46 ok=False hits={'8': 168} 81.0s
+STOP 6 42 ok=False hits={'7': 83} 84.8s
+STILL 6 24 ok=False hits={'3': 189} 81.0s
+STILL 6 26 ok=False hits={'7': 74} 81.1s
+STILL 6 28 ok=False hits={'6': 101} 85.1s
+STILL 6 30 ok=False hits={'7': 83} 81.5s
+STILL 6 32 ok=False hits={'8': 102} 84.6s
+STILL 6 34 ok=False hits={'8': 125} 80.6s
+STILL 6 36 ok=False hits={'1': 90, '7': 208} 81.9s
+STILL 6 40 ok=False hits={'6': 89} 80.9s
+STILL 6 38 ok=False hits={'7': 104} 84.7s
+STILL 6 42 ok=False hits={'7': 77, '8': 285} 80.9s
+STILL 6 44 ok=False hits={'8': 79} 83.2s
+STILL 6 46 ok=False hits={'1': 248} 83.2s
+NOSTOVE 6 24 ok=False hits={'7': 79} 80.1s
+NOSTOVE 6 28 ok=False hits={'7': 76} 82.3s
+NOSTOVE 6 26 ok=False hits={'7': 73} 84.3s
+NOSTOVE 6 30 ok=False hits={'7': 90} 80.5s
+NOSTOVE 6 32 ok=False hits={'7': 80} 81.8s
+NOSTOVE 6 34 ok=False hits={'7': 71} 84.5s
+NOSTOVE 6 36 ok=False hits={'7': 70} 80.9s
+NOSTOVE 6 38 ok=False hits={'7': 75} 81.0s
+NOSTOVE 6 40 ok=False hits={'7': 82} 85.0s
+NOSTOVE 6 42 ok=False hits={'7': 66} 80.4s
+NOSTOVE 6 44 ok=False hits={'7': 69} 81.8s
+PARA 8 24 ok=True hits={'8': 69} 20.2s
+NOSTOVE 6 46 ok=False hits={'7': 75} 83.3s
+PARA 8 26 ok=True hits={'8': 71} 20.7s
+PARA 8 28 ok=True hits={'8': 83} 23.4s
+PARA 8 30 ok=True hits={'8': 75} 22.9s
+PARA 8 32 ok=True hits={'8': 76} 22.5s
+PARA 8 34 ok=True hits={'8': 72} 20.3s
+PARA 8 36 ok=True hits={'8': 78} 21.7s
+PARA 8 38 ok=True hits={'8': 78} 21.7s
+PARA 8 40 ok=True hits={'8': 77} 22.5s
+PARA 8 42 ok=True hits={'8': 74} 20.3s
+PARA 8 44 ok=True hits={'8': 77} 23.0s
+PARA 8 46 ok=True hits={'8': 73} 20.3s
+STOP 8 24 ok=False hits={'6': 265, '8': 130} 81.1s
+STOP 8 26 ok=False hits={'6': 101, '8': 194} 83.8s
+STOP 8 28 ok=False hits={'6': 252, '8': 90} 82.4s
+STOP 8 30 ok=False hits={'7': 87} 82.2s
+STOP 8 32 ok=False hits={'7': 69} 83.0s
+STOP 8 34 ok=False hits={'1': 254, '7': 80} 81.6s
+STOP 8 36 ok=False hits={'7': 75} 83.7s
+STOP 8 38 ok=False hits={'7': 84, '8': 237} 86.9s
+STOP 8 40 ok=False hits={'8': 222} 88.1s
+STOP 8 42 ok=False hits={'8': 84} 90.0s
+STOP 8 44 ok=False hits={'1': 285, '7': 65} 89.3s
+STOP 8 46 ok=False hits={'3': 174} 91.3s
+STILL 8 24 ok=False hits={'1': 83, '7': 288} 83.9s
+STILL 8 26 ok=False hits={'3': 182} 82.8s
+STILL 8 28 ok=False hits={'8': 91} 81.5s
+STILL 8 30 ok=False hits={'8': 86} 83.2s
+STILL 8 32 ok=False hits={'1': 241, '7': 72} 83.2s
+STILL 8 34 ok=False hits={'1': 91, '7': 199} 80.4s
+STILL 8 36 ok=False hits={'7': 85} 83.2s
+STILL 8 40 ok=False hits={'8': 87} 80.9s
+STILL 8 38 ok=False hits={'1': 90} 83.3s
+STILL 8 42 ok=False hits={'1': 156} 82.0s
+STILL 8 44 ok=False hits={'7': 280} 82.4s
+STILL 8 46 ok=False hits={} 83.7s
+NOSTOVE 8 24 ok=False hits={'7': 62} 84.2s
+NOSTOVE 8 26 ok=False hits={'7': 72} 81.9s
+NOSTOVE 8 28 ok=False hits={'7': 65} 81.0s
+NOSTOVE 8 30 ok=False hits={'7': 77} 84.1s
+NOSTOVE 8 32 ok=False hits={'7': 64} 80.5s
+NOSTOVE 8 34 ok=False hits={'7': 81} 82.9s
+NOSTOVE 8 36 ok=False hits={'7': 71} 80.7s
+NOSTOVE 8 38 ok=False hits={'7': 75} 81.7s
+NOSTOVE 8 40 ok=False hits={'7': 75} 84.8s
+NOSTOVE 8 42 ok=False hits={'7': 73} 85.1s
+NOSTOVE 8 44 ok=False hits={'7': 76} 80.5s
+NOSTOVE 8 46 ok=False hits={'7': 80} 81.5s
+PARA 9 24 ok=True hits={'9': 139} 39.1s
+PARA 9 26 ok=True hits={'9': 115} 32.6s
+PARA 9 28 ok=True hits={'9': 141} 39.8s
+PARA 9 32 ok=True hits={'9': 127} 36.2s
+PARA 9 30 ok=True hits={'9': 138} 39.0s
+PARA 9 34 ok=True hits={'9': 127} 35.3s
+PARA 9 38 ok=True hits={'9': 132} 36.5s
+PARA 9 36 ok=True hits={'9': 132} 37.6s
+PARA 9 40 ok=True hits={'9': 132} 37.7s
+PARA 9 44 ok=True hits={'9': 133} 37.1s
+PARA 9 42 ok=True hits={'9': 136} 38.1s
+PARA 9 46 ok=True hits={'9': 117} 33.0s
+STOP 9 24 ok=False hits={'7': 77} 81.9s
+STOP 9 26 ok=False hits={'4': 255, '6': 116} 81.9s
+STOP 9 28 ok=False hits={'7': 77} 82.8s
+STOP 9 30 ok=False hits={'6': 97, '8': 274} 81.0s
+STOP 9 32 ok=False hits={'7': 75} 85.5s
+STOP 9 34 ok=False hits={'8': 91} 80.5s
+STOP 9 36 ok=False hits={'7': 79} 81.3s
+STOP 9 38 ok=False hits={'7': 73} 82.7s
+STOP 9 40 ok=False hits={'6': 98} 82.8s
+STOP 9 42 ok=False hits={'3': 202} 80.9s
+STOP 9 44 ok=False hits={} 81.4s
+STOP 9 46 ok=False hits={'7': 115} 85.0s
+STILL 9 24 ok=False hits={'7': 77} 82.8s
+STILL 9 26 ok=False hits={'1': 88} 82.8s
+STILL 9 28 ok=False hits={'7': 80} 80.5s
+STILL 9 30 ok=False hits={'8': 97} 83.8s
+STILL 9 32 ok=False hits={'7': 74} 82.8s
+STILL 9 34 ok=False hits={'8': 96} 81.0s
+STILL 9 36 ok=False hits={'7': 72} 83.3s
+STILL 9 38 ok=False hits={'6': 104} 83.7s
+STILL 9 40 ok=False hits={'6': 94, '8': 282} 80.0s
+STILL 9 42 ok=False hits={'3': 196} 83.7s
+STILL 9 44 ok=False hits={'1': 86, '7': 176} 80.0s
+STILL 9 46 ok=False hits={'1': 87, '7': 204} 83.7s
+NOSTOVE 9 24 ok=False hits={'7': 75} 82.3s
+NOSTOVE 9 26 ok=False hits={'7': 77} 80.9s
+NOSTOVE 9 28 ok=False hits={'7': 66} 83.6s
+NOSTOVE 9 30 ok=False hits={'7': 67} 82.2s
+NOSTOVE 9 32 ok=False hits={'7': 75} 81.4s
+NOSTOVE 9 34 ok=False hits={'7': 71} 83.2s
+NOSTOVE 9 38 ok=False hits={'7': 71} 80.4s
+NOSTOVE 9 36 ok=False hits={'7': 74} 81.9s
+NOSTOVE 9 40 ok=False hits={'7': 78} 84.6s
+NOSTOVE 9 42 ok=False hits={'7': 81} 81.0s
+NOSTOVE 9 44 ok=False hits={'1': 275, '7': 87} 80.9s
+NOSTOVE 9 46 ok=False hits={'7': 67} 75.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+DONE
+0 episodes to run (288 already done)
+DONE
