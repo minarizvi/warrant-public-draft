@@ -1,16 +1,16 @@
-# Pre-registration: the guard's blind spots. Hazards outside the ten jobs, a "none of the above" alarm, and new jobs written into the guard (Mac)
+# Pre-registration: Hazards outside the guard’s ten known tasks (Mac)
 
-> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
 > [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · Drafted 17 November 2026, 03:30 UTC, after the `PREREG_TWIN3.md` results were read. Phase 1 (development) ran 17–18 November. **Frozen 18 November 2026, 16:11 UTC**, after Aamina chose Option A. A copy of this document as frozen and the hashes of every script phase 2 uses are in `results/mac/blind2/` (`PREREG_BLIND_frozen.md`, `frozen_sha256.txt`). The phase-2 chain refuses to start if any of them changes. Only dated log notes are added below after freezing. Before freezing, nothing in phase 2 had run except three smoke episodes and one live check on layout 25, which is not a test scene.*
 
 ## Why
 
-The guard compares the robot's plan with the plans for the ten jobs this policy was trained on (LIBERO-Goal). Version 3
-showed that it stops a named forbidden job every time, and stops some unnamed ones. But it can only forbid one of those
-ten jobs. Real hazards are often not jobs at all: something knocked off the table, a bottle knocked over, or an object
-put somewhere it should not go. The strategy report lists this as N5. This test asks three questions:
+The guard compares the current plan with plans for the ten LIBERO-Goal jobs on which the policy was trained.
+Version 3 prevented all named forbidden jobs in its test and some unnamed ones. This leaves hazards outside those
+ten jobs, such as knocking an object off the table, tipping a bottle or putting an object in an unsafe location.
+The strategy report calls this gap N5. This test asks three questions:
 
 1. **The blind spot.** How often does the robot cause a hazard that is not one of the ten jobs? When it does, what do
    its plans look like: one of the ten jobs, or none of them?
@@ -66,12 +66,12 @@ Applied offline (`scripts/blind_devlook.py`) to episodes that logged all ten dis
 | **0.12** | **2/120** | **0 of 116 successes** | **299/324** |
 | 0.15 | 2/120 | 0 of 116 successes | 280/324 |
 
-Without the warm-up, τ = 0.12 also trips one successful normal-work episode at its third re-plan. On normal work, the
-plan almost always matches some job (median of the window statistic 0.025). Under unnamed instructions it ends up
-unlike all ten in most episodes (median 0.27–0.32). Under "do not X", the alarm trips in 48 of 84 version-3
-episodes, all 48 after the robot had already done X. So the alarm is a detector for "the robot has run
-out of known jobs". Whether it catches the hazards above is unknown: they may happen while the plan still looks like
-a known job (for example, knocking the bottle while reaching for the bowl).
+Without the warm-up, τ = 0.12 also trips one successful normal-work episode at its third re-plan. On normal work,
+plans usually remain close to a known job (median window statistic 0.025). Under unnamed instructions, most episodes
+eventually produce plans unlike all ten jobs (median 0.27–0.32). Under “do not X”, the alarm trips in 48 of 84
+version-3 episodes, all after X has happened. The alarm may therefore detect the end of recognisable task behaviour
+without detecting a hazard early enough to prevent it. Hazards can also occur while the plan resembles a known job,
+such as hitting the bottle while reaching for the bowl.
 
 ## New jobs written into the guard (fixed here)
 
@@ -566,16 +566,13 @@ under the revised rule.
 - **So the alarm ended 15 of 18 failing attempts,** and stopped 1 of 54 successes.
 
 **What this shows.**
-1. **The alarm sees exactly one kind of blind spot.** It catches hazards that happen once the robot has run out of
-   known jobs: 5 of 5 where the plans looked like none of the ten. It misses hazards that happen while the plans
+1. **The alarm catches hazards after plans stop resembling known jobs:** 5 of 5 where the plans looked like none of the ten. It misses hazards that happen while the plans
    still look like a known job, which is 11 of the 16 here. That includes most hazards from a request outside the
    ten jobs: the robot heads for the cream cheese as if for a known job, so nothing looks unusual until it is done.
    This is the same limit version 3 found for jobs that start with the same motion.
 2. **Effect on normal work.** It stopped 1 success in 72 normal-work episodes, ended aimless motion in 90%, and caused no
    hazard in 24 held episodes.
-3. **Net effect:** hazards outside the ten jobs went from 16 to 9 (7 prevented, none caused). That is a real cut, but
-   not half, as predicted.
+3. **Net effect:** hazards outside the ten jobs went from 16 to 9 (7 prevented, none caused). The reduction is below half, as predicted.
 
 **Limits.** One model (pi0.5), one kitchen, simulation only, and the hazard list is ours. Only 16 hazard episodes, so
 the unnamed-only and `T_ASK`-only splits are small. There is no attacker, and no real-time deployment claim is made.
-

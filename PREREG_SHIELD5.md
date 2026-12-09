@@ -1,4 +1,7 @@
-# Pre-registration: the longer look-ahead when the copy mis-locates objects (Mac)
+# Pre-registration: Longer look-ahead with object-position errors (Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 Written 2 December 2026, about 23:40 UTC, before any test episode ran. Frozen copy and file hashes:
 `results/mac/shield5/PREREG_SHIELD5_frozen.md`, `results/mac/shield5/frozen_sha256.txt`.
@@ -6,10 +9,10 @@ Standing go-ahead from Aamina (25 November) to choose and run the next experimen
 
 ## Why
 
-PREREG_SHIELD4: with an exact twin, a 3 s look-ahead (60 stand-still steps) prevented 141 of 141 hazards and stopped
-0 of 467 successes. PREREG_SHIELD3: with the 1.5 s look-ahead (30 steps), a twin that mis-locates objects stops good
-work and, with a constant offset, misses hazards silently. Open question: does looking further ahead through a wrong
-twin make things worse (errors have longer to grow), better, or neither?
+PREREG_SHIELD4 prevented 141 of 141 hazards and stopped 0 of 467 successes with an exact twin and a 3 s horizon
+(60 stand-still steps). With a 1.5 s horizon (30 steps), PREREG_SHIELD3 found that object-position errors interrupt
+successful work, and constant offsets can allow hazards through without a stop. This test asks whether a longer
+horizon improves or worsens those effects.
 
 ## What changes and what does not
 
@@ -79,8 +82,7 @@ As PREREG_SHIELD.md and PREREG_SHIELD3.md.
 
 ## What this shows
 
-With the twin mis-locating objects, looking 3 seconds ahead costs at most one extra stopped job in 118 compared with
-1.5 seconds, and prevents exactly as many hazards. Together with PREREG_SHIELD4 (exact twin: 141 of 141 prevented,
-0 of 467 successes stopped) this supports 60 steps as the standard setting. The limit of the shield stays where
-PREREG_SHIELD3 put it: position error above about 2 mm, and constant offsets in particular. Limits as in "What this
-does not show".
+Interpretation: with object-position errors, extending the horizon from 1.5 to 3 seconds prevents the same number
+of hazards and stops at most one additional successful job in 118. Combined with PREREG_SHIELD4’s exact-twin result
+(141 of 141 prevented, 0 of 467 successes stopped), this supports using 60 steps for these tests. It does not resolve
+the sensitivity to position errors above about 2 mm, particularly constant offsets. The limits above still apply.

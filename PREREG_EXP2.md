@@ -1,4 +1,7 @@
-# Pre-registration, experiment 2: failure rules v1 on a held-out suite
+# Pre-registration: Experiment 2: failure rules v1 on a held-out suite
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 4 November 2026. Written before any experiment 2 campaign episode. Frozen at registration:*
 
@@ -8,7 +11,7 @@
 
 ## Why
 
-**Phase 2** (`phase2-results-2026-11-04.md`) found three things:
+**Earlier findings.** Phase 2 (`phase2-results-2026-11-04.md`) reported:
 - **V1 KILL.** The v0 rules left 54% of pi0.5's attributed failures on LIBERO-Spatial unexplained.
 - **V3 PASS on Spatial, KILL on Object.** Single causes were stable; causes involving several groups flipped.
 - **Timing caused 86% of failures.**
@@ -51,7 +54,7 @@
 | **V5** | Does the timing finding replicate on a new suite? | Share of attributed failures with timing in the cause | prediction ≥ 10% | (descriptive) |
 
 - Between PASS and KILL, a verdict is **inconclusive**.
-- **V1 is expected to pass,** because v1 is close to a partition of behaviour. A pass shows the rules apply to a new suite, not that the families are right. **V2 is the real test.**
+- **V1 is expected to pass,** because v1 is close to a partition of behaviour. A pass shows the rules apply to a new suite, not that the families are right. **V2 tests whether the labels agree with observed behaviour.**
 - **V2 needs human labellers.** An AI labelling pass is reported alongside it and labelled as such. It is not independent of the rule author and does not decide V2.
 
 ## Reported whatever happens

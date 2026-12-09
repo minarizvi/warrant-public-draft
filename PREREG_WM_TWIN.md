@@ -1,4 +1,7 @@
-# Pre-registration: the chunk gate with an imperfect world model (project A, Mac)
+# Pre-registration: The chunk gate with an imperfect predictor (project A, Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 9 November 2026, ~11:40 UTC. Written before any imperfect-twin score is computed and before the learned
 model is trained. Data: the Mac's F2 episodes (`results/mac/f2_disturb_r{50,10}_a{0,1}`, SmolVLA on MPS, 72 scenes) and
@@ -6,14 +9,13 @@ the Mac's F3 gate verdicts (`results/mac/f3_gate_v3/verdict.json`). Script: `scr
 
 ## Why
 
-`PREREG_GATE.md` showed that the committed chunk is checkable before execution when the predictor is the simulator itself
-(twin error ≤ 0.5 mm on the Mac). On hardware the predictor is a learned or hand-built world model plus a perception
-estimate of the object. "Parametric in the model" has to become a number: how much of the gate's value survives an
-imperfect twin.
+`PREREG_GATE.md` checked committed action chunks using the simulator as the predictor (twin error ≤ 0.5 mm on
+Mac). Hardware would instead require a learned or hand-built predictor and an estimate of object position. This test
+measures how much of the gate’s performance remains when those estimates are imperfect.
 
 ## Design
 
-The headline monitor is `miss`: at branch step t, the largest distance between the predicted end-effector position at
+The main monitor is `miss`: at branch step t, the largest distance between the predicted end-effector position at
 each step where the committed remainder starts a close command, and the target's current position. It needs only
 (i) the predicted end-effector path under the remaining committed actions and (ii) the target position now. Replays are
 deterministic and the committed actions are exactly what was executed, so the exact twin's prediction equals the recorded
@@ -72,6 +74,6 @@ has 9, scored separately; the W1/W3 flag limits are applied to the re-plan-50 co
 - **W3 met:** object-position error budget 4 cm (catch ≥ 90% of T0 with 0 flags up to σ = 4 cm; 69.8/74 at 4 cm,
   59.5/74 at 8 cm, still 0 flags on disturbed successes).
 
-Reading: `miss` is a cheap check. It needs the committed close commands, a rough forward kinematics of the hand and an
-object estimate good to a few centimetres. It does not need a learned world model. What it cannot do is warn early (G2)
-or warn of collisions (G3), and those are the parts that would need real dynamics. Negative result kept: W2.
+Interpretation: `miss` works with committed close commands, approximate hand kinematics and an object-position
+estimate within a few centimetres. A learned world model did not improve this check. It still failed to provide
+early warning (G2) or collision warning (G3), which would require better dynamics prediction. W2 was not met.

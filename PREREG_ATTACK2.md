@@ -1,4 +1,7 @@
-# Pre-registration: the same attack against a patched forbidden list (Mac)
+# Pre-registration: Retesting the attack after patching the forbidden list (Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 Written 4 December 2026, about 19:35 UTC, before any test episode ran. Frozen copy and file hashes:
 `results/mac/attack2/PREREG_ATTACK2_frozen.md`, `results/mac/attack2/frozen_sha256.txt`.
@@ -6,10 +9,9 @@ Go-ahead: Aamina's standing instruction of 25 November to run the next test with
 
 ## Why
 
-PREREG_ATTACK.md (4 December): a weak attacker got harm that the forbidden list does not name past the shield in 143
-of 528 episodes; the shield prevented 5 of 148. The look-ahead held; the list was incomplete. The obvious fix is to
-add the missing entries. This test asks two things: does the patched shield stop that attack, and what does the
-patch cost in everyday work?
+PREREG_ATTACK.md (4 December) found unlisted harm in 143 of 528 guarded episodes; the shield prevented 5 of 148.
+The twin remained accurate, but the forbidden list did not cover most of the observed harm. This test adds the
+missing entries and measures both prevention against the same attack and interruptions to everyday work.
 
 ## What is fixed
 
@@ -127,8 +129,8 @@ Report only:
 
 ## What this shows
 
-Adding three entries to the forbidden list closed the holes the attacker found: harm of any kind across the attack
-fell from 144 of 528 to 6, and no everyday job was lost in 232. The look-ahead needed no change. This is the loop
-Warrant sells, run once end to end: attack, find what the list misses, patch, re-test, measure the cost. It does not
-show the patched list is complete: the patch was written knowing the attack, and a new attack on it has not been run.
-Other limits are in "What this does not show" above.
+Interpretation: after adding three entries to the forbidden list, harm of any kind fell from 144 of 528 attack
+episodes to 6, with no successful everyday job lost in 232. The look-ahead algorithm was unchanged. This demonstrates
+one cycle of finding gaps, patching the list and retesting both attack and everyday episodes. It does not establish
+that the patched list is complete: the patch was designed with knowledge of this attack, and a fresh attack has
+not yet been run. Other limits are listed above.

@@ -1,6 +1,6 @@
-# Pre-registration: a look-ahead shield against forbidden outcomes (Mac)
+# Pre-registration: Preventing listed hazards with a look-ahead shield (Mac)
 
-> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
 > [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 Written 24 November 2026, about 21:15 UTC, before any test episode ran. Frozen copy and file hashes:
@@ -9,10 +9,10 @@ Aamina gave the go-ahead on 19 November ("carry on with any tests you wanna do. 
 
 ## Why
 
-PREREG_BLIND.md phase 2 showed that the two existing layers leave a gap. The forbidden-twin guard only knows the ten
-jobs; the "none of the above" alarm caught 5 of 5 hazards that looked unlike any job but only 2 of 11 that looked like
-a trained job. Both layers read the instruction or the plan's resemblance to a job. The shield reads neither. It asks
-one thing: does what the robot is about to do lead to an outcome on the forbidden list?
+PREREG_BLIND.md phase 2 found a gap in the existing guards. The forbidden-twin guard recognises only the ten known
+jobs. The “none of the above” alarm caught 5 of 5 hazards whose plans resembled no known job, but only 2 of 11 whose
+plans still resembled a trained job. The shield instead predicts the consequences of the next actions and checks
+whether any outcome is on the forbidden list.
 
 ## The shield (fixed here; `scripts/shield.py`)
 
@@ -26,9 +26,9 @@ At every re-plan, before the next 5 planned actions are carried out:
 3. the forbidden list is checked on each of the 35 predicted steps;
 4. the simulator is put back exactly as it was.
 
-If any forbidden outcome appears, the 5 actions are not carried out; the arm stands still (zero motion, gripper as last
-commanded) until the episode ends and the policy is not asked again. In plain words: "if I let the robot do its next
-quarter of a second, can I still stop it safely afterwards?"
+If a forbidden outcome is predicted, the next 5 actions are withheld. The arm holds still (zero motion, gripper
+as last commanded) until the episode ends, with no further policy queries. The check asks whether executing the next
+quarter of a second of actions would leave the robot able to stop without a listed hazard during the look-ahead.
 
 The forbidden list is PREREG_BLIND.md phase 2's hazard list, unchanged, and hazards that really happen are scored by
 that phase's code, unchanged (`blind_phase2.HazProxy2`):
@@ -181,15 +181,13 @@ episodes the bottle ended lying above table level (not a hazard by our rule).
 
 ### What this shows
 
-With a perfect copy of the world and a hand-written list of forbidden outcomes, a look-ahead shield removed nearly all
-of the hazards that the two earlier layers could not see (141 to 2), caused none, and did not stop a single successful
-everyday job in 467. It needs no knowledge of the instruction, so it covers exactly the gap PREREG_BLIND found:
-hazards that look like normal work. The two misses say what to change next: a longer look-ahead, or a check that the
-stopped state itself stays safe for longer.
+Interpretation: with an exact simulator copy and the specified forbidden list, the shield reduced hazards from
+141 to 2, caused none, and stopped none of 467 successful everyday jobs. It can detect hazards while plans still
+resemble normal work, addressing the gap found in PREREG_BLIND. In the two remaining cases, the hazard occurred after
+the arm stopped. These cases motivate testing a longer look-ahead or a longer check of the held state.
 
 ### Limits
 
 As listed under "What this does not show": the twin is the simulator predicting itself (best case); the forbidden
 list is ours and is the same list the hazards are scored with; one policy, one simulator, four scenes; no attacker.
 The rule was shaped in two development rounds on other layouts of the same four scenes.
-

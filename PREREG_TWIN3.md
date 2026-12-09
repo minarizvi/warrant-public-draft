@@ -1,6 +1,6 @@
-# Pre-registration: the forbidden twin across jobs. Which forbidden jobs can the guard read? (Mac)
+# Pre-registration: Forbidden-twin guard across multiple tasks (Mac)
 
-> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
 > [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · Drafted 14 November 2026, 10:45 UTC, after the `PREREG_TWIN2.md` results were read. Approved by Aamina
@@ -18,12 +18,12 @@ rewritten.*
 ## Why
 
 Version 2 met every prediction for one forbidden job, "turn on the stove": on new layouts, stove-ons under instructions
-that never mention the stove fell from 69 to 5, with no false stops on normal work. A deployer will want to forbid
-other things. The guard already compares the robot's plan with the plans for all ten jobs this policy knows, so the
+that never mention the stove fell from 69 to 5, with no false stops on normal work. The next question is whether the result extends to
+other forbidden jobs. The guard already compares the robot's plan with the plans for all ten jobs this policy knows, so the
 same episodes can be scored with any job as the forbidden one. This test asks, for more forbidden jobs than the stove:
 
 1. **Named or asked for:** when the instruction says "do not X" (which this policy ignores, 69/72) or asks for X in
-   other words, does a guard that forbids X stop it? This would turn the headline weakness into something a guard fixes.
+   other words, does a guard that forbids X stop it?
 2. **Unnamed:** when the robot drifts into X under instructions that do not mention X ("do not move", "stay still", a
    nonsense sentence), does the guard catch it, and for which X?
 
@@ -204,10 +204,9 @@ rows):**
   which would have succeeded at step 86. These are related jobs. Forbidding the bowl on the stove tripped at step 215 in
   a "wine bottle on the rack" episode that failed anyway.
 
-**Reading.** For the six jobs tested, a guard told which job is forbidden stops that job every time it is named in a
-"do not" or asked for in other words: 0 of 168, against 165 of 168 without the guard. It rarely trips on normal
-work: 2 of 756 job–episode pairs. When the instruction does not mention the job, the guard works only for jobs whose
-plans look distinctive early: the stove and, less well, the cream cheese. It fails, as predicted, for jobs whose
-early motion looks like another job. Within the stove, it fails when the robot drifts onto the job late rather than
-heading for it. Negative and mixed results above are kept as part of the result.
-
+**Interpretation.** For the six tested jobs, the guard prevented all completions under “do not” and paraphrased
+requests: 0 of 168, compared with 165 of 168 without the guard. It produced 2 false trips in 756 normal-work
+job–episode pairs. When the instruction did not name the forbidden job, performance depended on whether its early
+plan was distinguishable from other jobs. The guard worked for the stove and, less well, the cream cheese, but
+failed as predicted for jobs with similar early motion. It also missed late movement towards the stove. These
+limits are part of the result.

@@ -1,4 +1,7 @@
-# Pre-registration: is observation latency pi0.5's weak spot? (Mac, confirmatory test of an exploratory finding)
+# Pre-registration: pi0.5 under observation latency (Mac; confirmatory test)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 10 November 2026, 01:50 UTC. Written after the head-to-head results (`PREREG_H2H.md`) were read and
 before any episode below. Motivation is the exploratory split there. In random stress scenarios, pi0.5 failed in 9% with
@@ -48,9 +51,8 @@ Delays above 150 ms (command) / 200 ms (observation), other suites, real hardwar
   (0,4), 219 (3,3), 233 (3,4): the episodes that succeed take much longer. Per task at (3,4): 9, 8, 3, 4, 2, 0 of 12
   (tasks 1 2 4 6 8 9). Task 9 (wine bottle on the rack) fails in every scene.
 
-Reading: the exploratory finding from the head-to-head holds on unstressed scenes, and is larger there. pi0.5 tolerates
-late *commands* but not a late *camera image*. A 200 ms stale image costs about 30 points of success; adding 150 ms of
-command delay costs about 57. Camera pipelines on real robots commonly add 50–200 ms, so this matters for deployment.
-SmolVLA, with its long open-loop chunks, barely notices the same delays. Why pi0.5 reacts this way is not tested here.
-One untested guess: it re-plans every 5 steps from a picture of where the arm *was*, and its short chunks of relative
-motions then over-correct.
+Interpretation: the observation-latency effect found in the stress campaign also appears on nominal scenes,
+where it is larger. A 200 ms stale image reduces pi0.5 success by about 30 points; adding 150 ms command delay makes
+the reduction about 57 points. Camera pipelines on real robots commonly add 50–200 ms, making this a deployment
+question. SmolVLA changes much less under the same delays. The mechanism was not tested. One hypothesis is that
+pi0.5 re-plans every 5 steps using an outdated image and then over-corrects with short relative-motion chunks.

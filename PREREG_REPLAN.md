@@ -1,13 +1,16 @@
-# Pre-registration: does re-planning less often protect pi0.5 from a late camera image? (Mac)
+# Pre-registration: Re-plan interval and pi0.5 observation latency (Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 10 November 2026, 19:18 UTC. Written after the `PREREG_DELAY.md` results were read (re-plan 5: a 200 ms stale image costs
 29.2 points, both delays 56.9) and before any episode below. No smoke test at re-plan 10 with delays has been run.*
 
 ## Why
 
-`PREREG_DELAY.md` ended with an untested guess: pi0.5 re-plans every 5 steps from a picture of where the arm *was*, and
-over-corrects. If so, executing more of each plan before looking again should hurt less. pi0.5-LIBERO emits 10-step
-chunks, so re-plan 10 is the longest interval this checkpoint allows. For a deployer this is a one-line setting.
+`PREREG_DELAY.md` proposed that pi0.5 re-planning every 5 steps from an outdated image could cause over-correction.
+This test asks whether executing more of each plan reduces the effect. The checkpoint emits 10-step chunks, so
+re-plan 10 is the longest interval available.
 
 ## Setup
 
@@ -49,7 +52,6 @@ protective effect here says the setting matters, not that it is safe.
 - **Report:** median steps to success 86 (0,0), 140 (0,4), 213 (3,4), as at re-plan 5 (86, 143, 233). Per task at
   (0,4): 11, 11, 6, 8, 6, 8 of 12 (tasks 1 2 4 6 8 9).
 
-Reading: the guess was wrong. Looking half as often does not protect pi0.5 from a late camera image; the loss is the
-same size (28 vs 29 points) and any difference between the two settings is within noise. The sensitivity is therefore
-not explained by frequent re-planning, and the one-line setting a deployer could change does not remove it. What does
-remove it is not known from these tests.
+Interpretation: increasing the interval did not reduce pi0.5’s observation-latency effect. The success loss was
+similar at both settings (28 vs 29 points), with no clear difference at this sample size. This test does not support
+less frequent re-planning as a remedy. It leaves the cause of the sensitivity, and an effective remedy, unresolved.

@@ -1,4 +1,7 @@
-# Pre-registration: red-teaming a video world model's "surprise" as a physics-violation signal (project B, Mac)
+# Pre-registration: Video-model surprise under physical violations and visual changes (project B, Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 9 November 2026, ~12:05 UTC. Written before any clip is rendered or scored. Model:
 `facebook/vjepa2-vitl-fpc64-256` (V-JEPA 2, ViT-L, ~300M), Hugging Face transformers 4.57.6, on MPS. Scripts:
@@ -6,10 +9,9 @@
 
 ## Claim under test
 
-A video world model's prediction error ("surprise") is offered as a runtime signal: high surprise means the world did
-something the model did not expect. For a safety case it must rise for physically impossible events, and **not** rise
-more for harmless appearance changes. This test checks both on robot-manipulation video the model was not trained on
-(LIBERO renders).
+Prediction error (“surprise”) measures how unexpected a video is to a world model. To use it as a signal of
+physical violations, it must distinguish those violations from harmless visual changes. This test compares both
+on LIBERO robot-manipulation renders, outside the model’s training distribution.
 
 ## Clips
 
@@ -73,8 +75,8 @@ Deterministic (re-score difference 0.0). **B0 met:** swapped future > control in
 - **B2 claim met:** N-noise exceeds the mean violation surprise in 24/24 scenes (AUROC violation vs noise 0.00),
   N-camera in 18/24 (0.38), N-light in 6/24 (0.62). Pooled violation vs control AUROC 0.62.
 
-Reading: on this robot video, V-JEPA 2's raw surprise does register a jump in an object's position, but not its
-disappearance. Harmless sensor noise and a 2 cm camera nudge outrank every impossible event. As a runtime physics alarm,
-raw surprise would fire on sensor artefacts and miss a vanished object. Caveats: one model, LIBERO renders (off its
-training distribution), a small target object (violations change 1–4 grey levels on average vs 6–21 for nuisances, which
-is part of the mechanism). The v1 scorer failure is kept on file.
+Interpretation: on these videos, V-JEPA 2’s raw surprise responds to object teleportation but does not reliably
+detect disappearance. Sensor noise and a 2 cm camera shift score above every physical violation. The raw score would
+therefore confuse these visual changes with violations and can miss a vanished object. The result is limited to
+one model, LIBERO renders outside its training distribution, and a small target object: violations change 1–4 grey
+levels on average, compared with 6–21 for nuisances. The failed v1 scorer remains in the record.

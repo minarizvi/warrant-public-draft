@@ -1,4 +1,7 @@
-# Pre-registration: the look-ahead shield with a copy that mis-locates objects (Mac)
+# Pre-registration: Shield performance with object-position errors (Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 Written 2 December 2026, about 14:50 UTC, before any test episode ran. Frozen copy and file hashes:
 `results/mac/shield3/PREREG_SHIELD3_frozen.md`, `results/mac/shield3/frozen_sha256.txt`.
@@ -6,9 +9,9 @@ Standing go-ahead from Aamina (25 November) to choose and run the next experimen
 
 ## Why
 
-PREREG_SHIELD2.md made the shield's copy of the world (the twin) wrong in its physics and in its prediction of the
-arm, but the twin still started every look-ahead from the true position of every object. A real robot only knows
-where things are through cameras, with error. This test gives the twin wrong object positions.
+PREREG_SHIELD2.md varied errors in the twin’s physics and predicted arm motion, but each look-ahead still began
+with exact object positions. This test varies those positions to examine a separate source of error: imperfect
+localisation from cameras.
 
 ## What changes and what does not
 
@@ -109,10 +112,10 @@ over 2,000 s are re-checked before the score is read; frozen files are not edite
 
 ## What this shows
 
-In this simulated kitchen the shield tolerates about 2 mm of error in where it thinks objects are. At 5 mm it starts
-stopping good work, and at 10 mm it stops a fifth to over a third of it. A constant offset is the more dangerous
-kind: it is the only error so far (across PREREG_SHIELD, SHIELD2 and this test) under which hazards got through with
-no stop at all, 6 of 141 at 10 mm. Jitter makes the shield over-cautious; bias can make it blind.
+Interpretation: in this simulated kitchen, the shield tolerates about 2 mm of object-position error. At 5 mm it
+begins to interrupt successful work; at 10 mm it stops between a fifth and over a third. Constant offset is the only
+error tested so far (PREREG_SHIELD, SHIELD2 and this test) that lets hazards through without a stop: 6 of 141 at
+10 mm. In these tests, jitter mainly increases false stops, whereas bias can also produce missed hazards.
 
 Limits: as "What this does not show". In particular the episodes are re-used and the levels were chosen after
 PREREG_SHIELD2's data on the same episodes; the numbers are specific to these objects and tolerances (a bottle a

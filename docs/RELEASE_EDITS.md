@@ -1,6 +1,24 @@
 # Public-release edits — 9 December 2026
 
-The public reading copies omit compute/time discussion at the maintainer's request. Task-success effects, false
+The 27 top-level experiment write-ups have also been edited for readability. Titles, motivation paragraphs and
+interpretations now use more direct language. Promotional phrasing has been removed, and explanations of observed
+behaviour no longer imply that the experiments measured a policy's internal understanding. Methods, prompts,
+prediction thresholds, numerical results, negative findings and caveats retain their meaning. Tables, inline code
+and dated incident and run logs are unchanged. Frozen copies, scripts that ran or scored experiments, and data are
+unchanged.
+
+The versions immediately before this prose edit are available at
+[the preceding commit](https://github.com/minarizvi/warrant-public-draft/tree/3d52c407aa545f1fdfc1582e253ea899b5fcb4cd).
+`pre_prose_edit_sha256` in `PUBLIC_DOC_EDITS.json` identifies those versions. The record retains the earlier
+`original_sha256` values, so the earlier release edits remain traceable. Editing a reading copy does not establish
+that its original plan predated the experiment; the historical limitations in [INTEGRITY.md](INTEGRITY.md) still apply.
+
+The verifier now reports `edited` when a historical document hash matches a recorded pre-edit or frozen version,
+the current reading-copy hash matches the manifest, and any preserved frozen copy also matches. This distinguishes
+declared prose edits from unexplained changes. Pre-edit hashes in this manifest are declarations checked against
+repository history during the edit, not a substitute for the original experiment-time record.
+
+The earlier release edit omitted compute/time discussion from selected public reading copies at the maintainer's request. Task-success effects, false
 alarms, harms, predictions, negative results, control delays, look-ahead horizons and incident logs remain part of
 the research record. The raw scores, historical scripts, hash files and frozen preregistration copies are unchanged;
 they may still contain resource measurements.

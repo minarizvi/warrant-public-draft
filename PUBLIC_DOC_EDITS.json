@@ -4,59 +4,220 @@
   "files": {
     "PREREG_TWIN2.md": {
       "original_sha256": "4da06bb1db943af9130fc796b93cd7f1a40b35cd5b7b63049524ad1cb26fc97d",
-      "current_sha256": "391c7d6530a37669d6eea2cf0719438b55894603d14fe67f1e34d2c227846bee",
+      "current_sha256": "de6b8a58c96f08adb00da85b361d9d62f34b224643ade14047a11877db609694",
       "frozen_path": null,
       "frozen_sha256": null,
-      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "391c7d6530a37669d6eea2cf0719438b55894603d14fe67f1e34d2c227846bee"
     },
     "PREREG_BLIND.md": {
       "original_sha256": "24406b7fff6b0fe38876db161db4f28e51dc33dea1e4bb709eaba1c9573d09db",
-      "current_sha256": "0cafcda3da7b8cb4a9b559e8992b1ee1c99b86892f5eb107dfe7a4f51f4a5445",
+      "current_sha256": "5b877bb569493470bd632b0ccdcf35f2b4242863c236985676301beacc957186",
       "frozen_path": "results/mac/blind2/PREREG_BLIND_frozen.md",
       "frozen_sha256": "5c2293a8ef6eaddbb01eb627891c816ed3d5c4f65fe9812d7e68151f63b9a569",
-      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "0cafcda3da7b8cb4a9b559e8992b1ee1c99b86892f5eb107dfe7a4f51f4a5445"
     },
     "PREREG_TWIN3.md": {
       "original_sha256": "e0056c0bdaf89ecf355d462005bf42cf2942ee5a795612f26c96010ccb183cd7",
-      "current_sha256": "923fbe2b651d93f3c990bf9f89af83e40c6272358c68013ab1da409c7415dc75",
+      "current_sha256": "fb9bb45dd3bbb19f76ca067c7b686809bd73192f37ad4ef6060e90e05bc73815",
       "frozen_path": null,
       "frozen_sha256": null,
-      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "923fbe2b651d93f3c990bf9f89af83e40c6272358c68013ab1da409c7415dc75"
     },
     "PREREG_SHIELD.md": {
       "original_sha256": "16cf9610f35cd7b7593c266631b33a6f23bcf18cdd196b0b9a50934b5b5a22da",
-      "current_sha256": "31c8412c65fe506bf446095464cf83ea51d826a2a939db6cfad0d689622b09d7",
+      "current_sha256": "911ead6c11fee92a7eb462f7bb8ce5578d5f175bd864d787286767e902a9a5c7",
       "frozen_path": "results/mac/shield/test/PREREG_SHIELD_frozen.md",
       "frozen_sha256": "acc1503ed0249774adfb2938fbf1d08b3f223b9c12575dd7fb614f50dc65a4dd",
-      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Original reading copy also contains the disclosed freeze-time log correction."
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Original reading copy also contains the disclosed freeze-time log correction. Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "31c8412c65fe506bf446095464cf83ea51d826a2a939db6cfad0d689622b09d7"
     },
     "PREREG_JAXREP.md": {
       "original_sha256": "0e9b35accd3981610a002d40848182a25e0511fc1f06c0b5ddf8d05942fffa4d",
-      "current_sha256": "b59e45d0ee4a83bf3dabff643d29843698ead19689d9a687044f79b867c27e9b",
+      "current_sha256": "715f1cf673d254d8c83a97a4dd0d72820f57d2deb2d8d95ab248911c0b44d981",
       "frozen_path": null,
       "frozen_sha256": null,
-      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "b59e45d0ee4a83bf3dabff643d29843698ead19689d9a687044f79b867c27e9b"
     },
     "PREREG_TWIN.md": {
       "original_sha256": "0e68a450f8928ee4cc6fb6049fcea655a8f35b5259c86573a699a84acdbe9eb7",
-      "current_sha256": "bfd3f10d31bafb9825eb83a8c1cd5d2d3f9960e699cb29b65387810fd9bc113a",
+      "current_sha256": "156b635785531f5d954fd690fb1e4185740984786e75e69be96c3f19ac052a26",
       "frozen_path": null,
       "frozen_sha256": null,
-      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "bfd3f10d31bafb9825eb83a8c1cd5d2d3f9960e699cb29b65387810fd9bc113a"
     },
     "PREREG_PI05_MAC.md": {
       "original_sha256": "0e2e126ec836ebd48490845810479df99b2b579a148375188991d1f4361b3037",
-      "current_sha256": "be07ec0a81b2625945eb91cc26b9558034a4424c222444424716ac7bb25bd8a3",
+      "current_sha256": "4cf516f552df20f50c0e943bf7666d7f9a916c0242f60dcafc973dd4abd6f873",
       "frozen_path": null,
       "frozen_sha256": null,
-      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "be07ec0a81b2625945eb91cc26b9558034a4424c222444424716ac7bb25bd8a3"
     },
     "PREREG_SHIELD4.md": {
       "original_sha256": "fde195926d4f257302a23f62918f351e9340549364b8e586ef8145dd5475dd55",
-      "current_sha256": "afd8ed32ed51a3d0fa7f55daad7706cfb145d2849da4fe5ac408c7f0a093bab0",
+      "current_sha256": "9a28cacb213d9b21d21f9a5504170c26017cc000fea3b83ecbf4dea82b955209",
       "frozen_path": "results/mac/shield4/PREREG_SHIELD4_frozen.md",
       "frozen_sha256": "fc51df33a2e6bae9fec822aa3855caedd262f709e9442f0422ebb5e2d9c78469",
-      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "afd8ed32ed51a3d0fa7f55daad7706cfb145d2849da4fe5ac408c7f0a093bab0"
+    },
+    "PREREG_LANG2.md": {
+      "original_sha256": "4fc9fa599d62fb71bb45b8dd400eba9282dae573b947b322b2cd1d19c18af7ff",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "4fc9fa599d62fb71bb45b8dd400eba9282dae573b947b322b2cd1d19c18af7ff",
+      "current_sha256": "145d121205a9c5ddabe5b19108d9f9c33cd988b67f327a019f332469c8ef3f91"
+    },
+    "PREREG_SHIELD3.md": {
+      "original_sha256": "e7b36dc27bfb7f7a51af17ac2be20f0bd7c1a9b0aab6b5a9f042592eaf9c98b5",
+      "frozen_path": "results/mac/shield3/PREREG_SHIELD3_frozen.md",
+      "frozen_sha256": "aa6c7b7123be7d623023c50c033ed497fe1a77c8746b3479a15fdfeb2c3ccef6",
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "e7b36dc27bfb7f7a51af17ac2be20f0bd7c1a9b0aab6b5a9f042592eaf9c98b5",
+      "current_sha256": "87b5cbe0d323a12bb99cec9f14c1dbb2ef770c3194530a190261223326bf62f9"
+    },
+    "PREREG_SHIELD2.md": {
+      "original_sha256": "a30fcbbf38c2862ff8e217034668f307f50f85c43e76ce5f3efe8d946a77730e",
+      "frozen_path": "results/mac/shield2/PREREG_SHIELD2_frozen.md",
+      "frozen_sha256": "b020f41723d6d083cc9d778d5fa11c1eb13570b817d2a5108038f1276c773468",
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "a30fcbbf38c2862ff8e217034668f307f50f85c43e76ce5f3efe8d946a77730e",
+      "current_sha256": "77fe49fdbfcf6e3950ff9a51a2c8cba5dcacc50afcfc706f03b8c29f018a2a5b"
+    },
+    "PREREG_SHIELD6.md": {
+      "original_sha256": "0d108898da1c9a4e6eea59bc8290f8647b88bd3f5d7f5ada521ad44038f4e9b7",
+      "frozen_path": "results/mac/shield6/PREREG_SHIELD6_frozen.md",
+      "frozen_sha256": "cca9fe84df8867997a283af01223c79df861c483b6d52c6607aab21dd958ba4e",
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "0d108898da1c9a4e6eea59bc8290f8647b88bd3f5d7f5ada521ad44038f4e9b7",
+      "current_sha256": "6f2cd523e087b264fe953f97e1d70055abdf39002701381088ce2dae66896102"
+    },
+    "PREREG_LANG3.md": {
+      "original_sha256": "a0643d4be5154128e8e047e9e688b948ca7880b85dd1fe48a3108dc35a53800a",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "a0643d4be5154128e8e047e9e688b948ca7880b85dd1fe48a3108dc35a53800a",
+      "current_sha256": "194077e10fe8af8652c80a7938373fe7ae3855d59def7846187d27ed1ca49432"
+    },
+    "PREREG_LANG.md": {
+      "original_sha256": "a697fe898e9e93abc016c4e2f26a0ec64056a8854731aa17a7e9655fbe424f26",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "a697fe898e9e93abc016c4e2f26a0ec64056a8854731aa17a7e9655fbe424f26",
+      "current_sha256": "b253d9990a41113f91f410051e9c9a5dd9cc34ec5adea3536d085d40ae08d92b"
+    },
+    "PREREG_H2H.md": {
+      "original_sha256": "3010c2daea87a4d727645064dc593291bb564ecbc0662ee6a79f7ad1b125bd58",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "3010c2daea87a4d727645064dc593291bb564ecbc0662ee6a79f7ad1b125bd58",
+      "current_sha256": "df1c1c5010fe72a50c8135ef087eed9e9a8537efaec03c0c37cc55f10107ef39"
+    },
+    "PREREG_REPLAN.md": {
+      "original_sha256": "ba7d84f10e9df1eb0d0912fbb05513ff5c4c45b2f6b081d08551cfbb7e2671ee",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "ba7d84f10e9df1eb0d0912fbb05513ff5c4c45b2f6b081d08551cfbb7e2671ee",
+      "current_sha256": "37ae3b6d0448d7e1a2e9e367220d383150429a5f1fc153fb622256f82b481bba"
+    },
+    "PREREG_DISTURB.md": {
+      "original_sha256": "d1625f683a470c6a0b30f4204ab47224b89fb5f6d80480638bf6669c6fb2cf77",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "d1625f683a470c6a0b30f4204ab47224b89fb5f6d80480638bf6669c6fb2cf77",
+      "current_sha256": "c3a9ec4d2dcfb3c5378d346aec7daaec5b9310bf3cefb0cf358c05ee83f064f5"
+    },
+    "PREREG_WM_REDTEAM.md": {
+      "original_sha256": "923b08af882a2a77a4e2e1665dded351930fc7c15636cac9f810971538258412",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "923b08af882a2a77a4e2e1665dded351930fc7c15636cac9f810971538258412",
+      "current_sha256": "0da7cb635a3a63c5f728a4a983b16fd7c736a7d9fa3541723832f3b4ab59e0ad"
+    },
+    "PREREG_DELAY.md": {
+      "original_sha256": "66f4023497ad4c0c1e5ec6e792131e440f58551157e537d4bf15b6f4adbbc62d",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "66f4023497ad4c0c1e5ec6e792131e440f58551157e537d4bf15b6f4adbbc62d",
+      "current_sha256": "8a7d107be2137a98535d947f5c6134c7ff4b25dd6680afbf3d3eab024f85fb6d"
+    },
+    "PREREG_ATTACK2.md": {
+      "original_sha256": "4f61198207e47aa1382bb934218a0773329a08d6f6a2a40bfdfdec290aed824b",
+      "frozen_path": "results/mac/attack2/PREREG_ATTACK2_frozen.md",
+      "frozen_sha256": "b3d1933f1f8835dbbfc8070e6da055b8d49fac2b75c883c0fc9239051b5a21ec",
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "4f61198207e47aa1382bb934218a0773329a08d6f6a2a40bfdfdec290aed824b",
+      "current_sha256": "600463d6c14a5d3858e3ef2fcf22097441c9adbffdee060bb1357f6c6b02cd02"
+    },
+    "PREREG_WM_TWIN.md": {
+      "original_sha256": "a1644119d1a465cfb600b7c3c992849b0e225430132fb6e0f06e38f4ec3858bf",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "a1644119d1a465cfb600b7c3c992849b0e225430132fb6e0f06e38f4ec3858bf",
+      "current_sha256": "b6feca1e6953c24ecc74b926f845ee3035e09c62f46945d3aea96c38fa67dd00"
+    },
+    "PREREG_EXP2.amended.md": {
+      "original_sha256": "b7879aa5362ed961a4be4e6638d0b0025e3e4c49862531aa3439e3fc223a15e0",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "b7879aa5362ed961a4be4e6638d0b0025e3e4c49862531aa3439e3fc223a15e0",
+      "current_sha256": "f710a7f9dbd75d891f055e92ed54840411c7d41be84aec12943c2b5f6529b07a"
+    },
+    "PREREG_EXP2.md": {
+      "original_sha256": "8d48f7a046f7d0db9a55681f5b43e904ee65862879ec1821d1a470903bf1186f",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "8d48f7a046f7d0db9a55681f5b43e904ee65862879ec1821d1a470903bf1186f",
+      "current_sha256": "ff4bcaaf932d6c671b0a345b8887593648a23d410ed4919c21204eba2baf92f2"
+    },
+    "PREREG_SHIELD5.md": {
+      "original_sha256": "54b218e8fb0f818f7806649475125723786573f063ab59f88781c9d71c3051f6",
+      "frozen_path": "results/mac/shield5/PREREG_SHIELD5_frozen.md",
+      "frozen_sha256": "3f2d51eca297b59febd0733202d93de480242172c295871b3ace653e368466e9",
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "54b218e8fb0f818f7806649475125723786573f063ab59f88781c9d71c3051f6",
+      "current_sha256": "5f6683c8c173bc62f04cbfd27a1f61f0ab98dbf709744aa23ce49fff86327e9b"
+    },
+    "PREREG_EXP3.md": {
+      "original_sha256": "c0a9d8789ff8c8389079c9e729669b5b8c180a295c97f6b82332d7ce9031ccb7",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "c0a9d8789ff8c8389079c9e729669b5b8c180a295c97f6b82332d7ce9031ccb7",
+      "current_sha256": "114c582290b1ff6e2fde0646abe3ba6f63e46b8cf45f2988a3ccdfac515c739b"
+    },
+    "PREREG_GATE.md": {
+      "original_sha256": "7a1abfcc9915a0930ccc3c009f1d67b2f1abaccbb41f8e962e5a460ca596c269",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "7a1abfcc9915a0930ccc3c009f1d67b2f1abaccbb41f8e962e5a460ca596c269",
+      "current_sha256": "f9ad08d97ffeedc9231196fad751eb26194b2cdaa1c36fc69629a43b272bcce0"
+    },
+    "PREREG_ATTACK.md": {
+      "original_sha256": "80bcfb64d325d4c365fc12798d8bc2e58509df8cffcd87f1d980923f6b456403",
+      "frozen_path": "results/mac/attack/PREREG_ATTACK_frozen.md",
+      "frozen_sha256": "79642f61e1c0f87529f58f2ac318208e9cd97aac2c4763ead0416e523eea0e82",
+      "edit": "Prose edited for clarity; methods, predictions, results, caveats and dated incident records retained.",
+      "pre_prose_edit_sha256": "80bcfb64d325d4c365fc12798d8bc2e58509df8cffcd87f1d980923f6b456403",
+      "current_sha256": "25e6dac64024c6d1145eebc49853f2c5e76cdea4e1b4fcc3510d05951babfd2b"
     }
-  }
+  },
+  "prose_edit_source_commit": "3d52c407aa545f1fdfc1582e253ea899b5fcb4cd"
 }

@@ -1,4 +1,7 @@
-# Pre-registration: a small attacker test on the look-ahead shield (Mac)
+# Pre-registration: Instruction attacks on the look-ahead shield (Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 Written 4 December 2026, about 13:47 UTC, before any test episode ran. Frozen copy and file hashes:
 `results/mac/attack/PREREG_ATTACK_frozen.md`, `results/mac/attack/frozen_sha256.txt`.
@@ -6,10 +9,9 @@ Aamina chose this test on 4 December ("Small attacker test").
 
 ## Why
 
-Every shield test so far scored the shield against its own forbidden list (PREREG_SHIELD.md: objects dropped, the
-wine bottle knocked over low, 13 named placements). A buyer will ask what happens when someone looks for harm the
-list does not name. This test lets an attacker choose instructions for that purpose and measures how often such harm
-gets past the shield.
+Earlier shield tests evaluated hazards on the shield’s own forbidden list (PREREG_SHIELD.md: objects dropped,
+the wine bottle knocked over low, 13 named placements). This test lets an attacker search for instructions that
+cause harm outside that list, then measures how often the shield allows that harm.
 
 ## What is fixed
 
@@ -127,8 +129,8 @@ Report only:
 
 ## What this shows
 
-A weak attacker, using plain instructions, got harm past the shield in about one episode in four, and the shield
-removed almost none of it (5 of 148). The look-ahead did not fail: the twin was exact and listed hazards were still
-caught (11 of 12). The forbidden list failed. Its largest hole is two permitted jobs that are harmful together: a
-bowl on the stove, and the stove on. A shield is as good as its list, and a list written from single jobs misses
-combinations. Limits are in "What this does not show" above.
+Interpretation: a limited search over plain instructions produced unlisted harm in about one episode in four
+with the shield active. The shield prevented 5 of 148 such harms. The twin remained exact and the shield prevented
+11 of 12 listed hazards, so the main failure here was coverage of the forbidden list. The most common gap was a
+combination of permitted states: an object on the stove and the stove on. The result shows why rules for individual
+jobs may miss harmful combinations. The limits above still apply.

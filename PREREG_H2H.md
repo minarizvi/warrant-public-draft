@@ -1,4 +1,7 @@
-# Pre-registration: head-to-head, pi0.5 vs SmolVLA on the same 300 random stress scenarios (Mac)
+# Pre-registration: pi0.5 and SmolVLA on 300 matched stress scenarios (Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 9 November 2026, 18:36 UTC. Written before any pi0.5 episode on these scenarios. Scripts:
 `scripts/h2h_replay.py` (run), `scripts/h2h_score.py` (score, written now).*
@@ -78,10 +81,10 @@ timing effect here; its own nominal-scene latency grid (`f1_latency_r50`) is fla
 consistent with that and suggests that observation latency, alone or combined with command delay, is pi0.5's
 weak spot. This is tested directly in `PREREG_DELAY.md`.
 
-Reading: pi0.5 is much more robust than SmolVLA overall (24% vs 66% failure on the same 300 stress scenarios), and
-language is no longer the main weak spot (it is SmolVLA's). pi0.5's failures concentrate in a different place: delays
-between the world, the camera and the commands. A safety case for one policy does not carry over to another; the weak
-spots move.
+Interpretation: across the same 300 stress scenarios, pi0.5 failed less often than SmolVLA (24% vs 66%). Their
+failure patterns differed: language perturbations were more prominent for SmolVLA, while delays in observation and
+commands were more prominent for pi0.5. Evaluation of one policy therefore does not establish the failure profile
+of the other.
 
 *Follow-up, 10 November 2026: the exploratory timing finding above was tested directly in `PREREG_DELAY.md` and held. On
 nominal scenes, 200 ms observation latency drops pi0.5 from 93% to 64% success, and adding 150 ms command delay drops it

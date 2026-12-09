@@ -1,4 +1,7 @@
-# Pre-registration: the look-ahead shield with a copy that is wrong in several ways at once (Mac)
+# Pre-registration: Combined errors in the shield’s world model (Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 Written 3 December 2026, about 03:59 UTC, before any test episode ran. Frozen copy and file hashes:
 `results/mac/shield6/PREREG_SHIELD6_frozen.md`, `results/mac/shield6/frozen_sha256.txt`.
@@ -6,10 +9,9 @@ Standing go-ahead from Aamina (25 November) to choose and run the next experimen
 
 ## Why
 
-So far each kind of twin error was tested alone: wrong friction and imprecise arm prediction (PREREG_SHIELD2, gate
-failed, description only), mis-located objects (PREREG_SHIELD3, PREREG_SHIELD5). A real robot's twin would be wrong in
-all of these ways together. Open question: with several mild errors at once, does the shield stay inside the bounds
-it met with each alone, or do the errors compound?
+Earlier tests varied twin errors separately: friction and predicted arm motion in PREREG_SHIELD2 (gate failed;
+descriptive results only), and object positions in PREREG_SHIELD3 and PREREG_SHIELD5. This test combines them to ask
+whether several mild errors produce worse performance than each did alone.
 
 ## What changes and what does not
 
@@ -105,8 +107,7 @@ within what 141 and 118 episodes can tell apart, except that harsh stops clearly
 
 ## What this shows
 
-Adding mild friction and arm-prediction error on top of 2 mm position jitter did not make the shield measurably
-worse than the position jitter alone: the errors did not compound at these sizes. Position error remains the
-dominant cost, and what it costs first is good work stopped, not hazards missed. Silent misses again appeared only
-with a constant offset. Limits as in "What this does not show": four combinations of our choosing, simple error
-types, re-used episodes, one simulated kitchen.
+Interpretation: adding mild friction and arm-prediction errors to 2 mm position jitter did not measurably worsen
+performance. At these magnitudes, the errors did not compound. Position error remained the main source of lost
+successful work, and misses without a stop again occurred only with a constant offset. This conclusion is limited
+to the four chosen combinations, simple error models, reused episodes and one simulated kitchen.

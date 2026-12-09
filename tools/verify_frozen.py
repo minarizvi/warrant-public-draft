@@ -13,6 +13,8 @@ every hash it can and reports, per hash file:
               was kept, so the frozen text cannot be separated from what was added later (see docs/INTEGRITY.md)
   redacted    a log or data file whose only change is the redaction listed in REDACTIONS.tsv (the machine's home-folder
               path); its hash before redaction equals the frozen hash, and its current hash equals the recorded one
+  edited      a declared public reading edition; current and preserved frozen-copy hashes match PUBLIC_DOC_EDITS.json,
+              and the historical hash matches its frozen or recorded pre-edit version
   CHANGED     code or data present but different: edited after it was frozen. Look for a dated note explaining it
   absent      file not in this repository (videos, large rows files and trace caches live in the data archive)
 
@@ -82,10 +84,29 @@ def main() -> int:
                 frozen_copies[f.replace("_frozen.md", ".md")] = os.path.join(d, f)
 
     changed = 0
+    edition_path = os.path.join(ROOT, "PUBLIC_DOC_EDITS.json")
+    editions = {}
+    if os.path.isfile(edition_path):
+        with open(edition_path, encoding="utf-8") as fh:
+            editions = json.load(fh)["files"]
+
+    def registered_edition(path, copy, digest):
+        edition = editions.get(os.path.relpath(path, ROOT))
+        if not edition or sha256(path) != edition["current_sha256"]:
+            return False
+        if copy:
+            if (edition.get("frozen_path") != os.path.relpath(copy, ROOT)
+                    or edition.get("frozen_sha256") != sha256(copy)):
+                return False
+        elif edition.get("frozen_path"):
+            return False
+        return digest in (edition.get("frozen_sha256"), edition.get("original_sha256"),
+                          edition.get("pre_prose_edit_sha256"))
+
     for hf in hash_files:
         rows = list(entries(hf))
         last = {name: i for i, (_, name) in enumerate(rows)}
-        counts = {k: 0 for k in ("ok", "appended", "superseded", "redacted", "unverifiable", "CHANGED", "absent")}
+        counts = {k: 0 for k in ("ok", "appended", "edited", "superseded", "redacted", "unverifiable", "CHANGED", "absent")}
         lines = []
         for i, (digest, name) in enumerate(rows):
             p = resolve(name, hf)
@@ -102,7 +123,9 @@ def main() -> int:
                 if os.path.basename(name).startswith("PREREG_"):
                     status = "unverifiable"
                     copy = frozen_copies.get(os.path.basename(name))
-                    if copy and sha256(copy) == digest:
+                    if registered_edition(p, copy, digest):
+                        status = "edited"
+                    elif copy and sha256(copy) == digest:
                         with open(copy, encoding="utf-8") as a, open(p, encoding="utf-8") as b:
                             status = "appended" if b.read().startswith(a.read()) else "CHANGED"
             counts[status] += 1
@@ -115,11 +138,6 @@ def main() -> int:
             print(line)
     print(f"\n{len(hash_files)} hash files checked; {changed} file(s) changed since freezing.")
     # Reading editions are a separate check: never present them as frozen originals.
-    edition_path = os.path.join(ROOT, "PUBLIC_DOC_EDITS.json")
-    editions = {}
-    if os.path.isfile(edition_path):
-        with open(edition_path, encoding="utf-8") as fh:
-            editions = json.load(fh)["files"]
     edition_errors = 0
     for name, edition in sorted(editions.items()):
         path = os.path.join(ROOT, name)

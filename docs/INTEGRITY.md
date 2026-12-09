@@ -23,8 +23,9 @@ python tools/verify_frozen.py --verbose  # every file
 
 The 20 historical hash files report **0 changed included frozen scripts or data files**, after the documented
 path redactions. Missing files are reported separately; a successful check is not a complete reproduction.
-The verifier also compares current reading copies with the nine available frozen pre-registrations. Public reading copies omit compute/time discussion; the SHIELD
-copy also has a previously documented freeze-time correction. Each edited edition is reported explicitly against
+The verifier also compares current reading copies with the nine available frozen pre-registrations. The 27 top-level
+write-ups have been edited for readability; selected copies also omit compute/time discussion. The SHIELD
+copy has a previously documented freeze-time correction. Each edited edition is reported explicitly against
 `PUBLIC_DOC_EDITS.json`, and frozen originals remain unchanged. TWIN3 has no frozen copy to compare.
 See [the release-edit record](RELEASE_EDITS.md).
 

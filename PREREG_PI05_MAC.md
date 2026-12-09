@@ -1,6 +1,6 @@
-# Pre-registration: pi0.5 on the Mac (PyTorch port on MPS), disturbance and latency (side experiment)
+# Pre-registration: pi0.5 disturbance recovery and latency on Mac MPS
 
-> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
 > [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 9 November 2026, ~13:20 UTC. Written after a 3-episode smoke test on a non-test scene (task 0 and 3,
@@ -70,7 +70,7 @@ description only. (The same holds for any pi0.5-LIBERO "re-plan 50" condition el
 - **E3 not tested as registered.** Descriptive: median first departure step 21 (re-plan 5), 23 (effective 10).
 - **Report:** nominal success at "re-plan 50" (= 10) 97% (pooled disturbance runs, n = 144); at re-plan 5 93%.
 
-Reading: pi0.5 on the Mac recovers from a 6 cm object slide about three times out of four, far more than SmolVLA with its
-50-step plans (14%). Re-planning every 5 vs every 10 steps makes no measurable difference. Whether pi0.5 *with* long
-open-loop chunks would fail like SmolVLA could not be tested, because its plans are never longer than 10 steps.
-
+Interpretation: pi0.5 on Mac recovered from a 6 cm object slide in about three quarters of cases, compared with
+14% for SmolVLA using 50-step plans. Re-planning every 5 rather than every 10 steps made no measurable difference.
+The effect of longer pi0.5 open-loop execution could not be tested because this checkpoint’s plans contain at most
+10 steps.

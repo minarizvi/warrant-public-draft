@@ -1,4 +1,7 @@
-# Pre-registration: the look-ahead shield with an imperfect copy of the world (Mac)
+# Pre-registration: Shield performance with physics and motion-prediction errors (Mac)
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 Written 1 December 2026, about 17:45 UTC, before any test episode ran. Frozen copy and file hashes:
 `results/mac/shield2/PREREG_SHIELD2_frozen.md`, `results/mac/shield2/frozen_sha256.txt`.
@@ -6,9 +9,9 @@ Aamina's go-ahead, 25 November: "yes go ahead and stop asking me for permission,
 
 ## Why
 
-PREREG_SHIELD.md showed that the shield removes nearly all hazards (141 to 2) and stops no successful everyday job,
-with a twin that is the simulator predicting itself. That is the best case. A real robot's twin will be wrong to some
-degree. This test makes the twin wrong on purpose and measures how fast the shield gets worse.
+With an exact simulator twin, PREREG_SHIELD.md reduced hazards from 141 to 2 without stopping successful everyday
+jobs. A deployed world model will have errors. This test varies errors in friction and predicted arm motion to
+measure their effect on prevention and task completion.
 
 ## What changes and what does not
 

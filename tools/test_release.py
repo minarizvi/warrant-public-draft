@@ -104,6 +104,43 @@ class ReleaseTests(unittest.TestCase):
                 with contextlib.redirect_stdout(io.StringIO()):
                     self.assertEqual(verifier.main(), 1)
 
+    def test_declared_edition_preserves_hash_checks(self):
+        verifier = module("verify_frozen")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            directory = root / "results/example"
+            directory.mkdir(parents=True)
+            name = "PREREG_EXAMPLE.md"
+            frozen = directory / "PREREG_EXAMPLE_frozen.md"
+            frozen.write_text("Frozen prediction.\n")
+            digest = hashlib.sha256(frozen.read_bytes()).hexdigest()
+            original = "Frozen prediction.\nAppended result.\n"
+            original_digest = hashlib.sha256(original.encode()).hexdigest()
+            (directory / "frozen_sha256.txt").write_text(digest + "  " + name + "\n")
+            (directory / "results_sha256.txt").write_text(original_digest + "  " + name + "\n")
+            current = root / name
+            current.write_text("Edited reading copy.\n")
+            current_bytes = current.read_bytes()
+            manifest = {"files": {name: {
+                "current_sha256": hashlib.sha256(current_bytes).hexdigest(),
+                "original_sha256": original_digest,
+                "frozen_path": frozen.relative_to(root).as_posix(),
+                "frozen_sha256": digest,
+            }}}
+            (root / "PUBLIC_DOC_EDITS.json").write_text(json.dumps(manifest))
+            with patch.object(verifier, "ROOT", str(root)), patch.object(sys, "argv", ["verify_frozen.py"]):
+                output = io.StringIO()
+                with contextlib.redirect_stdout(output):
+                    self.assertEqual(verifier.main(), 0)
+                self.assertIn("1 edited", output.getvalue())
+                current.write_text("Undeclared change.\n")
+                with contextlib.redirect_stdout(io.StringIO()):
+                    self.assertEqual(verifier.main(), 1)
+                current.write_bytes(current_bytes)
+                frozen.write_text("Altered frozen prediction.\n")
+                with contextlib.redirect_stdout(io.StringIO()):
+                    self.assertEqual(verifier.main(), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

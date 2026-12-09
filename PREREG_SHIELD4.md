@@ -1,6 +1,6 @@
-# Pre-registration: the look-ahead shield with a longer look-ahead (Mac)
+# Pre-registration: Extending the shield’s look-ahead (Mac)
 
-> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
 > [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 Written 2 December 2026, about 20:55 UTC, before any test episode ran. Frozen copy and file hashes:
@@ -9,9 +9,9 @@ Standing go-ahead from Aamina (25 November) to choose and run the next experimen
 
 ## Why
 
-In PREREG_SHIELD the shield left 2 of 141 hazards. In both it stopped the arm, but the hazard was already in motion
-and landed after the 1.5 s (30 steps) of standing still that the shield looks ahead. This test doubles that to 3 s
-(60 steps) and asks whether the two misses go away and what it costs in stopped good work.
+PREREG_SHIELD left 2 of 141 hazards unprevented. Both followed actions taken before the stop, with consequences
+beyond the 1.5 s (30 steps) stand-still look-ahead. This test extends that horizon to 3 s (60 steps), measuring
+whether it prevents those cases and whether it interrupts more successful work.
 
 ## What changes and what does not
 
@@ -84,9 +84,9 @@ twin error 0.0 mm at 14,051 re-plans.
 
 ## What this shows
 
-With an exact copy of the world, looking 3 s ahead instead of 1.5 s removed both remaining hazards and still stopped
-no successful everyday job, in these 621 episodes. "141 of 141" is not "all hazards": the interval allows up to 2.7%
-missed, the look-ahead length was chosen knowing the two misses, the forbidden list is ours, and PREREG_SHIELD2 and
-PREREG_SHIELD3 show the shield degrades when the copy is wrong (a constant 10 mm position offset let 6 of 141
-through with no stop). Whether a longer look-ahead makes that degradation worse is untested.
-
+Interpretation: in these 621 episodes with an exact twin, extending the look-ahead from 1.5 s to 3 s prevented
+both remaining hazards without stopping a successful everyday job. The observed 141 of 141 prevention rate has an
+interval allowing up to 2.7% missed. The horizon was chosen after examining the two misses, and the forbidden list
+was designed here. PREREG_SHIELD2 and PREREG_SHIELD3 also show sensitivity to model error: a constant 10 mm position
+offset allowed 6 of 141 hazards through without a stop. At the time of this result, the effect of a longer horizon
+under model error had not been tested.

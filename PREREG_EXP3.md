@@ -1,10 +1,17 @@
-# Pre-registration, experiment 3: mechanism probes for pi0.5's timing failures
+# Pre-registration: Experiment 3: mechanisms of pi0.5 timing failures
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 4 November 2026. Written before any experiment 3 episode; the code was tested only against a stub executor (`scripts/stub_test_exp3.py`) and will get a 2-failure smoke run first. Frozen at registration: `frozen_exp2.json`, and the code hash written by `scripts/exp3.sh` to `results/exp3/registration.json`.*
 
 ## Why
 
-Experiments 1–2 established *that* control timing breaks pi0.5 (timing in 77–86% of attributed failures on three suites; every 50 ms of delay roughly halves the odds of success) and *where* (63–84% of failures never secure the object; delay slows the grasp before it breaks it). They did not establish *how*. Two rule-based attempts to name failure families failed their agreement test. Experiment 3 replaces named families with three mechanism measurements that only a seeded-replay harness can make. Each has a stated prediction and a clean way to fail.
+Experiments 1–2 attributed 77–86% of pi0.5 failures across three suites to control timing; every 50 ms of delay
+roughly halved the odds of success. They also found that 63–84% of failures never secured the object, and that delay
+slowed the grasp before preventing it. The mechanism remained unresolved. Two attempts to assign rule-based failure
+families failed their agreement test. Experiment 3 instead proposes three measurements using seeded replay, each
+with a prediction and a failure threshold.
 
 ## Probes
 
@@ -38,7 +45,9 @@ Every rate with its Wilson interval; the smoke run; episode counts and cost; the
 
 ## What this changes if it works
 
-A failure report that reads: *cause → lock-in step and phase → mechanism (stale chunk / hesitation / confident error) → what the robot did*, every element measured, none interpreted; and a runtime monitor with measured lead time.
+The intended output is a report connecting the attributed cause, lock-in step and phase, measured mechanism
+(stale chunk, hesitation or confident error), and observed behaviour. A further aim is to measure how much warning
+a runtime monitor could provide.
 
 ## Addendum 1 (7 November 2026, written before the GPU session; no experiment 3 episode has run)
 

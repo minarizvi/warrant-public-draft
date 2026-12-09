@@ -1,15 +1,18 @@
-# Pre-registration: the chunk gate (predictive runtime verification of the committed action chunk)
+# Pre-registration: Predicting failures within a committed action chunk
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab, 7 November 2026, 17:10 UTC. Written after one development episode (+y, task 5 init 8, re-plan 50: twin
 exactness 0.0 mm, `miss` fired at step 50, `push` did not) and before any other gated episode was run or read.*
 
 ## Claim under test
 
-An open-loop VLA commits to R actions at once; the harm of a scene change inside the chunk (PREREG_DISTURB.md: 10%
-recovery at re-plan 50) is that nothing checks the committed remainder against the world as it now is. A small trusted
-component can: roll the remaining committed actions forward in a model of the world (here the simulator itself, exact
-in simulation; on hardware a digital twin whose fidelity is a stated assumption) and check a specification on the
-predicted trajectory. The policy stays a black box; the guarantee is about the checker and is parametric in the model.
+An open-loop VLA commits to R actions before observing the scene again. If the scene changes during that chunk,
+the remaining actions are not automatically checked against the new state (PREREG_DISTURB.md reported 10% recovery
+at re-plan 50). This test rolls those actions forward in a world model and checks the predicted trajectory. Here the
+model is the simulator itself; on hardware, the check would depend on the fidelity of a digital twin. It requires
+no access to the policy’s internal state, and any guarantee is conditional on the model.
 
 `scripts/chunk_gate.py` evaluates three monitors every 5 steps and at the disturbance step, on replayed cached
 SmolVLA episodes (24 LIBERO-Goal scenes; nominal, +x slide, +y slide; re-plan 50 and 10):

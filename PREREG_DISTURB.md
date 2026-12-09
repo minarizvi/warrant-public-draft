@@ -1,10 +1,15 @@
-# Pre-registration: the price of the open loop (disturbance response vs re-plan interval)
+# Pre-registration: Disturbance recovery at different re-plan intervals
+
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 6 November 2026, 18:20 UTC (timestamp corrected from a mis-typed 19:40 at 18:25 UTC, before any disturbed episode ran; nominal episodes run first). Written before any disturbed episode. Policy `lerobot/smolvla_libero`, CPU droplet, LIBERO-Goal tasks 1 2 4 6 8 9 × inits 0 4 8 12, seeds 7 000 000 + 1000·t + i (the same 24 scenes as PREREG_REPLAN.md). Script `scripts/disturb_test.py`.*
 
 ## Claim under test
 
-PREREG_REPLAN.md established that SmolVLA's latency tolerance at re-plan 50 is bought by the open loop (trajectory error ≈ 2.7 mm per % of actions planned from a stale state). The claimed price is reaction time: a policy that executes 50 steps blind cannot respond to a change in the scene for up to 50 steps (2.5 s). If that is true it must show up as a difference in disturbance response between re-plan 50 and re-plan 10 on the same scenes.
+PREREG_REPLAN.md linked SmolVLA’s delay tolerance at re-plan 50 to open-loop execution (trajectory error ≈ 2.7 mm
+per % of actions planned from a stale state). That interval can also delay a response to a scene change by up to
+50 steps (2.5 s). This test compares disturbance recovery at re-plan 50 and re-plan 10 on matched scenes.
 
 ## Design
 

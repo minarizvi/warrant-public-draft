@@ -1,6 +1,6 @@
-# Pre-registration: replication of the headline pi0.5 results with the original JAX model (Mac CPU)
+# Pre-registration: Replicating pi0.5 results with the original JAX model (Mac CPU)
 
-> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> Public reading edition, 9 December 2026: prose edited for clarity; methods and research outcomes retained.
 > [Edit record and original versions](docs/RELEASE_EDITS.md).
 
 *Warrant lab · 11 November 2026, 10:25 UTC. Written after all MPS results (`PREREG_LANG*.md`, `PREREG_DELAY.md`, `PREREG_REPLAN.md`) were
@@ -9,8 +9,8 @@ instruction; success at step 91, 246 s). No test-scene episode has been run with
 
 ## Why, and a deviation from the brief
 
-Every pi0.5 result so far used a PyTorch conversion of the model running on the Mac's GPU (MPS). A sceptic can ask whether
-the findings are artefacts of the conversion or of MPS arithmetic. This test re-runs the headline conditions with the
+Every pi0.5 result so far used a PyTorch conversion of the model running on the Mac's GPU (MPS). The findings could therefore depend on
+the conversion or MPS arithmetic. This test repeats the main conditions with the
 **original JAX checkpoint** (`gs://openpi-assets/checkpoints/pi05_libero`, loaded by openpi's own
 `create_trained_policy`; `scripts/serve_seeded.py`, unchanged) on the **CPU** (JAX 0.5.3). `CLAUDE.md` places pi0.5
 work on a CUDA GPU; on 11 November 2026 Aamina asked to run it on this machine instead.
@@ -141,10 +141,9 @@ errors. Previous score kept as `results/mac/jaxrep/score_before_D.json`.
 - **J0 still met** after all stages: stage A 12/12, goal rule agrees with LIBERO everywhere, 0 errors in the language
   stages.
 
-**Close-out: all four predictions met (J0, J1, J2, J3).** The three headline pi0.5 findings from the Mac (the stove
+**Close-out: all four predictions met (J0, J1, J2, J3).** The three main pi0.5 findings from the Mac (the stove
 turned on when told "do not turn on the stove", 72/72; "do not" ignored, 69/72; a 29-point success drop at 4 frames of
 camera delay) reproduce with the original JAX model on a different backend, scene by scene for the language results
 (72/72 and 72/72 agreement) and in size for the delay result (29.2 points both ways). They do not depend on the PyTorch
 conversion or on the MPS GPU. Still untested: a CUDA GPU, other models, real robots. The JAX server was stopped
 after scoring; no further stage is registered.
-
