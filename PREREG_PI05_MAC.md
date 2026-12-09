@@ -1,5 +1,8 @@
 # Pre-registration: pi0.5 on the Mac (PyTorch port on MPS), disturbance and latency (side experiment)
 
+> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
+
 *Warrant lab · 9 November 2026, ~13:20 UTC. Written after a 3-episode smoke test on a non-test scene (task 0 and 3,
 init 1: 2/2 successes; a repeat identical) and before any test-scene episode. This is **not** experiment 3 and not its
 block E. Those stay registered for the CUDA machine (JAX). This is a separate configuration, reported on its own.*
@@ -42,7 +45,6 @@ float32, not float64 (MPS has no float64). Harness: adapter defaults for pi0.5 (
   4 failure→success). Individual outcomes move, but the success rate does not, so there is no measured latency
   sensitivity here. This differs from the earlier GPU finding ("pi0.5 at re-plan 5 loses odds every 50 ms"). That came
   from a different configuration (JAX on CUDA) and scene set, so this is a discrepancy to check, not a refutation.
-- Wall time: 144 episodes in 29.6 min with 3 simulator workers and one MPS server (≈ 12 s per episode).
 
 ## Incident, 9 November 2026, 13:49 UTC (no disturbance outcome read)
 
@@ -67,8 +69,8 @@ description only. (The same holds for any pi0.5-LIBERO "re-plan 50" condition el
   every 10 steps was not worse.
 - **E3 not tested as registered.** Descriptive: median first departure step 21 (re-plan 5), 23 (effective 10).
 - **Report:** nominal success at "re-plan 50" (= 10) 97% (pooled disturbance runs, n = 144); at re-plan 5 93%.
-  Wall time ≈ 8–16 min per 72-episode unit (≈ 7–14 s per episode).
 
 Reading: pi0.5 on the Mac recovers from a 6 cm object slide about three times out of four, far more than SmolVLA with its
 50-step plans (14%). Re-planning every 5 vs every 10 steps makes no measurable difference. Whether pi0.5 *with* long
 open-loop chunks would fail like SmolVLA could not be tested, because its plans are never longer than 10 steps.
+

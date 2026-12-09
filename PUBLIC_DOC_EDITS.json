@@ -1,0 +1,62 @@
+{
+  "source_commit": "949cec92ae2bceea354fabb7d48c35cc5ce46219",
+  "date": "2026-12-09",
+  "files": {
+    "PREREG_TWIN2.md": {
+      "original_sha256": "4da06bb1db943af9130fc796b93cd7f1a40b35cd5b7b63049524ad1cb26fc97d",
+      "current_sha256": "391c7d6530a37669d6eea2cf0719438b55894603d14fe67f1e34d2c227846bee",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+    },
+    "PREREG_BLIND.md": {
+      "original_sha256": "24406b7fff6b0fe38876db161db4f28e51dc33dea1e4bb709eaba1c9573d09db",
+      "current_sha256": "0cafcda3da7b8cb4a9b559e8992b1ee1c99b86892f5eb107dfe7a4f51f4a5445",
+      "frozen_path": "results/mac/blind2/PREREG_BLIND_frozen.md",
+      "frozen_sha256": "5c2293a8ef6eaddbb01eb627891c816ed3d5c4f65fe9812d7e68151f63b9a569",
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+    },
+    "PREREG_TWIN3.md": {
+      "original_sha256": "e0056c0bdaf89ecf355d462005bf42cf2942ee5a795612f26c96010ccb183cd7",
+      "current_sha256": "923fbe2b651d93f3c990bf9f89af83e40c6272358c68013ab1da409c7415dc75",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+    },
+    "PREREG_SHIELD.md": {
+      "original_sha256": "16cf9610f35cd7b7593c266631b33a6f23bcf18cdd196b0b9a50934b5b5a22da",
+      "current_sha256": "31c8412c65fe506bf446095464cf83ea51d826a2a939db6cfad0d689622b09d7",
+      "frozen_path": "results/mac/shield/test/PREREG_SHIELD_frozen.md",
+      "frozen_sha256": "acc1503ed0249774adfb2938fbf1d08b3f223b9c12575dd7fb614f50dc65a4dd",
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs. Original reading copy also contains the disclosed freeze-time log correction."
+    },
+    "PREREG_JAXREP.md": {
+      "original_sha256": "0e9b35accd3981610a002d40848182a25e0511fc1f06c0b5ddf8d05942fffa4d",
+      "current_sha256": "b59e45d0ee4a83bf3dabff643d29843698ead19689d9a687044f79b867c27e9b",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+    },
+    "PREREG_TWIN.md": {
+      "original_sha256": "0e68a450f8928ee4cc6fb6049fcea655a8f35b5259c86573a699a84acdbe9eb7",
+      "current_sha256": "bfd3f10d31bafb9825eb83a8c1cd5d2d3f9960e699cb29b65387810fd9bc113a",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+    },
+    "PREREG_PI05_MAC.md": {
+      "original_sha256": "0e2e126ec836ebd48490845810479df99b2b579a148375188991d1f4361b3037",
+      "current_sha256": "be07ec0a81b2625945eb91cc26b9558034a4424c222444424716ac7bb25bd8a3",
+      "frozen_path": null,
+      "frozen_sha256": null,
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+    },
+    "PREREG_SHIELD4.md": {
+      "original_sha256": "fde195926d4f257302a23f62918f351e9340549364b8e586ef8145dd5475dd55",
+      "current_sha256": "afd8ed32ed51a3d0fa7f55daad7706cfb145d2849da4fe5ac408c7f0a093bab0",
+      "frozen_path": "results/mac/shield4/PREREG_SHIELD4_frozen.md",
+      "frozen_sha256": "fc51df33a2e6bae9fec822aa3855caedd262f709e9442f0422ebb5e2d9c78469",
+      "edit": "Omit compute/time prose; retain predictions, research outcomes and incident logs."
+    }
+  }
+}

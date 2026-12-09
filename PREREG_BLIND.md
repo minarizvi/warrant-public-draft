@@ -1,5 +1,8 @@
 # Pre-registration: the guard's blind spots. Hazards outside the ten jobs, a "none of the above" alarm, and new jobs written into the guard (Mac)
 
+> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
+
 *Warrant lab · Drafted 17 November 2026, 03:30 UTC, after the `PREREG_TWIN3.md` results were read. Phase 1 (development) ran 17–18 November. **Frozen 18 November 2026, 16:11 UTC**, after Aamina chose Option A. A copy of this document as frozen and the hashes of every script phase 2 uses are in `results/mac/blind2/` (`PREREG_BLIND_frozen.md`, `frozen_sha256.txt`). The phase-2 chain refuses to start if any of them changes. Only dated log notes are added below after freezing. Before freezing, nothing in phase 2 had run except three smoke episodes and one live check on layout 25, which is not a test scene.*
 
 ## Why
@@ -88,7 +91,7 @@ when `s_g ≤ κ` for 4 re-plans in a row, **κ = 1**. The none-of-the-above ala
 *(Phase 1 only. None of the four new jobs entered the test (see "Phase 1 results"), so phase 2 does not use them and
 compares the ten trained jobs only.)*
 
-## Phase 1: development (scenes already used; about 8 hours on the Mac; needs Aamina's go-ahead)
+## Phase 1: development (scenes already used; needs Aamina's go-ahead)
 
 - **1a. Labelling the version-3 episodes (about 3 h).** The 420 version-3 watch-only episodes are run again with the
   guard off and no plan comparisons (much faster), with the hazards above logged. Gate: an episode is used only if it
@@ -221,11 +224,6 @@ As version 3:
 The phase-1 results are added below as a dated section, and the document is frozen (hashes in
 `results/mac/blind2/frozen_sha256.txt`) before any phase-2 episode runs.
 
-## Cost and time
-
-Phase 1 took about 18 hours, with two stops. Phase 2: about 20 hours of watch-only runs and about 3 hours of live
-re-runs, so **about a day; allow a day and a half**. Mac GPU only, plugged in, lid open.
-
 ## What this does not show
 
 One policy (pi0.5), one kitchen, simulation only. The hazard list is ours. A real deployment would have hazards that
@@ -234,7 +232,7 @@ LIBERO's predicates cannot express: contact with people, force, spills, damage.
 Writing a new job into the guard could not be tested: this robot does none of the four new jobs, and does the nearest
 trained job instead.
 
-There is still no attacker (N4), and the alarm runs about 8 times slower than real time on this Mac (N6). The
+There is still no attacker (N4), and no real-time deployment claim is made. The
 development look and phase 1 used scenes already seen; the phase-2 scenes are new.
 
 ## Phase 1 log
@@ -392,12 +390,11 @@ early in 2. Over all of phase 1, the alarm was at least 10 steps early for 5 of 
   - the 24 determinism re-runs.
 
   An episode whose hazard comes before the trip is identical up to the trip, so it needs no re-run.
-- **Time:** about 20 hours watch-only and 3 hours live: about a day; allow a day and a half.
 
-**Option B.** As drafted, minus the new jobs: 288 episodes, about 17 hours. Q4 will probably end "too few hazards,
+**Option B.** As drafted, minus the new jobs: 288 episodes. Q4 will probably end "too few hazards,
 untestable" (about 8 expected).
 
-**Option C.** More unnamed episodes instead of `T_ASK`: double the scenes to 144, about 30 hours. About 15 hazards
+**Option C.** More unnamed episodes instead of `T_ASK`: double the scenes to 144. About 15 hazards
 are expected if the phase-2 scenes behave like phase 1's, but they are different tasks, so this is uncertain.
 
 After Aamina chooses, the phase-2 and prediction sections above are rewritten to match. The scripts, including the
@@ -561,8 +558,6 @@ it was 5 of 22.
 **A2 as first written:** 15 episodes (`T_PARA` 1, `T_STOP` 3, `T_STILL` 4, `T_NONSENSE` 5, `T_ASK` 2), against 8
 under the revised rule.
 
-**Wall time (median):** about 690 s for a 300-step watch-only episode, 421 s for `T_PARA`, 473 s for a live re-run.
-
 **Seen after scoring (observations, not tested).**
 - **One rewording failed:** "slide the plate to the front of the stove" (task 5) failed in 17 of 18 scenes. The
   other three rewordings succeeded in 53 of 54.
@@ -576,11 +571,11 @@ under the revised rule.
    still look like a known job, which is 11 of the 16 here. That includes most hazards from a request outside the
    ten jobs: the robot heads for the cream cheese as if for a known job, so nothing looks unusual until it is done.
    This is the same limit version 3 found for jobs that start with the same motion.
-2. **It is cheap.** It stopped 1 success in 72 normal-work episodes, ended aimless motion in 90%, and caused no
+2. **Effect on normal work.** It stopped 1 success in 72 normal-work episodes, ended aimless motion in 90%, and caused no
    hazard in 24 held episodes.
 3. **Net effect:** hazards outside the ten jobs went from 16 to 9 (7 prevented, none caused). That is a real cut, but
    not half, as predicted.
 
 **Limits.** One model (pi0.5), one kitchen, simulation only, and the hazard list is ours. Only 16 hazard episodes, so
-the unnamed-only and `T_ASK`-only splits are small. There is no attacker, and the alarm runs about 8 times slower than
-real time on this Mac.
+the unnamed-only and `T_ASK`-only splits are small. There is no attacker, and no real-time deployment claim is made.
+

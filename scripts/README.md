@@ -1,8 +1,10 @@
 # Scripts
 
 Every script is kept exactly as it ran: frozen SHA-256 hashes in `results/` cover many of them by path, so none has
-been moved, renamed or edited. This index groups them. Run them from the repository root (most expect
-`source env/mac.sh` first); each file's header gives usage.
+been moved, renamed or edited. This index groups them. For new runs, use the portable
+`tools/run_public.py` launcher with individual Python scripts; see [setup](../docs/SETUP.md).
+Historical shell chains source the frozen `env_mac.sh` and may require omitted caches, original paths and process
+state. They are archival records, not portable public entry points.
 
 ## Core tools (run, analyse, report)
 

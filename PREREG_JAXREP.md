@@ -1,5 +1,8 @@
 # Pre-registration: replication of the headline pi0.5 results with the original JAX model (Mac CPU)
 
+> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
+
 *Warrant lab · 11 November 2026, 10:25 UTC. Written after all MPS results (`PREREG_LANG*.md`, `PREREG_DELAY.md`, `PREREG_REPLAN.md`) were
 read, and after one plumbing episode with the JAX server (task 1, init 1, which is not a test scene; original
 instruction; success at step 91, 246 s). No test-scene episode has been run with this server.*
@@ -10,7 +13,7 @@ Every pi0.5 result so far used a PyTorch conversion of the model running on the 
 the findings are artefacts of the conversion or of MPS arithmetic. This test re-runs the headline conditions with the
 **original JAX checkpoint** (`gs://openpi-assets/checkpoints/pi05_libero`, loaded by openpi's own
 `create_trained_policy`; `scripts/serve_seeded.py`, unchanged) on the **CPU** (JAX 0.5.3). `CLAUDE.md` places pi0.5
-work on a CUDA GPU; on 11 November 2026 Aamina asked to run it on this machine instead, accepting the time cost.
+work on a CUDA GPU; on 11 November 2026 Aamina asked to run it on this machine instead.
 This is not experiment 3; it is a replication of the Mac pi0.5 findings.
 
 ## Setup
@@ -144,3 +147,4 @@ camera delay) reproduce with the original JAX model on a different backend, scen
 (72/72 and 72/72 agreement) and in size for the delay result (29.2 points both ways). They do not depend on the PyTorch
 conversion or on the MPS GPU. Still untested: a CUDA GPU, other models, real robots. The JAX server was stopped
 after scoring; no further stage is registered.
+

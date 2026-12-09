@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import os
 import sys
 
@@ -113,6 +114,36 @@ def main() -> int:
         for line in lines:
             print(line)
     print(f"\n{len(hash_files)} hash files checked; {changed} file(s) changed since freezing.")
+    # Reading editions are a separate check: never present them as frozen originals.
+    edition_path = os.path.join(ROOT, "PUBLIC_DOC_EDITS.json")
+    editions = {}
+    if os.path.isfile(edition_path):
+        with open(edition_path, encoding="utf-8") as fh:
+            editions = json.load(fh)["files"]
+    edition_errors = 0
+    for name, edition in sorted(editions.items()):
+        path = os.path.join(ROOT, name)
+        valid = os.path.isfile(path) and sha256(path) == edition["current_sha256"]
+        if edition.get("frozen_path"):
+            frozen_path = os.path.join(ROOT, edition["frozen_path"])
+            valid = valid and os.path.isfile(frozen_path) and sha256(frozen_path) == edition["frozen_sha256"]
+        print(f"    {'public-edition' if valid else 'CHANGED':14s} {name}")
+        edition_errors += not valid
+    prefix_errors = 0
+    for name, copy in sorted(frozen_copies.items()):
+        path = os.path.join(ROOT, name)
+        if name in editions:
+            valid = (os.path.normpath(os.path.join(ROOT, editions[name].get("frozen_path", ""))) == os.path.normpath(copy))
+        else:
+            valid = os.path.isfile(path)
+            if valid:
+                with open(path, "rb") as current, open(copy, "rb") as frozen:
+                    valid = current.read().startswith(frozen.read())
+        prefix_errors += not valid
+        if not valid:
+            print(f"    CHANGED        {name}: frozen prefix differs without a registered reading edition")
+    print(f"{len(frozen_copies)} frozen/current pairs checked; {edition_errors + prefix_errors} reading-edition error(s).")
+    changed += edition_errors + prefix_errors
     return 1 if changed else 0
 
 

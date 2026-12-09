@@ -21,9 +21,15 @@ python tools/verify_frozen.py            # summary per hash file; exit code 1 if
 python tools/verify_frozen.py --verbose  # every file
 ```
 
-State on 8 December 2026: 20 hash files, **0 frozen scripts or data files changed**. Every pre-registration with a
-frozen copy still begins with its frozen text (results only appended). Files reported *absent* are videos, large
-per-episode `rows.jsonl` files and trace caches, which are kept out of git (see "Data not in git" below).
+The 20 historical hash files report **0 changed included frozen scripts or data files**, after the documented
+path redactions. Missing files are reported separately; a successful check is not a complete reproduction.
+The verifier also compares current reading copies with the nine available frozen pre-registrations. Public reading copies omit compute/time discussion; the SHIELD
+copy also has a previously documented freeze-time correction. Each edited edition is reported explicitly against
+`PUBLIC_DOC_EDITS.json`, and frozen originals remain unchanged. TWIN3 has no frozen copy to compare.
+See [the release-edit record](RELEASE_EDITS.md).
+
+These hashes check file consistency against the supplied record. They do not independently prove that a plan
+predated a run: this public repository begins with a release snapshot, not the original experiment-time history.
 
 ## Known gaps and irregularities (all disclosed; none changes a reported verdict)
 
@@ -67,10 +73,14 @@ published; `docs/RESULTS.md` covers the same results.
 | What | Files | Size | Where it should live |
 |---|---:|---:|---|
 | Episode videos (`.mp4`) | 20,008 | 1.7 GB | not uploaded (kept on the Mac) |
-| Trace caches and arrays (`.pkl`, `.npz`) | 4,262 | 406 MB | data archive (on request) |
-| Large result files (> 1 MB, mostly per-episode `rows.jsonl`) | 90 | 421 MB | data archive (on request) |
+| Trace caches and arrays (`.pkl`, `.npz`) | 4,262 | 406 MB | not published; request via GitHub Issues |
+| Large result files (> 1 MB, mostly per-episode `rows.jsonl`) | 90 | 421 MB | not published; request via GitHub Issues |
 | Packed day bundles (`results/mac_day*.tgz`) | 6 | 73 MB | superseded by `results/mac/` |
 
-The scored outputs (`score.json`, `summary.json`, `report.md`), logs and hash files are all in git, so every verdict
-can be read without the archive. To re-score from the rows or check the result hashes, download the archive from the
-data archive (not yet published; available on request) and extract it at the repository root.
+Scored outputs for the included experiments can be read in git; the missing experiments above remain unavailable.
+The archive has not been published. To request particular raw rows or caches, open a
+[data-request issue](https://github.com/minarizvi/warrant-public-draft/issues/new) naming the experiment and paths
+from `EXCLUDED.tsv`. Availability must be confirmed by the maintainer; do not assume a download exists.
+
+The [language example](REPRODUCE.md) recomputes headline counts entirely from included episode rows. It does not
+need the archive. Full re-scoring of the shield experiments and several historical gates still requires omitted inputs.

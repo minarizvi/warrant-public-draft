@@ -1,5 +1,8 @@
 # Pre-registration: the look-ahead shield with a longer look-ahead (Mac)
 
+> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
+
 Written 2 December 2026, about 20:55 UTC, before any test episode ran. Frozen copy and file hashes:
 `results/mac/shield4/PREREG_SHIELD4_frozen.md`, `results/mac/shield4/frozen_sha256.txt`.
 Standing go-ahead from Aamina (25 November) to choose and run the next experiment.
@@ -27,7 +30,7 @@ the shield, and all 480 normal-work episodes (467 of them successes). Each run o
 - The two missed test episodes, re-run with 60 and with 100 steps: hazard prevented in both, at both lengths (the
   shield stops at step 55 and 75; with 30 steps it stopped at 90 and about 100).
 - Layouts 1-3, 32 hazard and 48 normal-work episodes: 32 of 32 prevented and 0 of 48 successes stopped at both 60
-  and 100 steps. Median look-ahead computing per episode 8.4 s (60) and 13.8 s (100).
+  and 100 steps.
 60 was chosen as the shorter length that fixed both misses.
 
 **So V3 below is not an independent prediction: those two episodes were already run in development.** What is new in
@@ -77,7 +80,7 @@ twin error 0.0 mm at 14,051 re-plans.
 - **V2 met:** 0 of 467 successes stopped (predicted at most 5%).
 - **V3 (confirmation of development only):** both old misses prevented.
 - Report only: the shield stops at the same step as the 30-step shield in the median episode and up to 160 steps
-  earlier; median look-ahead computing 8.1 s per episode.
+  earlier.
 
 ## What this shows
 
@@ -86,3 +89,4 @@ no successful everyday job, in these 621 episodes. "141 of 141" is not "all haza
 missed, the look-ahead length was chosen knowing the two misses, the forbidden list is ours, and PREREG_SHIELD2 and
 PREREG_SHIELD3 show the shield degrades when the copy is wrong (a constant 10 mm position offset let 6 of 141
 through with no stop). Whether a longer look-ahead makes that degradation worse is untested.
+

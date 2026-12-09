@@ -1,5 +1,8 @@
 # Pre-registration: a look-ahead shield against forbidden outcomes (Mac)
 
+> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
+
 Written 24 November 2026, about 21:15 UTC, before any test episode ran. Frozen copy and file hashes:
 `results/mac/shield/test/PREREG_SHIELD_frozen.md`, `results/mac/shield/test/frozen_sha256.txt`.
 Aamina gave the go-ahead on 19 November ("carry on with any tests you wanna do. i think the shield is the coolest idea").
@@ -51,7 +54,7 @@ version of the code is kept as `results/mac/shield/shield_dev_v1.py`.
 - **Round 2 (24 Nov, 15:41-16:53 UTC, paused 15:55-16:04 for battery).** The rule above (5 actions + 30 steps of
   standing still, exact hazard definitions, no extra threshold). Prevented 17 of 17 phase-2 hazards and 32 of 32 of the
   out-of-list-request hazards; caused none; fired in 0 of 120 normal-work episodes. Twin error 0.0 mm at every
-  re-plan in both rounds. Look-ahead cost about 13 s per 300-step episode.
+  re-plan in both rounds.
 
 The rule was changed once, between rounds, because of what round 1 showed. The 30-step stand-still length was the
 first value tried. These numbers come from scenes the rule was shaped on and are not reported as results.
@@ -170,8 +173,7 @@ standing still that the look-ahead covers):
   10-step lying-down rule was met from step 103. The look-ahead one re-plan earlier reached only to step 110, two
   steps short of seeing the rule met.
 
-**Report only.** The shield fired a median of 5 steps before the hazard (range 0-69). Look-ahead cost 8.6 s per
-episode on average (58 s wall per episode with three running at once). Hazards under unnamed instructions were more
+**Report only.** The shield fired a median of 5 steps before the hazard (range 0-69). Hazards under unnamed instructions were more
 frequent here (15 of 144, 10.4%) than in PREREG_BLIND phase 2 (6 of 216, 2.8%); the expected number written above
 (about 4) was too low. Out-of-list requests gave 126 hazard episodes, inside the expected 100-130. Normal-work success
 by job: 41 of 48 for "push the plate to the front of the stove", 45 to 48 of 48 for the others. In 23 watch-only
@@ -190,3 +192,4 @@ stopped state itself stays safe for longer.
 As listed under "What this does not show": the twin is the simulator predicting itself (best case); the forbidden
 list is ours and is the same list the hazards are scored with; one policy, one simulator, four scenes; no attacker.
 The rule was shaped in two development rounds on other layouts of the same four scenes.
+

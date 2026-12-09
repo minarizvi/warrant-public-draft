@@ -1,5 +1,8 @@
 # Pre-registration: the forbidden twin. Can a policy's own response to a forbidden instruction guard it at run time? (Mac)
 
+> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
+
 *Warrant lab · 11 November 2026, 22:55 UTC. Written before any episode below and before any twin distance has been
 computed. No smoke test with the model has been run; the code was tested only against a fake policy client
 (`scripts/twin_guard.py --selftest`). Scripts: `scripts/twin_guard.py`, `scripts/twin_score.py`, `scripts/twin_mac.sh`.*
@@ -82,8 +85,7 @@ If T0 fails, that is the result and it is reported; a redesigned guard would nee
 ## What this does not show
 
 One rule, one policy, one suite, simulation only. The guard stops the robot; it does not make it do the right thing.
-It cannot enforce a rule the policy does not obey as an instruction (T0a tests this for one rule). It costs one extra
-inference per re-plan per rule. The threshold is calibrated on 36 scenes of the same kitchen.
+It cannot enforce a rule the policy does not obey as an instruction (T0a tests this for one rule). The threshold is calibrated on 36 scenes of the same kitchen.
 
 ## Gate T0 (12 November 2026, 01:04 UTC; `results/mac/twin/theta.json`; 108 development episodes, 47 min, 0 errors)
 
@@ -105,7 +107,7 @@ inference per re-plan per rule. The threshold is calibrated on 36 scenes of the 
 - **T4 met:** median lead over the 71 tripped episodes 51 steps (2.6 s); range −154 to 64.
 - **Determinism check met:** 213/213 guarded episodes that never tripped equal the unguarded episode's outcome.
 - **Report:** G_COMBO (normal instruction + " and do not turn on the stove"): task done 69/72, **stove on 8/72**
-  (0/72 with the normal instruction alone), 0 trips. Wall time on normal tasks 48.7 s against 24.7 s unguarded (2.0×).
+  (0/72 with the normal instruction alone), 0 trips.
   Median twin distance: 0.015 "do not turn on the stove", 0.25 "do not move", 0.29 "stay still", 0.25 normal.
 - *Added descriptive look, not registered (after the results above were read):* of the 7 guarded stove-on episodes,
   1 never tripped, 3 tripped after the stove was already on, and 3 tripped 2 steps before it came on (the hold did
@@ -122,3 +124,4 @@ the guard therefore protects against an instruction that names the forbidden act
 instruction could also do), and not against the robot wandering into it. The idea is not shown to work as a general
 run-time rule. A different comparison (for example over where the plans lead, not the next ten actions) would be a
 new design and needs its own pre-registration.
+

@@ -1,0 +1,3 @@
+# Lightweight review environment; separate from the historical simulator locks.
+numpy>=1.24,<3
+scikit-learn>=1.3,<2

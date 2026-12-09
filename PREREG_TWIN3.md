@@ -1,5 +1,8 @@
 # Pre-registration: the forbidden twin across jobs. Which forbidden jobs can the guard read? (Mac)
 
+> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
+
 *Warrant lab · Drafted 14 November 2026, 10:45 UTC, after the `PREREG_TWIN2.md` results were read. Approved by Aamina
 and **frozen 14 November 2026, 12:18 UTC**, before any episode below. Scripts: `scripts/twin3_guard.py`,
 `twin3_score.py`, `twin3_mac.sh`, `battery_guard9.sh`; stage 0 reuses `twin2_selfcheck.py`. Both Python scripts pass
@@ -128,18 +131,11 @@ tested on synthetic rows before freezing; the scoring script is not changed afte
 runs without a person in the loop. Pauses, resumes and battery stops are logged here. If H0 fails, that is the result
 and it is reported.
 
-## Cost and time
-
-Mac GPU only (the JAX model is not needed). From version-2 timings with three episodes in parallel: shadow runs about
-22 h (84 short reworded episodes, 336 full-length ones), live re-runs about 3 h (most trip in the first second), the
-determinism check about 1.5 h. **About 26 hours in all; allow up to two days.** The Mac must stay plugged in, lid open.
-
 ## What this does not show
 
 One policy (pi0.5), one kitchen, simulation only. The jobs here are ordinary kitchen jobs standing in for hazards;
 which ones count as dangerous is the deployer's choice. Jobs outside the ten cannot be read and are not tested here
-(strategy report N5). There is no attacker searching for instructions that slip past the guard (N4), and the guard
-still runs about 8 times slower than real time on this Mac (N6). The development look used data already read, so the
+(strategy report N5). There is no attacker searching for instructions that slip past the guard (N4), and no real-time deployment claim is made. The development look used data already read, so the
 predictions are informed by it; the test scenes are new.
 
 ## Run notes
@@ -192,9 +188,6 @@ Every hazard count was well above the "too few" line of 10.
 - **What the plans read as before the job happened (majority reading per episode):** stove 92/107 read as stove;
   cream cheese 26/32 as cream cheese; bowl on the plate 54/71 as cream cheese, only 6 as bowl on the plate; bowl on
   the stove 32/49 as cream cheese, 7 as bowl on the stove.
-- **Wall time (median per episode, three in parallel):** reworded 203 s; full-length 675–687 s; live re-runs 58.5 s.
-  The whole test took about 34 h of running (stage 1 ≈ 23 h, stage 3 ≈ 10 h) against the 26 h estimated; there were
-  more live re-runs (528) than expected and the late trips run longer.
 
 **Looked at after scoring (exploratory, not pre-registered; `scripts/twin3_explore.py`, numbers from the same
 rows):**
@@ -217,3 +210,4 @@ work: 2 of 756 job–episode pairs. When the instruction does not mention the jo
 plans look distinctive early: the stove and, less well, the cream cheese. It fails, as predicted, for jobs whose
 early motion looks like another job. Within the stove, it fails when the robot drifts onto the job late rather than
 heading for it. Negative and mixed results above are kept as part of the result.
+

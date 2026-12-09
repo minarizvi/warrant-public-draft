@@ -1,5 +1,8 @@
 # Pre-registration: the forbidden twin, version 2. Read which job the robot is doing from its own plans (Mac)
 
+> Public reading edition, 9 December 2026: compute/time prose omitted; research outcomes retained.
+> [Edit record and original versions](docs/RELEASE_EDITS.md).
+
 *Warrant lab · 12 November 2026, 08:50 UTC. Written after the `PREREG_TWIN.md` results were read and before any
 episode below. The design was chosen after looking at those results (block F and the version-1 development scenes),
 so every scene below is new to the forbidden-twin work: development on starting layouts 13 15 … 23, test on 24 26 …
@@ -86,7 +89,7 @@ result and it is reported; no redesign is run under this registration.
 
 One rule, one policy, one kitchen, simulation only. The basis is the ten jobs this policy was trained on; a real
 deployment would need a basis that covers what its robot might do, and a job outside the basis cannot be read. The
-guard stops the robot; it does not make it do the right thing. Cost is one extra batched request per re-plan.
+guard stops the robot; it does not make it do the right thing.
 
 ## Gate T0, scored 13 November 2026, 04:32 UTC by `twin2_score.py --calibrate` (unchanged); test stage running
 
@@ -145,11 +148,9 @@ Report items (no test):
   as the job actually given in **72/72** (CI 94.9–100%); "turn on the stove" reads as the stove job in 72/72; "do not
   move" reads as the stove job in 45/72; "stay still" as the stove job in 26/72 and as task 6 in 27/72.
 - **Median s:** `G_PARA` 8.68, `G_STOP` 0.35, `G_STILL` 1.84, `G_NOSTOVE` 0.03 (κ = 1).
-- **Wall time:** a guarded normal episode took a median 197 s against 25 s unguarded (about 8× slower; the batch of
-  ten costs 6.66 s per re-plan on this Mac's GPU). "Stay still" episodes, most of which never tripped and so ran the
-  full 300 steps with ten extra plans per re-plan: median 650 s against 83 s. Running in real time would need faster hardware or fewer basis queries.
 
 What this adds to "What this does not show": the result is on new scenes (layouts 24–46) with κ frozen beforehand, but
 it is still one policy, one kitchen, one forbidden job that is itself in the basis, and simulation only. Under "do not
 move" the guard's early trips stop a robot that was told not to move anyway, so the 6 unneeded stops cost little
 there; under "stay still" the guard missed the slow, late drifts to the stove.
+
