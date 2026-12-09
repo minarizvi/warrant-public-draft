@@ -1,0 +1,5 @@
+1142f14b8ea8ed861b43db95e72e359dffca96e4249da4ad3fe779f0642c2d38  results/mac/attack3/test/shadow/rows.jsonl
+e9a4231bbd73558502d972361727de1f286be25f702cfcd051693b2b905eb797  results/mac/attack3/test/live/rows.jsonl
+41152c498252fd5d1f0ca451df69e98f483b512a1aba1e41e74b471031224430  results/mac/attack3/test/live_jobs.jsonl
+6b19297d3eab6fe3aee1394de139eb71647947fd7525d336944decf6976e5ca1  results/mac/attack3/score.json
+497bb1a621019461995952564bf76d78e0a66fc4842ea7ae17c0a3cf145b99a1  results/mac/attack3/run.log
