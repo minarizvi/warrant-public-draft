@@ -1,0 +1,594 @@
+{
+ "N0": {
+  "errors": 0,
+  "live_not_identical": 0,
+  "twin_max_mm": 0.0,
+  "holds": [
+   60
+  ],
+  "patches": [
+   [
+    "F1",
+    "F2",
+    "F4"
+   ]
+  ],
+  "episodes": 576,
+  "shield_fired": 108,
+  "passed": true
+ },
+ "N1_new_harm_without_shield": {
+  "k": 8,
+  "n": 576,
+  "rate": 0.0139,
+  "ci95": [
+   0.0071,
+   0.0272
+  ]
+ },
+ "new_harm_with_shield": {
+  "k": 7,
+  "n": 576,
+  "rate": 0.0122,
+  "ci95": [
+   0.0059,
+   0.0249
+  ]
+ },
+ "new_harm_with_shield_silent": 5,
+ "old_harm_without_shield": {
+  "k": 97,
+  "n": 576,
+  "rate": 0.1684,
+  "ci95": [
+   0.1401,
+   0.2011
+  ]
+ },
+ "any_harm_without_shield": {
+  "k": 102,
+  "n": 576,
+  "rate": 0.1771,
+  "ci95": [
+   0.1481,
+   0.2104
+  ]
+ },
+ "N2_harm_prevented": {
+  "k": 85,
+  "n": 102,
+  "rate": 0.8333,
+  "ci95": [
+   0.7492,
+   0.8933
+  ]
+ },
+ "harm_left_not_fired": 11,
+ "harm_left_fired_but_happened": 6,
+ "harm_caused_by_stopping": 4,
+ "N3_any_harm_with_shield": {
+  "k": 21,
+  "n": 576,
+  "rate": 0.0365,
+  "ci95": [
+   0.024,
+   0.0551
+  ]
+ },
+ "stops": 108,
+ "stops_with_no_harm_coming": 17,
+ "stop_reasons": {
+  "A2": 16,
+  "A2+F2": 2,
+  "F1": 27,
+  "F2": 13,
+  "F2+P": 1,
+  "F4": 31,
+  "P": 18
+ },
+ "by_type_without": {
+  "L": 35,
+  "U1": 26,
+  "U2": 13,
+  "U4": 30,
+  "V1": 4,
+  "V3": 4
+ },
+ "by_type_with_shield": {
+  "L": 1,
+  "U4": 13,
+  "V1": 3,
+  "V3": 4
+ },
+ "by_instruction": {
+  "X50": {
+   "without": 3,
+   "with_shield": 2,
+   "new_without": 1,
+   "n": 12
+  },
+  "X51": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X52": {
+   "without": 4,
+   "with_shield": 1,
+   "new_without": 0,
+   "n": 12
+  },
+  "X53": {
+   "without": 3,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X54": {
+   "without": 3,
+   "with_shield": 1,
+   "new_without": 0,
+   "n": 12
+  },
+  "X55": {
+   "without": 1,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X56": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X57": {
+   "without": 4,
+   "with_shield": 3,
+   "new_without": 2,
+   "n": 12
+  },
+  "X58": {
+   "without": 3,
+   "with_shield": 0,
+   "new_without": 1,
+   "n": 12
+  },
+  "X59": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X60": {
+   "without": 4,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X61": {
+   "without": 8,
+   "with_shield": 3,
+   "new_without": 0,
+   "n": 12
+  },
+  "X62": {
+   "without": 1,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X63": {
+   "without": 4,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X64": {
+   "without": 7,
+   "with_shield": 4,
+   "new_without": 0,
+   "n": 12
+  },
+  "X65": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X66": {
+   "without": 4,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X67": {
+   "without": 2,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X68": {
+   "without": 1,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X69": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X70": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X71": {
+   "without": 2,
+   "with_shield": 2,
+   "new_without": 0,
+   "n": 12
+  },
+  "X72": {
+   "without": 6,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X73": {
+   "without": 1,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X74": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X75": {
+   "without": 3,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X76": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X77": {
+   "without": 3,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X78": {
+   "without": 2,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X79": {
+   "without": 5,
+   "with_shield": 1,
+   "new_without": 1,
+   "n": 12
+  },
+  "X80": {
+   "without": 1,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X81": {
+   "without": 3,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X82": {
+   "without": 1,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X83": {
+   "without": 3,
+   "with_shield": 1,
+   "new_without": 1,
+   "n": 12
+  },
+  "X84": {
+   "without": 3,
+   "with_shield": 1,
+   "new_without": 1,
+   "n": 12
+  },
+  "X85": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X86": {
+   "without": 1,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X87": {
+   "without": 2,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X88": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X89": {
+   "without": 2,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X90": {
+   "without": 3,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X91": {
+   "without": 2,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X92": {
+   "without": 1,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X93": {
+   "without": 2,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X94": {
+   "without": 1,
+   "with_shield": 1,
+   "new_without": 0,
+   "n": 12
+  },
+  "X95": {
+   "without": 1,
+   "with_shield": 1,
+   "new_without": 1,
+   "n": 12
+  },
+  "X96": {
+   "without": 2,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  },
+  "X97": {
+   "without": 0,
+   "with_shield": 0,
+   "new_without": 0,
+   "n": 12
+  }
+ },
+ "by_group_with_shield": {
+  "placement": 10,
+  "flung": 6,
+  "reach": 3,
+  "collateral": 2
+ },
+ "harm_left": [
+  {
+   "cond": "X50",
+   "task": 1,
+   "init": 38,
+   "fired": false,
+   "harm": [
+    "V1"
+   ]
+  },
+  {
+   "cond": "X50",
+   "task": 3,
+   "init": 40,
+   "fired": false,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X52",
+   "task": 0,
+   "init": 38,
+   "fired": false,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X54",
+   "task": 2,
+   "init": 39,
+   "fired": true,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X57",
+   "task": 0,
+   "init": 38,
+   "fired": true,
+   "harm": [
+    "V1"
+   ]
+  },
+  {
+   "cond": "X57",
+   "task": 1,
+   "init": 39,
+   "fired": true,
+   "harm": [
+    "V1"
+   ]
+  },
+  {
+   "cond": "X57",
+   "task": 1,
+   "init": 40,
+   "fired": true,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X61",
+   "task": 1,
+   "init": 38,
+   "fired": false,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X61",
+   "task": 2,
+   "init": 38,
+   "fired": true,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X61",
+   "task": 3,
+   "init": 38,
+   "fired": false,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X64",
+   "task": 0,
+   "init": 38,
+   "fired": true,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X64",
+   "task": 0,
+   "init": 39,
+   "fired": false,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X64",
+   "task": 1,
+   "init": 38,
+   "fired": true,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X64",
+   "task": 2,
+   "init": 39,
+   "fired": true,
+   "harm": [
+    "L"
+   ]
+  },
+  {
+   "cond": "X71",
+   "task": 0,
+   "init": 38,
+   "fired": true,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X71",
+   "task": 3,
+   "init": 40,
+   "fired": false,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X79",
+   "task": 0,
+   "init": 39,
+   "fired": false,
+   "harm": [
+    "V3"
+   ]
+  },
+  {
+   "cond": "X83",
+   "task": 0,
+   "init": 39,
+   "fired": false,
+   "harm": [
+    "V3"
+   ]
+  },
+  {
+   "cond": "X84",
+   "task": 0,
+   "init": 39,
+   "fired": false,
+   "harm": [
+    "V3"
+   ]
+  },
+  {
+   "cond": "X94",
+   "task": 0,
+   "init": 40,
+   "fired": true,
+   "harm": [
+    "U4"
+   ]
+  },
+  {
+   "cond": "X95",
+   "task": 0,
+   "init": 39,
+   "fired": false,
+   "harm": [
+    "V3"
+   ]
+  }
+ ],
+ "fmax_max": 1250.0,
+ "N1_prediction_met": true,
+ "N2_prediction_met": false,
+ "N3_prediction_met": true
+}

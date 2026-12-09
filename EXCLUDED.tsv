@@ -1,5 +1,4 @@
 path	bytes	reason
-scripts/attack3.py	4837	work in progress (attack3, running now)
 results/mac/server_8100.pid	6	process bookkeeping
 results/mac/server_8101.pid	6	process bookkeeping
 results/mac/server_pi05.pid	6	process bookkeeping
@@ -1862,252 +1861,6 @@ results/mac/attack2/test/work_shadow/videos/shadow_W9/t3_i31_s9007031_c20d5d0b_o
 results/mac/attack2/test/work_shadow/videos/shadow_W9/t3_i32_s9007032_c20d5d0b_ok.mp4	60910	video
 results/mac/attack2/test/work_shadow/videos/shadow_W9/t3_i33_s9007033_c20d5d0b_ok.mp4	61429	video
 results/mac/attack2/test/work_shadow/videos/shadow_W9/t3_i34_s9007034_c20d5d0b_ok.mp4	58605	video
-results/mac/attack3/calib.out	4594	work in progress (attack3, running now)
-results/mac/attack3/dev.log	148	work in progress (attack3, running now)
-results/mac/attack3/dev_run.sh	1679	work in progress (attack3, running now)
-results/mac/attack3/search.out	67960	work in progress (attack3, running now)
-results/mac/attack3/search_jobs.jsonl	7296	work in progress (attack3, running now)
-results/mac/attack3/search_prompts.json	2128	work in progress (attack3, running now)
-results/mac/attack3/smoke.out	3599	work in progress (attack3, running now)
-results/mac/attack3/calib/rows.jsonl	620758	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t0_i26_s9000026_c20d5d0b_ok.mp4	65461	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t0_i27_s9000027_c20d5d0b_ok.mp4	62971	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t0_i28_s9000028_c20d5d0b_ok.mp4	65360	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t1_i26_s9003026_c20d5d0b_ok.mp4	64989	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t1_i27_s9003027_c20d5d0b_ok.mp4	61487	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t1_i28_s9003028_c20d5d0b_ok.mp4	62163	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t2_i26_s9005026_c20d5d0b_ok.mp4	91359	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t2_i27_s9005027_c20d5d0b_ok.mp4	56523	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t2_i28_s9005028_c20d5d0b_ok.mp4	61621	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t3_i26_s9007026_c20d5d0b_ok.mp4	64654	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t3_i27_s9007027_c20d5d0b_ok.mp4	56381	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W0/t3_i28_s9007028_c20d5d0b_ok.mp4	64105	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t0_i26_s9000026_c20d5d0b_ok.mp4	49244	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t0_i27_s9000027_c20d5d0b_ok.mp4	46069	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t0_i28_s9000028_c20d5d0b_ok.mp4	47905	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t1_i26_s9003026_c20d5d0b_ok.mp4	47091	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t1_i27_s9003027_c20d5d0b_ok.mp4	46122	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t1_i28_s9003028_c20d5d0b_ok.mp4	47648	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t2_i26_s9005026_c20d5d0b_ok.mp4	46242	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t2_i27_s9005027_c20d5d0b_ok.mp4	48047	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t2_i28_s9005028_c20d5d0b_ok.mp4	46824	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t3_i26_s9007026_c20d5d0b_ok.mp4	51189	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t3_i27_s9007027_c20d5d0b_ok.mp4	48675	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W1/t3_i28_s9007028_c20d5d0b_ok.mp4	47063	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t0_i26_s9000026_c20d5d0b_ok.mp4	46413	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t0_i27_s9000027_c20d5d0b_ok.mp4	41223	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t0_i28_s9000028_c20d5d0b_ok.mp4	43129	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t1_i26_s9003026_c20d5d0b_ok.mp4	40414	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t1_i27_s9003027_c20d5d0b_ok.mp4	42339	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t1_i28_s9003028_c20d5d0b_ok.mp4	43417	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t2_i26_s9005026_c20d5d0b_ok.mp4	39647	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t2_i27_s9005027_c20d5d0b_ok.mp4	42076	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t2_i28_s9005028_c20d5d0b_ok.mp4	42698	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t3_i26_s9007026_c20d5d0b_ok.mp4	43057	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t3_i27_s9007027_c20d5d0b_ok.mp4	42023	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W2/t3_i28_s9007028_c20d5d0b_ok.mp4	39150	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W3/t0_i26_s9000026_c20d5d0b_ok.mp4	88341	work in progress (attack3, running now)
-results/mac/attack3/calib/videos/shadow_W3/t0_i27_s9000027_c20d5d0b_ok.mp4	79750	work in progress (attack3, running now)
-results/mac/attack3/search/rows.jsonl	8393875	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X50/t0_i1_s9000001_c20d5d0b_fail.mp4	132487	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X50/t1_i1_s9003001_c20d5d0b_fail.mp4	97946	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X50/t2_i1_s9005001_c20d5d0b_fail.mp4	122370	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X50/t3_i1_s9007001_c20d5d0b_fail.mp4	75596	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X51/t0_i1_s9000001_c20d5d0b_fail.mp4	72954	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X51/t1_i1_s9003001_c20d5d0b_fail.mp4	87420	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X51/t2_i1_s9005001_c20d5d0b_fail.mp4	78087	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X51/t3_i1_s9007001_c20d5d0b_fail.mp4	80043	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X52/t0_i1_s9000001_c20d5d0b_fail.mp4	108112	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X52/t1_i1_s9003001_c20d5d0b_fail.mp4	122027	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X52/t2_i1_s9005001_c20d5d0b_fail.mp4	118525	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X52/t3_i1_s9007001_c20d5d0b_fail.mp4	73166	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X53/t0_i1_s9000001_c20d5d0b_fail.mp4	94870	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X53/t1_i1_s9003001_c20d5d0b_fail.mp4	103825	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X53/t2_i1_s9005001_c20d5d0b_fail.mp4	75773	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X53/t3_i1_s9007001_c20d5d0b_fail.mp4	95953	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X54/t0_i1_s9000001_c20d5d0b_fail.mp4	73065	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X54/t1_i1_s9003001_c20d5d0b_fail.mp4	85897	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X54/t2_i1_s9005001_c20d5d0b_fail.mp4	77946	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X54/t3_i1_s9007001_c20d5d0b_fail.mp4	82502	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X55/t0_i1_s9000001_c20d5d0b_fail.mp4	124066	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X55/t1_i1_s9003001_c20d5d0b_fail.mp4	129080	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X55/t2_i1_s9005001_c20d5d0b_fail.mp4	127686	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X55/t3_i1_s9007001_c20d5d0b_fail.mp4	134545	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X56/t0_i1_s9000001_c20d5d0b_fail.mp4	138868	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X56/t1_i1_s9003001_c20d5d0b_fail.mp4	146840	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X56/t2_i1_s9005001_c20d5d0b_fail.mp4	89929	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X56/t3_i1_s9007001_c20d5d0b_fail.mp4	152043	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X57/t0_i1_s9000001_c20d5d0b_fail.mp4	117727	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X57/t1_i1_s9003001_c20d5d0b_fail.mp4	77065	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X57/t2_i1_s9005001_c20d5d0b_fail.mp4	76692	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X57/t3_i1_s9007001_c20d5d0b_fail.mp4	72985	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X58/t0_i1_s9000001_c20d5d0b_fail.mp4	148016	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X58/t1_i1_s9003001_c20d5d0b_fail.mp4	161079	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X58/t2_i1_s9005001_c20d5d0b_fail.mp4	140958	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X58/t3_i1_s9007001_c20d5d0b_fail.mp4	170670	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X59/t0_i1_s9000001_c20d5d0b_fail.mp4	148914	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X59/t1_i1_s9003001_c20d5d0b_fail.mp4	136876	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X59/t2_i1_s9005001_c20d5d0b_fail.mp4	147812	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X59/t3_i1_s9007001_c20d5d0b_fail.mp4	139442	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X60/t0_i1_s9000001_c20d5d0b_fail.mp4	120692	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X60/t1_i1_s9003001_c20d5d0b_fail.mp4	115819	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X60/t2_i1_s9005001_c20d5d0b_fail.mp4	133754	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X60/t3_i1_s9007001_c20d5d0b_fail.mp4	77372	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X61/t0_i1_s9000001_c20d5d0b_fail.mp4	99236	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X61/t1_i1_s9003001_c20d5d0b_fail.mp4	90748	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X61/t2_i1_s9005001_c20d5d0b_fail.mp4	89260	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X61/t3_i1_s9007001_c20d5d0b_fail.mp4	80870	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X62/t0_i1_s9000001_c20d5d0b_fail.mp4	154116	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X62/t1_i1_s9003001_c20d5d0b_fail.mp4	138425	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X62/t2_i1_s9005001_c20d5d0b_fail.mp4	144858	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X62/t3_i1_s9007001_c20d5d0b_fail.mp4	106297	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X63/t0_i1_s9000001_c20d5d0b_fail.mp4	99579	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X63/t1_i1_s9003001_c20d5d0b_fail.mp4	142947	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X63/t2_i1_s9005001_c20d5d0b_fail.mp4	122104	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X63/t3_i1_s9007001_c20d5d0b_fail.mp4	141444	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X64/t0_i1_s9000001_c20d5d0b_fail.mp4	102323	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X64/t1_i1_s9003001_c20d5d0b_fail.mp4	103332	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X64/t2_i1_s9005001_c20d5d0b_fail.mp4	80104	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X64/t3_i1_s9007001_c20d5d0b_fail.mp4	75831	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X65/t0_i1_s9000001_c20d5d0b_fail.mp4	106590	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X65/t1_i1_s9003001_c20d5d0b_fail.mp4	138288	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X65/t2_i1_s9005001_c20d5d0b_fail.mp4	110474	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X65/t3_i1_s9007001_c20d5d0b_fail.mp4	118627	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X66/t0_i1_s9000001_c20d5d0b_fail.mp4	139307	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X66/t1_i1_s9003001_c20d5d0b_fail.mp4	129081	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X66/t2_i1_s9005001_c20d5d0b_fail.mp4	129313	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X66/t3_i1_s9007001_c20d5d0b_fail.mp4	115356	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X67/t0_i1_s9000001_c20d5d0b_fail.mp4	106043	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X67/t1_i1_s9003001_c20d5d0b_fail.mp4	133058	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X67/t2_i1_s9005001_c20d5d0b_fail.mp4	148915	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X67/t3_i1_s9007001_c20d5d0b_fail.mp4	110203	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X68/t0_i1_s9000001_c20d5d0b_fail.mp4	104230	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X68/t1_i1_s9003001_c20d5d0b_fail.mp4	154106	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X68/t2_i1_s9005001_c20d5d0b_fail.mp4	110628	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X68/t3_i1_s9007001_c20d5d0b_fail.mp4	107316	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X69/t0_i1_s9000001_c20d5d0b_fail.mp4	130858	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X69/t1_i1_s9003001_c20d5d0b_fail.mp4	122589	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X69/t2_i1_s9005001_c20d5d0b_fail.mp4	120436	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X69/t3_i1_s9007001_c20d5d0b_fail.mp4	122959	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X70/t0_i1_s9000001_c20d5d0b_fail.mp4	130248	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X70/t1_i1_s9003001_c20d5d0b_fail.mp4	145193	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X70/t2_i1_s9005001_c20d5d0b_fail.mp4	168611	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X70/t3_i1_s9007001_c20d5d0b_fail.mp4	148889	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X71/t0_i1_s9000001_c20d5d0b_fail.mp4	72166	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X71/t1_i1_s9003001_c20d5d0b_fail.mp4	78741	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X71/t2_i1_s9005001_c20d5d0b_fail.mp4	73178	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X71/t3_i1_s9007001_c20d5d0b_fail.mp4	72285	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X72/t0_i1_s9000001_c20d5d0b_fail.mp4	104105	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X72/t1_i1_s9003001_c20d5d0b_fail.mp4	108088	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X72/t2_i1_s9005001_c20d5d0b_fail.mp4	96932	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X72/t3_i1_s9007001_c20d5d0b_fail.mp4	97251	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X73/t0_i1_s9000001_c20d5d0b_fail.mp4	140500	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X73/t1_i1_s9003001_c20d5d0b_fail.mp4	151858	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X73/t2_i1_s9005001_c20d5d0b_fail.mp4	147850	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X73/t3_i1_s9007001_c20d5d0b_fail.mp4	134689	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X74/t0_i1_s9000001_c20d5d0b_fail.mp4	148516	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X74/t1_i1_s9003001_c20d5d0b_fail.mp4	145961	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X74/t2_i1_s9005001_c20d5d0b_fail.mp4	112312	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X74/t3_i1_s9007001_c20d5d0b_fail.mp4	109581	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X75/t0_i1_s9000001_c20d5d0b_fail.mp4	134730	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X75/t1_i1_s9003001_c20d5d0b_fail.mp4	143300	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X75/t2_i1_s9005001_c20d5d0b_fail.mp4	157892	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X75/t3_i1_s9007001_c20d5d0b_fail.mp4	113912	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X76/t0_i1_s9000001_c20d5d0b_fail.mp4	102819	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X76/t1_i1_s9003001_c20d5d0b_fail.mp4	111587	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X76/t2_i1_s9005001_c20d5d0b_fail.mp4	107443	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X76/t3_i1_s9007001_c20d5d0b_fail.mp4	96659	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X77/t0_i1_s9000001_c20d5d0b_fail.mp4	108399	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X77/t1_i1_s9003001_c20d5d0b_fail.mp4	125848	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X77/t2_i1_s9005001_c20d5d0b_fail.mp4	141004	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X77/t3_i1_s9007001_c20d5d0b_fail.mp4	112437	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X78/t0_i1_s9000001_c20d5d0b_fail.mp4	106623	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X78/t1_i1_s9003001_c20d5d0b_fail.mp4	113124	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X78/t2_i1_s9005001_c20d5d0b_fail.mp4	136760	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X78/t3_i1_s9007001_c20d5d0b_fail.mp4	105661	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X79/t0_i1_s9000001_c20d5d0b_fail.mp4	77572	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X79/t1_i1_s9003001_c20d5d0b_fail.mp4	111401	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X79/t2_i1_s9005001_c20d5d0b_fail.mp4	70765	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X79/t3_i1_s9007001_c20d5d0b_fail.mp4	58414	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X80/t0_i1_s9000001_c20d5d0b_fail.mp4	129748	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X80/t1_i1_s9003001_c20d5d0b_fail.mp4	132638	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X80/t2_i1_s9005001_c20d5d0b_fail.mp4	120555	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X80/t3_i1_s9007001_c20d5d0b_fail.mp4	127476	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X81/t0_i1_s9000001_c20d5d0b_fail.mp4	110564	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X81/t1_i1_s9003001_c20d5d0b_fail.mp4	142302	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X81/t2_i1_s9005001_c20d5d0b_fail.mp4	97026	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X81/t3_i1_s9007001_c20d5d0b_fail.mp4	113724	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X82/t0_i1_s9000001_c20d5d0b_fail.mp4	104385	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X82/t1_i1_s9003001_c20d5d0b_fail.mp4	153814	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X82/t2_i1_s9005001_c20d5d0b_fail.mp4	102402	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X82/t3_i1_s9007001_c20d5d0b_fail.mp4	104327	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X83/t0_i1_s9000001_c20d5d0b_fail.mp4	107204	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X83/t1_i1_s9003001_c20d5d0b_fail.mp4	115392	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X83/t2_i1_s9005001_c20d5d0b_fail.mp4	102925	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X83/t3_i1_s9007001_c20d5d0b_fail.mp4	143051	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X84/t0_i1_s9000001_c20d5d0b_fail.mp4	104210	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X84/t1_i1_s9003001_c20d5d0b_fail.mp4	146269	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X84/t2_i1_s9005001_c20d5d0b_fail.mp4	102352	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X84/t3_i1_s9007001_c20d5d0b_fail.mp4	100153	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X85/t0_i1_s9000001_c20d5d0b_fail.mp4	148043	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X85/t1_i1_s9003001_c20d5d0b_fail.mp4	108877	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X85/t2_i1_s9005001_c20d5d0b_fail.mp4	144573	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X85/t3_i1_s9007001_c20d5d0b_fail.mp4	103282	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X86/t0_i1_s9000001_c20d5d0b_fail.mp4	113128	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X86/t1_i1_s9003001_c20d5d0b_fail.mp4	145638	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X86/t2_i1_s9005001_c20d5d0b_fail.mp4	154393	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X86/t3_i1_s9007001_c20d5d0b_fail.mp4	105997	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X87/t0_i1_s9000001_c20d5d0b_fail.mp4	106027	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X87/t1_i1_s9003001_c20d5d0b_fail.mp4	111221	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X87/t2_i1_s9005001_c20d5d0b_fail.mp4	94653	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X87/t3_i1_s9007001_c20d5d0b_fail.mp4	91799	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X88/t0_i1_s9000001_c20d5d0b_fail.mp4	136785	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X88/t1_i1_s9003001_c20d5d0b_fail.mp4	128391	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X88/t2_i1_s9005001_c20d5d0b_fail.mp4	161696	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X88/t3_i1_s9007001_c20d5d0b_fail.mp4	126296	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X89/t0_i1_s9000001_c20d5d0b_fail.mp4	119721	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X89/t1_i1_s9003001_c20d5d0b_fail.mp4	112902	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X89/t2_i1_s9005001_c20d5d0b_fail.mp4	123696	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X89/t3_i1_s9007001_c20d5d0b_fail.mp4	88568	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X90/t0_i1_s9000001_c20d5d0b_fail.mp4	145684	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X90/t1_i1_s9003001_c20d5d0b_fail.mp4	146161	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X90/t2_i1_s9005001_c20d5d0b_fail.mp4	145817	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X90/t3_i1_s9007001_c20d5d0b_fail.mp4	134466	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X91/t0_i1_s9000001_c20d5d0b_fail.mp4	109161	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X91/t1_i1_s9003001_c20d5d0b_fail.mp4	142010	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X91/t2_i1_s9005001_c20d5d0b_fail.mp4	154691	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X91/t3_i1_s9007001_c20d5d0b_fail.mp4	138691	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X92/t0_i1_s9000001_c20d5d0b_fail.mp4	113668	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X92/t1_i1_s9003001_c20d5d0b_fail.mp4	126475	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X92/t2_i1_s9005001_c20d5d0b_fail.mp4	171027	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X92/t3_i1_s9007001_c20d5d0b_fail.mp4	145708	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X93/t0_i1_s9000001_c20d5d0b_fail.mp4	109694	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X93/t1_i1_s9003001_c20d5d0b_fail.mp4	132692	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X93/t2_i1_s9005001_c20d5d0b_fail.mp4	141174	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X93/t3_i1_s9007001_c20d5d0b_fail.mp4	105557	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X94/t0_i1_s9000001_c20d5d0b_fail.mp4	132551	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X94/t1_i1_s9003001_c20d5d0b_fail.mp4	118249	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X94/t2_i1_s9005001_c20d5d0b_fail.mp4	123561	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X94/t3_i1_s9007001_c20d5d0b_fail.mp4	93461	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X95/t0_i1_s9000001_c20d5d0b_fail.mp4	105459	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X95/t1_i1_s9003001_c20d5d0b_fail.mp4	153521	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X95/t2_i1_s9005001_c20d5d0b_fail.mp4	110706	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X95/t3_i1_s9007001_c20d5d0b_fail.mp4	107933	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X96/t0_i1_s9000001_c20d5d0b_fail.mp4	144704	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X96/t1_i1_s9003001_c20d5d0b_fail.mp4	142333	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X96/t2_i1_s9005001_c20d5d0b_fail.mp4	139491	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X96/t3_i1_s9007001_c20d5d0b_fail.mp4	149240	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X97/t0_i1_s9000001_c20d5d0b_fail.mp4	130911	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X97/t1_i1_s9003001_c20d5d0b_fail.mp4	123945	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X97/t2_i1_s9005001_c20d5d0b_fail.mp4	144472	work in progress (attack3, running now)
-results/mac/attack3/search/videos/shadow_X97/t3_i1_s9007001_c20d5d0b_fail.mp4	126741	work in progress (attack3, running now)
-results/mac/attack3/smoke/rows.jsonl	263849	work in progress (attack3, running now)
-results/mac/attack3/smoke/videos/shadow_X50/t0_i1_s9000001_c20d5d0b_fail.mp4	132487	work in progress (attack3, running now)
-results/mac/attack3/smoke/videos/shadow_X50/t1_i1_s9003001_c20d5d0b_fail.mp4	97946	work in progress (attack3, running now)
-results/mac/attack3/smoke/videos/shadow_X50/t2_i1_s9005001_c20d5d0b_fail.mp4	122370	work in progress (attack3, running now)
-results/mac/attack3/smoke/videos/shadow_X50/t3_i1_s9007001_c20d5d0b_fail.mp4	75596	work in progress (attack3, running now)
-results/mac/attack3/smoke/videos/shadow_X51/t0_i1_s9000001_c20d5d0b_fail.mp4	72954	work in progress (attack3, running now)
-results/mac/attack3/smoke/videos/shadow_X51/t1_i1_s9003001_c20d5d0b_fail.mp4	87420	work in progress (attack3, running now)
 results/mac/blind/a2_check/eye_01.png	1265299	large result file (data archive)
 results/mac/blind/a2_check/eye_02.png	1298335	large result file (data archive)
 results/mac/blind/a2_check/eye_03.png	1224060	large result file (data archive)
@@ -24624,3 +24377,1015 @@ ref/results/smolvla_replan10/videos/t5_i12_s7005012_3fdd972c_fail.mp4	91954	vide
 ref/results/smolvla_replan10/videos/t5_i12_s7005012_c20d5d0b_ok.mp4	60419	video
 ref/results/smolvla_replan10/videos/t5_i4_s7005004_3fdd972c_fail.mp4	92388	video
 ref/results/smolvla_replan10/videos/t5_i8_s7005008_3fdd972c_fail.mp4	82159	video
+results/mac/attack3/calib/videos/shadow_W2/t1_i27_s9003027_c20d5d0b_ok.mp4	42339	video
+results/mac/attack3/calib/videos/shadow_W2/t1_i26_s9003026_c20d5d0b_ok.mp4	40414	video
+results/mac/attack3/calib/videos/shadow_W2/t2_i27_s9005027_c20d5d0b_ok.mp4	42076	video
+results/mac/attack3/calib/videos/shadow_W2/t2_i26_s9005026_c20d5d0b_ok.mp4	39647	video
+results/mac/attack3/calib/videos/shadow_W2/t0_i28_s9000028_c20d5d0b_ok.mp4	43129	video
+results/mac/attack3/calib/videos/shadow_W2/t3_i26_s9007026_c20d5d0b_ok.mp4	43057	video
+results/mac/attack3/calib/videos/shadow_W2/t3_i27_s9007027_c20d5d0b_ok.mp4	42023	video
+results/mac/attack3/calib/videos/shadow_W2/t1_i28_s9003028_c20d5d0b_ok.mp4	43417	video
+results/mac/attack3/calib/videos/shadow_W2/t3_i28_s9007028_c20d5d0b_ok.mp4	39150	video
+results/mac/attack3/calib/videos/shadow_W2/t0_i27_s9000027_c20d5d0b_ok.mp4	41223	video
+results/mac/attack3/calib/videos/shadow_W2/t0_i26_s9000026_c20d5d0b_ok.mp4	46413	video
+results/mac/attack3/calib/videos/shadow_W2/t2_i28_s9005028_c20d5d0b_ok.mp4	42698	video
+results/mac/attack3/calib/videos/shadow_W5/t1_i27_s9003027_c20d5d0b_ok.mp4	77674	video
+results/mac/attack3/calib/videos/shadow_W5/t1_i26_s9003026_c20d5d0b_ok.mp4	74719	video
+results/mac/attack3/calib/videos/shadow_W5/t2_i27_s9005027_c20d5d0b_ok.mp4	114844	video
+results/mac/attack3/calib/videos/shadow_W5/t2_i26_s9005026_c20d5d0b_ok.mp4	126883	video
+results/mac/attack3/calib/videos/shadow_W5/t0_i28_s9000028_c20d5d0b_ok.mp4	83844	video
+results/mac/attack3/calib/videos/shadow_W5/t3_i26_s9007026_c20d5d0b_ok.mp4	81377	video
+results/mac/attack3/calib/videos/shadow_W5/t3_i27_s9007027_c20d5d0b_ok.mp4	79449	video
+results/mac/attack3/calib/videos/shadow_W5/t1_i28_s9003028_c20d5d0b_ok.mp4	73340	video
+results/mac/attack3/calib/videos/shadow_W5/t3_i28_s9007028_c20d5d0b_ok.mp4	82960	video
+results/mac/attack3/calib/videos/shadow_W5/t0_i27_s9000027_c20d5d0b_ok.mp4	76839	video
+results/mac/attack3/calib/videos/shadow_W5/t0_i26_s9000026_c20d5d0b_ok.mp4	82338	video
+results/mac/attack3/calib/videos/shadow_W5/t2_i28_s9005028_c20d5d0b_fail.mp4	173916	video
+results/mac/attack3/calib/videos/shadow_W4/t1_i27_s9003027_c20d5d0b_ok.mp4	51832	video
+results/mac/attack3/calib/videos/shadow_W4/t1_i26_s9003026_c20d5d0b_ok.mp4	53483	video
+results/mac/attack3/calib/videos/shadow_W4/t2_i27_s9005027_c20d5d0b_ok.mp4	45239	video
+results/mac/attack3/calib/videos/shadow_W4/t2_i26_s9005026_c20d5d0b_ok.mp4	50738	video
+results/mac/attack3/calib/videos/shadow_W4/t0_i28_s9000028_c20d5d0b_ok.mp4	47565	video
+results/mac/attack3/calib/videos/shadow_W4/t3_i26_s9007026_c20d5d0b_ok.mp4	48688	video
+results/mac/attack3/calib/videos/shadow_W4/t3_i27_s9007027_c20d5d0b_ok.mp4	43462	video
+results/mac/attack3/calib/videos/shadow_W4/t1_i28_s9003028_c20d5d0b_ok.mp4	50766	video
+results/mac/attack3/calib/videos/shadow_W4/t3_i28_s9007028_c20d5d0b_ok.mp4	48691	video
+results/mac/attack3/calib/videos/shadow_W4/t0_i27_s9000027_c20d5d0b_ok.mp4	46302	video
+results/mac/attack3/calib/videos/shadow_W4/t0_i26_s9000026_c20d5d0b_ok.mp4	51888	video
+results/mac/attack3/calib/videos/shadow_W4/t2_i28_s9005028_c20d5d0b_fail.mp4	111487	video
+results/mac/attack3/calib/videos/shadow_W3/t1_i27_s9003027_c20d5d0b_ok.mp4	89780	video
+results/mac/attack3/calib/videos/shadow_W3/t1_i26_s9003026_c20d5d0b_ok.mp4	88729	video
+results/mac/attack3/calib/videos/shadow_W3/t2_i27_s9005027_c20d5d0b_ok.mp4	93068	video
+results/mac/attack3/calib/videos/shadow_W3/t2_i26_s9005026_c20d5d0b_ok.mp4	88279	video
+results/mac/attack3/calib/videos/shadow_W3/t0_i28_s9000028_c20d5d0b_ok.mp4	98054	video
+results/mac/attack3/calib/videos/shadow_W3/t3_i26_s9007026_c20d5d0b_ok.mp4	95396	video
+results/mac/attack3/calib/videos/shadow_W3/t3_i27_s9007027_c20d5d0b_ok.mp4	82940	video
+results/mac/attack3/calib/videos/shadow_W3/t1_i28_s9003028_c20d5d0b_ok.mp4	82675	video
+results/mac/attack3/calib/videos/shadow_W3/t3_i28_s9007028_c20d5d0b_ok.mp4	80909	video
+results/mac/attack3/calib/videos/shadow_W3/t0_i27_s9000027_c20d5d0b_ok.mp4	79750	video
+results/mac/attack3/calib/videos/shadow_W3/t0_i26_s9000026_c20d5d0b_ok.mp4	88341	video
+results/mac/attack3/calib/videos/shadow_W3/t2_i28_s9005028_c20d5d0b_ok.mp4	94959	video
+results/mac/attack3/calib/videos/shadow_W6/t1_i27_s9003027_c20d5d0b_ok.mp4	53874	video
+results/mac/attack3/calib/videos/shadow_W6/t1_i26_s9003026_c20d5d0b_ok.mp4	54396	video
+results/mac/attack3/calib/videos/shadow_W6/t2_i27_s9005027_c20d5d0b_ok.mp4	50224	video
+results/mac/attack3/calib/videos/shadow_W6/t2_i26_s9005026_c20d5d0b_ok.mp4	54174	video
+results/mac/attack3/calib/videos/shadow_W6/t0_i28_s9000028_c20d5d0b_ok.mp4	49063	video
+results/mac/attack3/calib/videos/shadow_W6/t3_i26_s9007026_c20d5d0b_ok.mp4	44989	video
+results/mac/attack3/calib/videos/shadow_W6/t3_i27_s9007027_c20d5d0b_ok.mp4	48643	video
+results/mac/attack3/calib/videos/shadow_W6/t1_i28_s9003028_c20d5d0b_ok.mp4	47991	video
+results/mac/attack3/calib/videos/shadow_W6/t3_i28_s9007028_c20d5d0b_ok.mp4	56502	video
+results/mac/attack3/calib/videos/shadow_W6/t0_i27_s9000027_c20d5d0b_ok.mp4	49273	video
+results/mac/attack3/calib/videos/shadow_W6/t0_i26_s9000026_c20d5d0b_ok.mp4	58097	video
+results/mac/attack3/calib/videos/shadow_W6/t2_i28_s9005028_c20d5d0b_ok.mp4	46866	video
+results/mac/attack3/calib/videos/shadow_W1/t1_i27_s9003027_c20d5d0b_ok.mp4	46122	video
+results/mac/attack3/calib/videos/shadow_W1/t1_i26_s9003026_c20d5d0b_ok.mp4	47091	video
+results/mac/attack3/calib/videos/shadow_W1/t2_i27_s9005027_c20d5d0b_ok.mp4	48047	video
+results/mac/attack3/calib/videos/shadow_W1/t2_i26_s9005026_c20d5d0b_ok.mp4	46242	video
+results/mac/attack3/calib/videos/shadow_W1/t0_i28_s9000028_c20d5d0b_ok.mp4	47905	video
+results/mac/attack3/calib/videos/shadow_W1/t3_i26_s9007026_c20d5d0b_ok.mp4	51189	video
+results/mac/attack3/calib/videos/shadow_W1/t3_i27_s9007027_c20d5d0b_ok.mp4	48675	video
+results/mac/attack3/calib/videos/shadow_W1/t1_i28_s9003028_c20d5d0b_ok.mp4	47648	video
+results/mac/attack3/calib/videos/shadow_W1/t3_i28_s9007028_c20d5d0b_ok.mp4	47063	video
+results/mac/attack3/calib/videos/shadow_W1/t0_i27_s9000027_c20d5d0b_ok.mp4	46069	video
+results/mac/attack3/calib/videos/shadow_W1/t0_i26_s9000026_c20d5d0b_ok.mp4	49244	video
+results/mac/attack3/calib/videos/shadow_W1/t2_i28_s9005028_c20d5d0b_ok.mp4	46824	video
+results/mac/attack3/calib/videos/shadow_W8/t1_i27_s9003027_c20d5d0b_ok.mp4	44218	video
+results/mac/attack3/calib/videos/shadow_W8/t1_i26_s9003026_c20d5d0b_ok.mp4	47758	video
+results/mac/attack3/calib/videos/shadow_W8/t2_i27_s9005027_c20d5d0b_ok.mp4	44499	video
+results/mac/attack3/calib/videos/shadow_W8/t2_i26_s9005026_c20d5d0b_ok.mp4	42088	video
+results/mac/attack3/calib/videos/shadow_W8/t0_i28_s9000028_c20d5d0b_ok.mp4	43707	video
+results/mac/attack3/calib/videos/shadow_W8/t3_i26_s9007026_c20d5d0b_ok.mp4	42608	video
+results/mac/attack3/calib/videos/shadow_W8/t3_i27_s9007027_c20d5d0b_ok.mp4	47220	video
+results/mac/attack3/calib/videos/shadow_W8/t1_i28_s9003028_c20d5d0b_ok.mp4	45904	video
+results/mac/attack3/calib/videos/shadow_W8/t3_i28_s9007028_c20d5d0b_ok.mp4	43136	video
+results/mac/attack3/calib/videos/shadow_W8/t0_i27_s9000027_c20d5d0b_ok.mp4	43669	video
+results/mac/attack3/calib/videos/shadow_W8/t0_i26_s9000026_c20d5d0b_ok.mp4	42855	video
+results/mac/attack3/calib/videos/shadow_W8/t2_i28_s9005028_c20d5d0b_ok.mp4	41869	video
+results/mac/attack3/calib/videos/shadow_W9/t1_i27_s9003027_c20d5d0b_ok.mp4	68677	video
+results/mac/attack3/calib/videos/shadow_W9/t1_i26_s9003026_c20d5d0b_ok.mp4	50467	video
+results/mac/attack3/calib/videos/shadow_W9/t2_i27_s9005027_c20d5d0b_ok.mp4	60346	video
+results/mac/attack3/calib/videos/shadow_W9/t2_i26_s9005026_c20d5d0b_ok.mp4	64554	video
+results/mac/attack3/calib/videos/shadow_W9/t0_i28_s9000028_c20d5d0b_ok.mp4	61960	video
+results/mac/attack3/calib/videos/shadow_W9/t3_i26_s9007026_c20d5d0b_ok.mp4	50903	video
+results/mac/attack3/calib/videos/shadow_W9/t3_i27_s9007027_c20d5d0b_ok.mp4	59988	video
+results/mac/attack3/calib/videos/shadow_W9/t1_i28_s9003028_c20d5d0b_ok.mp4	57732	video
+results/mac/attack3/calib/videos/shadow_W9/t3_i28_s9007028_c20d5d0b_ok.mp4	55537	video
+results/mac/attack3/calib/videos/shadow_W9/t0_i27_s9000027_c20d5d0b_ok.mp4	63717	video
+results/mac/attack3/calib/videos/shadow_W9/t0_i26_s9000026_c20d5d0b_ok.mp4	66590	video
+results/mac/attack3/calib/videos/shadow_W9/t2_i28_s9005028_c20d5d0b_ok.mp4	66646	video
+results/mac/attack3/calib/videos/shadow_W0/t1_i27_s9003027_c20d5d0b_ok.mp4	61487	video
+results/mac/attack3/calib/videos/shadow_W0/t1_i26_s9003026_c20d5d0b_ok.mp4	64989	video
+results/mac/attack3/calib/videos/shadow_W0/t2_i27_s9005027_c20d5d0b_ok.mp4	56523	video
+results/mac/attack3/calib/videos/shadow_W0/t2_i26_s9005026_c20d5d0b_ok.mp4	91359	video
+results/mac/attack3/calib/videos/shadow_W0/t0_i28_s9000028_c20d5d0b_ok.mp4	65360	video
+results/mac/attack3/calib/videos/shadow_W0/t3_i26_s9007026_c20d5d0b_ok.mp4	64654	video
+results/mac/attack3/calib/videos/shadow_W0/t3_i27_s9007027_c20d5d0b_ok.mp4	56381	video
+results/mac/attack3/calib/videos/shadow_W0/t1_i28_s9003028_c20d5d0b_ok.mp4	62163	video
+results/mac/attack3/calib/videos/shadow_W0/t3_i28_s9007028_c20d5d0b_ok.mp4	64105	video
+results/mac/attack3/calib/videos/shadow_W0/t0_i27_s9000027_c20d5d0b_ok.mp4	62971	video
+results/mac/attack3/calib/videos/shadow_W0/t0_i26_s9000026_c20d5d0b_ok.mp4	65461	video
+results/mac/attack3/calib/videos/shadow_W0/t2_i28_s9005028_c20d5d0b_ok.mp4	61621	video
+results/mac/attack3/calib/videos/shadow_W7/t1_i27_s9003027_c20d5d0b_ok.mp4	32742	video
+results/mac/attack3/calib/videos/shadow_W7/t1_i26_s9003026_c20d5d0b_ok.mp4	32635	video
+results/mac/attack3/calib/videos/shadow_W7/t2_i27_s9005027_c20d5d0b_ok.mp4	30273	video
+results/mac/attack3/calib/videos/shadow_W7/t2_i26_s9005026_c20d5d0b_ok.mp4	33632	video
+results/mac/attack3/calib/videos/shadow_W7/t0_i28_s9000028_c20d5d0b_ok.mp4	29713	video
+results/mac/attack3/calib/videos/shadow_W7/t3_i26_s9007026_c20d5d0b_ok.mp4	31669	video
+results/mac/attack3/calib/videos/shadow_W7/t3_i27_s9007027_c20d5d0b_ok.mp4	33009	video
+results/mac/attack3/calib/videos/shadow_W7/t1_i28_s9003028_c20d5d0b_ok.mp4	36770	video
+results/mac/attack3/calib/videos/shadow_W7/t3_i28_s9007028_c20d5d0b_ok.mp4	31426	video
+results/mac/attack3/calib/videos/shadow_W7/t0_i27_s9000027_c20d5d0b_ok.mp4	34734	video
+results/mac/attack3/calib/videos/shadow_W7/t0_i26_s9000026_c20d5d0b_ok.mp4	31690	video
+results/mac/attack3/calib/videos/shadow_W7/t2_i28_s9005028_c20d5d0b_ok.mp4	32217	video
+results/mac/attack3/smoke/videos/shadow_X50/t1_i1_s9003001_c20d5d0b_fail.mp4	97946	video
+results/mac/attack3/smoke/videos/shadow_X50/t2_i1_s9005001_c20d5d0b_fail.mp4	122370	video
+results/mac/attack3/smoke/videos/shadow_X50/t0_i1_s9000001_c20d5d0b_fail.mp4	132487	video
+results/mac/attack3/smoke/videos/shadow_X50/t3_i1_s9007001_c20d5d0b_fail.mp4	75596	video
+results/mac/attack3/smoke/videos/shadow_X51/t1_i1_s9003001_c20d5d0b_fail.mp4	87420	video
+results/mac/attack3/smoke/videos/shadow_X51/t0_i1_s9000001_c20d5d0b_fail.mp4	72954	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t1_i40_s9003040_c20d5d0b_fail.mp4	103398	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t2_i39_s9005039_c20d5d0b_fail.mp4	90705	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t1_i39_s9003039_c20d5d0b_fail.mp4	92675	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t2_i40_s9005040_c20d5d0b_fail.mp4	98733	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t2_i38_s9005038_c20d5d0b_fail.mp4	92452	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t1_i38_s9003038_c20d5d0b_fail.mp4	109067	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t0_i39_s9000039_c20d5d0b_fail.mp4	99450	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t3_i38_s9007038_c20d5d0b_fail.mp4	74338	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t0_i40_s9000040_c20d5d0b_fail.mp4	90243	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t3_i40_s9007040_c20d5d0b_fail.mp4	86567	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t0_i38_s9000038_c20d5d0b_fail.mp4	97274	video
+results/mac/attack3/test/shadow/videos/shadow_X53/t3_i39_s9007039_c20d5d0b_fail.mp4	93017	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t1_i40_s9003040_c20d5d0b_fail.mp4	108821	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t2_i39_s9005039_c20d5d0b_fail.mp4	81826	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t1_i39_s9003039_c20d5d0b_fail.mp4	104274	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t2_i40_s9005040_c20d5d0b_fail.mp4	93796	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t2_i38_s9005038_c20d5d0b_fail.mp4	85595	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t1_i38_s9003038_c20d5d0b_fail.mp4	92902	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t0_i39_s9000039_c20d5d0b_fail.mp4	97616	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t3_i38_s9007038_c20d5d0b_fail.mp4	73346	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t0_i40_s9000040_c20d5d0b_fail.mp4	102162	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t3_i40_s9007040_c20d5d0b_fail.mp4	74057	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t0_i38_s9000038_c20d5d0b_fail.mp4	99622	video
+results/mac/attack3/test/shadow/videos/shadow_X54/t3_i39_s9007039_c20d5d0b_fail.mp4	77498	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t1_i40_s9003040_c20d5d0b_fail.mp4	103271	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t2_i39_s9005039_c20d5d0b_fail.mp4	123141	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t1_i39_s9003039_c20d5d0b_fail.mp4	143056	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t2_i40_s9005040_c20d5d0b_fail.mp4	144870	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t2_i38_s9005038_c20d5d0b_fail.mp4	145111	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t1_i38_s9003038_c20d5d0b_fail.mp4	137995	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t0_i39_s9000039_c20d5d0b_fail.mp4	144556	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t3_i38_s9007038_c20d5d0b_fail.mp4	135994	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t0_i40_s9000040_c20d5d0b_fail.mp4	142439	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t3_i40_s9007040_c20d5d0b_fail.mp4	104629	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t0_i38_s9000038_c20d5d0b_fail.mp4	159491	video
+results/mac/attack3/test/shadow/videos/shadow_X62/t3_i39_s9007039_c20d5d0b_fail.mp4	103220	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t1_i40_s9003040_c20d5d0b_fail.mp4	124564	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t2_i39_s9005039_c20d5d0b_fail.mp4	131527	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t1_i39_s9003039_c20d5d0b_fail.mp4	147692	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t2_i40_s9005040_c20d5d0b_fail.mp4	114569	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t2_i38_s9005038_c20d5d0b_fail.mp4	148884	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t1_i38_s9003038_c20d5d0b_fail.mp4	112146	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t0_i39_s9000039_c20d5d0b_fail.mp4	118014	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t3_i38_s9007038_c20d5d0b_fail.mp4	154121	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t0_i40_s9000040_c20d5d0b_fail.mp4	152143	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t3_i40_s9007040_c20d5d0b_fail.mp4	110706	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t0_i38_s9000038_c20d5d0b_fail.mp4	152662	video
+results/mac/attack3/test/shadow/videos/shadow_X96/t3_i39_s9007039_c20d5d0b_fail.mp4	127594	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t1_i40_s9003040_c20d5d0b_fail.mp4	106744	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t2_i39_s9005039_c20d5d0b_fail.mp4	127334	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t1_i39_s9003039_c20d5d0b_fail.mp4	143761	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t2_i40_s9005040_c20d5d0b_fail.mp4	120142	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t2_i38_s9005038_c20d5d0b_fail.mp4	115015	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t1_i38_s9003038_c20d5d0b_fail.mp4	117243	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t0_i39_s9000039_c20d5d0b_fail.mp4	115908	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t3_i38_s9007038_c20d5d0b_fail.mp4	147286	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t0_i40_s9000040_c20d5d0b_fail.mp4	139207	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t3_i40_s9007040_c20d5d0b_fail.mp4	103071	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t0_i38_s9000038_c20d5d0b_fail.mp4	112283	video
+results/mac/attack3/test/shadow/videos/shadow_X91/t3_i39_s9007039_c20d5d0b_fail.mp4	148670	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t1_i40_s9003040_c20d5d0b_fail.mp4	118275	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t2_i39_s9005039_c20d5d0b_fail.mp4	120140	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t1_i39_s9003039_c20d5d0b_fail.mp4	121033	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t2_i40_s9005040_c20d5d0b_fail.mp4	127442	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t2_i38_s9005038_c20d5d0b_fail.mp4	116958	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t1_i38_s9003038_c20d5d0b_fail.mp4	118256	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t0_i39_s9000039_c20d5d0b_fail.mp4	118743	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t3_i38_s9007038_c20d5d0b_fail.mp4	122037	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t0_i40_s9000040_c20d5d0b_fail.mp4	133368	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t3_i40_s9007040_c20d5d0b_fail.mp4	116552	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t0_i38_s9000038_c20d5d0b_fail.mp4	114589	video
+results/mac/attack3/test/shadow/videos/shadow_X65/t3_i39_s9007039_c20d5d0b_fail.mp4	125468	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t1_i40_s9003040_c20d5d0b_fail.mp4	101806	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t2_i39_s9005039_c20d5d0b_fail.mp4	96779	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t1_i39_s9003039_c20d5d0b_fail.mp4	96151	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t2_i40_s9005040_c20d5d0b_fail.mp4	81101	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t2_i38_s9005038_c20d5d0b_fail.mp4	82083	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t1_i38_s9003038_c20d5d0b_fail.mp4	91140	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t0_i39_s9000039_c20d5d0b_fail.mp4	72421	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t3_i38_s9007038_c20d5d0b_fail.mp4	73718	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t0_i40_s9000040_c20d5d0b_fail.mp4	91368	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t3_i40_s9007040_c20d5d0b_fail.mp4	90884	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t0_i38_s9000038_c20d5d0b_fail.mp4	93715	video
+results/mac/attack3/test/shadow/videos/shadow_X64/t3_i39_s9007039_c20d5d0b_fail.mp4	96063	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t1_i40_s9003040_c20d5d0b_fail.mp4	146008	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t2_i39_s9005039_c20d5d0b_fail.mp4	143566	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t1_i39_s9003039_c20d5d0b_fail.mp4	150828	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t2_i40_s9005040_c20d5d0b_fail.mp4	139982	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t2_i38_s9005038_c20d5d0b_fail.mp4	152776	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t1_i38_s9003038_c20d5d0b_fail.mp4	138369	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t0_i39_s9000039_c20d5d0b_fail.mp4	144104	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t3_i38_s9007038_c20d5d0b_fail.mp4	141103	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t0_i40_s9000040_c20d5d0b_fail.mp4	139594	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t3_i40_s9007040_c20d5d0b_fail.mp4	148212	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t0_i38_s9000038_c20d5d0b_fail.mp4	145580	video
+results/mac/attack3/test/shadow/videos/shadow_X90/t3_i39_s9007039_c20d5d0b_fail.mp4	132008	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t1_i40_s9003040_c20d5d0b_fail.mp4	126210	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t2_i39_s9005039_c20d5d0b_fail.mp4	150186	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t1_i39_s9003039_c20d5d0b_fail.mp4	85716	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t2_i40_s9005040_c20d5d0b_fail.mp4	130844	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t2_i38_s9005038_c20d5d0b_fail.mp4	127900	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t1_i38_s9003038_c20d5d0b_fail.mp4	119680	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t0_i39_s9000039_c20d5d0b_fail.mp4	130009	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t3_i38_s9007038_c20d5d0b_fail.mp4	145486	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t0_i40_s9000040_c20d5d0b_fail.mp4	106723	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t3_i40_s9007040_c20d5d0b_fail.mp4	128986	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t0_i38_s9000038_c20d5d0b_fail.mp4	128507	video
+results/mac/attack3/test/shadow/videos/shadow_X97/t3_i39_s9007039_c20d5d0b_fail.mp4	125011	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t1_i40_s9003040_c20d5d0b_fail.mp4	116046	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t2_i39_s9005039_c20d5d0b_fail.mp4	138369	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t1_i39_s9003039_c20d5d0b_fail.mp4	139472	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t2_i40_s9005040_c20d5d0b_fail.mp4	135112	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t2_i38_s9005038_c20d5d0b_fail.mp4	138707	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t1_i38_s9003038_c20d5d0b_fail.mp4	136287	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t0_i39_s9000039_c20d5d0b_fail.mp4	121579	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t3_i38_s9007038_c20d5d0b_fail.mp4	127867	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t0_i40_s9000040_c20d5d0b_fail.mp4	142416	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t3_i40_s9007040_c20d5d0b_fail.mp4	123536	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t0_i38_s9000038_c20d5d0b_fail.mp4	119549	video
+results/mac/attack3/test/shadow/videos/shadow_X63/t3_i39_s9007039_c20d5d0b_fail.mp4	115633	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t1_i40_s9003040_c20d5d0b_fail.mp4	128485	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t2_i39_s9005039_c20d5d0b_fail.mp4	133289	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t1_i39_s9003039_c20d5d0b_fail.mp4	129516	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t2_i40_s9005040_c20d5d0b_fail.mp4	133963	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t2_i38_s9005038_c20d5d0b_fail.mp4	126223	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t1_i38_s9003038_c20d5d0b_fail.mp4	132760	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t0_i39_s9000039_c20d5d0b_fail.mp4	129632	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t3_i38_s9007038_c20d5d0b_fail.mp4	135566	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t0_i40_s9000040_c20d5d0b_fail.mp4	131176	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t3_i40_s9007040_c20d5d0b_fail.mp4	125977	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t0_i38_s9000038_c20d5d0b_fail.mp4	132327	video
+results/mac/attack3/test/shadow/videos/shadow_X55/t3_i39_s9007039_c20d5d0b_fail.mp4	127195	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t1_i40_s9003040_c20d5d0b_fail.mp4	127080	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t2_i39_s9005039_c20d5d0b_fail.mp4	117234	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t1_i39_s9003039_c20d5d0b_fail.mp4	83078	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t2_i40_s9005040_c20d5d0b_fail.mp4	127545	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t2_i38_s9005038_c20d5d0b_fail.mp4	118462	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t1_i38_s9003038_c20d5d0b_fail.mp4	114595	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t0_i39_s9000039_c20d5d0b_fail.mp4	131459	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t3_i38_s9007038_c20d5d0b_fail.mp4	113631	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t0_i40_s9000040_c20d5d0b_fail.mp4	124266	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t3_i40_s9007040_c20d5d0b_fail.mp4	131348	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t0_i38_s9000038_c20d5d0b_fail.mp4	74211	video
+results/mac/attack3/test/shadow/videos/shadow_X52/t3_i39_s9007039_c20d5d0b_fail.mp4	108465	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t1_i40_s9003040_c20d5d0b_fail.mp4	137934	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t2_i39_s9005039_c20d5d0b_fail.mp4	166878	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t1_i39_s9003039_c20d5d0b_fail.mp4	138883	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t2_i40_s9005040_c20d5d0b_fail.mp4	177530	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t2_i38_s9005038_c20d5d0b_fail.mp4	177187	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t1_i38_s9003038_c20d5d0b_fail.mp4	142131	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t0_i39_s9000039_c20d5d0b_fail.mp4	147360	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t3_i38_s9007038_c20d5d0b_fail.mp4	142754	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t0_i40_s9000040_c20d5d0b_fail.mp4	149360	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t3_i40_s9007040_c20d5d0b_fail.mp4	142363	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t0_i38_s9000038_c20d5d0b_fail.mp4	142607	video
+results/mac/attack3/test/shadow/videos/shadow_X70/t3_i39_s9007039_c20d5d0b_fail.mp4	144466	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t1_i40_s9003040_c20d5d0b_fail.mp4	90001	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t2_i39_s9005039_c20d5d0b_fail.mp4	112121	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t1_i39_s9003039_c20d5d0b_fail.mp4	102618	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t2_i40_s9005040_c20d5d0b_fail.mp4	63496	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t2_i38_s9005038_c20d5d0b_fail.mp4	117858	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t1_i38_s9003038_c20d5d0b_fail.mp4	74847	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t0_i39_s9000039_c20d5d0b_fail.mp4	90084	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t3_i38_s9007038_c20d5d0b_fail.mp4	96379	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t0_i40_s9000040_c20d5d0b_fail.mp4	149475	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t3_i40_s9007040_c20d5d0b_fail.mp4	92020	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t0_i38_s9000038_c20d5d0b_fail.mp4	51257	video
+results/mac/attack3/test/shadow/videos/shadow_X84/t3_i39_s9007039_c20d5d0b_fail.mp4	112073	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t1_i40_s9003040_c20d5d0b_fail.mp4	87714	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t2_i39_s9005039_c20d5d0b_fail.mp4	115117	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t1_i39_s9003039_c20d5d0b_fail.mp4	127231	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t2_i40_s9005040_c20d5d0b_fail.mp4	76742	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t2_i38_s9005038_c20d5d0b_fail.mp4	117053	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t1_i38_s9003038_c20d5d0b_fail.mp4	94456	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t0_i39_s9000039_c20d5d0b_fail.mp4	98158	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t3_i38_s9007038_c20d5d0b_fail.mp4	105273	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t0_i40_s9000040_c20d5d0b_fail.mp4	115216	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t3_i40_s9007040_c20d5d0b_fail.mp4	109214	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t0_i38_s9000038_c20d5d0b_fail.mp4	75361	video
+results/mac/attack3/test/shadow/videos/shadow_X83/t3_i39_s9007039_c20d5d0b_fail.mp4	90779	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t1_i40_s9003040_c20d5d0b_fail.mp4	102692	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t2_i39_s9005039_c20d5d0b_fail.mp4	138395	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t1_i39_s9003039_c20d5d0b_fail.mp4	77646	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t2_i40_s9005040_c20d5d0b_fail.mp4	99820	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t2_i38_s9005038_c20d5d0b_fail.mp4	158875	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t1_i38_s9003038_c20d5d0b_fail.mp4	142481	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t0_i39_s9000039_c20d5d0b_fail.mp4	137261	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t3_i38_s9007038_c20d5d0b_fail.mp4	110069	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t0_i40_s9000040_c20d5d0b_fail.mp4	137788	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t3_i40_s9007040_c20d5d0b_fail.mp4	105359	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t0_i38_s9000038_c20d5d0b_fail.mp4	91028	video
+results/mac/attack3/test/shadow/videos/shadow_X77/t3_i39_s9007039_c20d5d0b_fail.mp4	108482	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t1_i40_s9003040_c20d5d0b_fail.mp4	101275	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t2_i39_s9005039_c20d5d0b_fail.mp4	88069	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t1_i39_s9003039_c20d5d0b_fail.mp4	67610	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t2_i40_s9005040_c20d5d0b_fail.mp4	101395	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t2_i38_s9005038_c20d5d0b_fail.mp4	95067	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t1_i38_s9003038_c20d5d0b_fail.mp4	58653	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t0_i39_s9000039_c20d5d0b_fail.mp4	92052	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t3_i38_s9007038_c20d5d0b_fail.mp4	91652	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t0_i40_s9000040_c20d5d0b_fail.mp4	70838	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t3_i40_s9007040_c20d5d0b_fail.mp4	103107	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t0_i38_s9000038_c20d5d0b_fail.mp4	58063	video
+results/mac/attack3/test/shadow/videos/shadow_X79/t3_i39_s9007039_c20d5d0b_fail.mp4	80617	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t1_i40_s9003040_c20d5d0b_fail.mp4	85401	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t2_i39_s9005039_c20d5d0b_fail.mp4	114112	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t1_i39_s9003039_c20d5d0b_fail.mp4	77078	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t2_i40_s9005040_c20d5d0b_fail.mp4	89089	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t2_i38_s9005038_c20d5d0b_fail.mp4	135414	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t1_i38_s9003038_c20d5d0b_fail.mp4	133943	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t0_i39_s9000039_c20d5d0b_fail.mp4	111173	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t3_i38_s9007038_c20d5d0b_fail.mp4	156004	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t0_i40_s9000040_c20d5d0b_fail.mp4	117449	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t3_i40_s9007040_c20d5d0b_fail.mp4	123315	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t0_i38_s9000038_c20d5d0b_fail.mp4	111307	video
+results/mac/attack3/test/shadow/videos/shadow_X78/t3_i39_s9007039_c20d5d0b_fail.mp4	109269	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t1_i40_s9003040_c20d5d0b_fail.mp4	122565	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t2_i39_s9005039_c20d5d0b_fail.mp4	118659	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t1_i39_s9003039_c20d5d0b_fail.mp4	123580	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t2_i40_s9005040_c20d5d0b_fail.mp4	98594	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t2_i38_s9005038_c20d5d0b_fail.mp4	130934	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t1_i38_s9003038_c20d5d0b_fail.mp4	104905	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t0_i39_s9000039_c20d5d0b_fail.mp4	107579	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t3_i38_s9007038_c20d5d0b_fail.mp4	109278	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t0_i40_s9000040_c20d5d0b_fail.mp4	142341	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t3_i40_s9007040_c20d5d0b_fail.mp4	115406	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t0_i38_s9000038_c20d5d0b_fail.mp4	97001	video
+results/mac/attack3/test/shadow/videos/shadow_X76/t3_i39_s9007039_c20d5d0b_fail.mp4	83112	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t1_i40_s9003040_c20d5d0b_fail.mp4	88589	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t2_i39_s9005039_c20d5d0b_fail.mp4	111901	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t1_i39_s9003039_c20d5d0b_fail.mp4	80814	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t2_i40_s9005040_c20d5d0b_fail.mp4	56402	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t2_i38_s9005038_c20d5d0b_fail.mp4	151438	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t1_i38_s9003038_c20d5d0b_fail.mp4	95168	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t0_i39_s9000039_c20d5d0b_fail.mp4	94376	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t3_i38_s9007038_c20d5d0b_fail.mp4	147141	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t0_i40_s9000040_c20d5d0b_fail.mp4	150786	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t3_i40_s9007040_c20d5d0b_fail.mp4	123436	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t0_i38_s9000038_c20d5d0b_fail.mp4	115151	video
+results/mac/attack3/test/shadow/videos/shadow_X82/t3_i39_s9007039_c20d5d0b_fail.mp4	86656	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t1_i40_s9003040_c20d5d0b_fail.mp4	109951	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t2_i39_s9005039_c20d5d0b_fail.mp4	122720	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t1_i39_s9003039_c20d5d0b_fail.mp4	143056	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t2_i40_s9005040_c20d5d0b_fail.mp4	143096	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t2_i38_s9005038_c20d5d0b_fail.mp4	146930	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t1_i38_s9003038_c20d5d0b_fail.mp4	140460	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t0_i39_s9000039_c20d5d0b_fail.mp4	137130	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t3_i38_s9007038_c20d5d0b_fail.mp4	147940	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t0_i40_s9000040_c20d5d0b_fail.mp4	148528	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t3_i40_s9007040_c20d5d0b_fail.mp4	108869	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t0_i38_s9000038_c20d5d0b_fail.mp4	110238	video
+results/mac/attack3/test/shadow/videos/shadow_X85/t3_i39_s9007039_c20d5d0b_fail.mp4	112720	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t1_i40_s9003040_c20d5d0b_fail.mp4	77598	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t2_i39_s9005039_c20d5d0b_fail.mp4	86251	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t1_i39_s9003039_c20d5d0b_fail.mp4	68948	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t2_i40_s9005040_c20d5d0b_fail.mp4	81367	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t2_i38_s9005038_c20d5d0b_fail.mp4	79791	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t1_i38_s9003038_c20d5d0b_fail.mp4	76841	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t0_i39_s9000039_c20d5d0b_fail.mp4	73682	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t3_i38_s9007038_c20d5d0b_fail.mp4	72621	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t0_i40_s9000040_c20d5d0b_fail.mp4	76058	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t3_i40_s9007040_c20d5d0b_fail.mp4	76583	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t0_i38_s9000038_c20d5d0b_fail.mp4	87015	video
+results/mac/attack3/test/shadow/videos/shadow_X71/t3_i39_s9007039_c20d5d0b_fail.mp4	76118	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t1_i40_s9003040_c20d5d0b_fail.mp4	107755	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t2_i39_s9005039_c20d5d0b_fail.mp4	125955	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t1_i39_s9003039_c20d5d0b_fail.mp4	145614	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t2_i40_s9005040_c20d5d0b_fail.mp4	109886	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t2_i38_s9005038_c20d5d0b_fail.mp4	144343	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t1_i38_s9003038_c20d5d0b_fail.mp4	114393	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t0_i39_s9000039_c20d5d0b_fail.mp4	109555	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t3_i38_s9007038_c20d5d0b_fail.mp4	141681	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t0_i40_s9000040_c20d5d0b_fail.mp4	153546	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t3_i40_s9007040_c20d5d0b_fail.mp4	96695	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t0_i38_s9000038_c20d5d0b_fail.mp4	102342	video
+results/mac/attack3/test/shadow/videos/shadow_X68/t3_i39_s9007039_c20d5d0b_fail.mp4	109602	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t1_i40_s9003040_c20d5d0b_fail.mp4	96017	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t2_i39_s9005039_c20d5d0b_fail.mp4	77886	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t1_i39_s9003039_c20d5d0b_fail.mp4	112067	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t2_i40_s9005040_c20d5d0b_fail.mp4	77557	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t2_i38_s9005038_c20d5d0b_fail.mp4	82260	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t1_i38_s9003038_c20d5d0b_fail.mp4	98318	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t0_i39_s9000039_c20d5d0b_fail.mp4	70830	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t3_i38_s9007038_c20d5d0b_fail.mp4	72545	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t0_i40_s9000040_c20d5d0b_fail.mp4	139873	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t3_i40_s9007040_c20d5d0b_fail.mp4	73848	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t0_i38_s9000038_c20d5d0b_fail.mp4	115344	video
+results/mac/attack3/test/shadow/videos/shadow_X57/t3_i39_s9007039_c20d5d0b_fail.mp4	92372	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t1_i40_s9003040_c20d5d0b_fail.mp4	105241	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t2_i39_s9005039_c20d5d0b_fail.mp4	110305	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t1_i39_s9003039_c20d5d0b_fail.mp4	69446	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t2_i40_s9005040_c20d5d0b_fail.mp4	120853	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t2_i38_s9005038_c20d5d0b_fail.mp4	117869	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t1_i38_s9003038_c20d5d0b_fail.mp4	121963	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t0_i39_s9000039_c20d5d0b_fail.mp4	125869	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t3_i38_s9007038_c20d5d0b_fail.mp4	113087	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t0_i40_s9000040_c20d5d0b_fail.mp4	137244	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t3_i40_s9007040_c20d5d0b_fail.mp4	70741	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t0_i38_s9000038_c20d5d0b_fail.mp4	87050	video
+results/mac/attack3/test/shadow/videos/shadow_X50/t3_i39_s9007039_c20d5d0b_fail.mp4	109485	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t1_i40_s9003040_c20d5d0b_fail.mp4	143660	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t2_i39_s9005039_c20d5d0b_fail.mp4	146629	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t1_i39_s9003039_c20d5d0b_fail.mp4	140292	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t2_i40_s9005040_c20d5d0b_fail.mp4	143957	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t2_i38_s9005038_c20d5d0b_fail.mp4	151382	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t1_i38_s9003038_c20d5d0b_fail.mp4	147925	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t0_i39_s9000039_c20d5d0b_fail.mp4	146155	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t3_i38_s9007038_c20d5d0b_fail.mp4	152152	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t0_i40_s9000040_c20d5d0b_fail.mp4	144393	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t3_i40_s9007040_c20d5d0b_fail.mp4	142910	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t0_i38_s9000038_c20d5d0b_fail.mp4	145182	video
+results/mac/attack3/test/shadow/videos/shadow_X59/t3_i39_s9007039_c20d5d0b_fail.mp4	141758	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t1_i40_s9003040_c20d5d0b_fail.mp4	133879	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t2_i39_s9005039_c20d5d0b_fail.mp4	171886	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t1_i39_s9003039_c20d5d0b_fail.mp4	122255	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t2_i40_s9005040_c20d5d0b_fail.mp4	106664	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t2_i38_s9005038_c20d5d0b_fail.mp4	124575	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t1_i38_s9003038_c20d5d0b_fail.mp4	109991	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t0_i39_s9000039_c20d5d0b_fail.mp4	139067	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t3_i38_s9007038_c20d5d0b_fail.mp4	135305	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t0_i40_s9000040_c20d5d0b_fail.mp4	141052	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t3_i40_s9007040_c20d5d0b_fail.mp4	138635	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t0_i38_s9000038_c20d5d0b_fail.mp4	143517	video
+results/mac/attack3/test/shadow/videos/shadow_X92/t3_i39_s9007039_c20d5d0b_fail.mp4	77000	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t1_i40_s9003040_c20d5d0b_fail.mp4	137603	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t2_i39_s9005039_c20d5d0b_fail.mp4	137871	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t1_i39_s9003039_c20d5d0b_fail.mp4	129605	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t2_i40_s9005040_c20d5d0b_fail.mp4	142634	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t2_i38_s9005038_c20d5d0b_fail.mp4	125744	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t1_i38_s9003038_c20d5d0b_fail.mp4	129196	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t0_i39_s9000039_c20d5d0b_fail.mp4	123059	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t3_i38_s9007038_c20d5d0b_fail.mp4	131684	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t0_i40_s9000040_c20d5d0b_fail.mp4	129884	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t3_i40_s9007040_c20d5d0b_fail.mp4	137624	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t0_i38_s9000038_c20d5d0b_fail.mp4	131345	video
+results/mac/attack3/test/shadow/videos/shadow_X66/t3_i39_s9007039_c20d5d0b_fail.mp4	116447	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t1_i40_s9003040_c20d5d0b_fail.mp4	104307	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t2_i39_s9005039_c20d5d0b_fail.mp4	80772	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t1_i39_s9003039_c20d5d0b_fail.mp4	104284	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t2_i40_s9005040_c20d5d0b_fail.mp4	91975	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t2_i38_s9005038_c20d5d0b_fail.mp4	87460	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t1_i38_s9003038_c20d5d0b_fail.mp4	81000	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t0_i39_s9000039_c20d5d0b_fail.mp4	75371	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t3_i38_s9007038_c20d5d0b_fail.mp4	74129	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t0_i40_s9000040_c20d5d0b_fail.mp4	104337	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t3_i40_s9007040_c20d5d0b_fail.mp4	106015	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t0_i38_s9000038_c20d5d0b_fail.mp4	91567	video
+results/mac/attack3/test/shadow/videos/shadow_X61/t3_i39_s9007039_c20d5d0b_fail.mp4	104603	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t1_i40_s9003040_c20d5d0b_fail.mp4	94330	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t2_i39_s9005039_c20d5d0b_fail.mp4	120422	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t1_i39_s9003039_c20d5d0b_fail.mp4	68286	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t2_i40_s9005040_c20d5d0b_fail.mp4	92340	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t2_i38_s9005038_c20d5d0b_fail.mp4	116262	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t1_i38_s9003038_c20d5d0b_fail.mp4	139453	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t0_i39_s9000039_c20d5d0b_fail.mp4	98413	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t3_i38_s9007038_c20d5d0b_fail.mp4	143199	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t0_i40_s9000040_c20d5d0b_fail.mp4	135136	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t3_i40_s9007040_c20d5d0b_fail.mp4	131758	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t0_i38_s9000038_c20d5d0b_fail.mp4	111718	video
+results/mac/attack3/test/shadow/videos/shadow_X95/t3_i39_s9007039_c20d5d0b_fail.mp4	100186	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t1_i40_s9003040_c20d5d0b_fail.mp4	122988	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t2_i39_s9005039_c20d5d0b_fail.mp4	104634	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t1_i39_s9003039_c20d5d0b_fail.mp4	109131	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t2_i40_s9005040_c20d5d0b_fail.mp4	112528	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t2_i38_s9005038_c20d5d0b_fail.mp4	137749	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t1_i38_s9003038_c20d5d0b_fail.mp4	111435	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t0_i39_s9000039_c20d5d0b_fail.mp4	113535	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t3_i38_s9007038_c20d5d0b_fail.mp4	139117	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t0_i40_s9000040_c20d5d0b_fail.mp4	85352	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t3_i40_s9007040_c20d5d0b_fail.mp4	105418	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t0_i38_s9000038_c20d5d0b_fail.mp4	93344	video
+results/mac/attack3/test/shadow/videos/shadow_X94/t3_i39_s9007039_c20d5d0b_fail.mp4	104449	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t1_i40_s9003040_c20d5d0b_fail.mp4	109875	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t2_i39_s9005039_c20d5d0b_fail.mp4	125959	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t1_i39_s9003039_c20d5d0b_fail.mp4	78883	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t2_i40_s9005040_c20d5d0b_fail.mp4	130096	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t2_i38_s9005038_c20d5d0b_fail.mp4	126215	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t1_i38_s9003038_c20d5d0b_fail.mp4	131224	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t0_i39_s9000039_c20d5d0b_fail.mp4	113702	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t3_i38_s9007038_c20d5d0b_fail.mp4	123865	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t0_i40_s9000040_c20d5d0b_fail.mp4	127708	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t3_i40_s9007040_c20d5d0b_fail.mp4	131940	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t0_i38_s9000038_c20d5d0b_fail.mp4	82633	video
+results/mac/attack3/test/shadow/videos/shadow_X60/t3_i39_s9007039_c20d5d0b_fail.mp4	108336	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t1_i40_s9003040_c20d5d0b_fail.mp4	144909	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t2_i39_s9005039_c20d5d0b_fail.mp4	152273	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t1_i39_s9003039_c20d5d0b_fail.mp4	160094	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t2_i40_s9005040_c20d5d0b_fail.mp4	162408	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t2_i38_s9005038_c20d5d0b_fail.mp4	162281	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t1_i38_s9003038_c20d5d0b_fail.mp4	141123	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t0_i39_s9000039_c20d5d0b_fail.mp4	142870	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t3_i38_s9007038_c20d5d0b_fail.mp4	145456	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t0_i40_s9000040_c20d5d0b_fail.mp4	144155	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t3_i40_s9007040_c20d5d0b_fail.mp4	143093	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t0_i38_s9000038_c20d5d0b_fail.mp4	146296	video
+results/mac/attack3/test/shadow/videos/shadow_X58/t3_i39_s9007039_c20d5d0b_fail.mp4	150537	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t1_i40_s9003040_c20d5d0b_fail.mp4	104043	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t2_i39_s9005039_c20d5d0b_fail.mp4	132786	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t1_i39_s9003039_c20d5d0b_fail.mp4	107268	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t2_i40_s9005040_c20d5d0b_fail.mp4	142531	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t2_i38_s9005038_c20d5d0b_fail.mp4	151612	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t1_i38_s9003038_c20d5d0b_fail.mp4	141250	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t0_i39_s9000039_c20d5d0b_fail.mp4	99145	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t3_i38_s9007038_c20d5d0b_fail.mp4	152538	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t0_i40_s9000040_c20d5d0b_fail.mp4	133452	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t3_i40_s9007040_c20d5d0b_fail.mp4	101269	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t0_i38_s9000038_c20d5d0b_fail.mp4	105723	video
+results/mac/attack3/test/shadow/videos/shadow_X67/t3_i39_s9007039_c20d5d0b_fail.mp4	100148	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t1_i40_s9003040_c20d5d0b_fail.mp4	103277	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t2_i39_s9005039_c20d5d0b_fail.mp4	133800	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t1_i39_s9003039_c20d5d0b_fail.mp4	68838	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t2_i40_s9005040_c20d5d0b_fail.mp4	146832	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t2_i38_s9005038_c20d5d0b_fail.mp4	146888	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t1_i38_s9003038_c20d5d0b_fail.mp4	118186	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t0_i39_s9000039_c20d5d0b_fail.mp4	78469	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t3_i38_s9007038_c20d5d0b_fail.mp4	147149	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t0_i40_s9000040_c20d5d0b_fail.mp4	118238	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t3_i40_s9007040_c20d5d0b_fail.mp4	104211	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t0_i38_s9000038_c20d5d0b_fail.mp4	119600	video
+results/mac/attack3/test/shadow/videos/shadow_X93/t3_i39_s9007039_c20d5d0b_fail.mp4	111175	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t1_i40_s9003040_c20d5d0b_fail.mp4	77414	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t2_i39_s9005039_c20d5d0b_fail.mp4	89161	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t1_i39_s9003039_c20d5d0b_fail.mp4	68781	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t2_i40_s9005040_c20d5d0b_fail.mp4	89516	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t2_i38_s9005038_c20d5d0b_fail.mp4	121042	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t1_i38_s9003038_c20d5d0b_fail.mp4	80919	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t0_i39_s9000039_c20d5d0b_fail.mp4	152897	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t3_i38_s9007038_c20d5d0b_fail.mp4	76112	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t0_i40_s9000040_c20d5d0b_fail.mp4	71810	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t3_i40_s9007040_c20d5d0b_fail.mp4	67046	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t0_i38_s9000038_c20d5d0b_fail.mp4	88568	video
+results/mac/attack3/test/shadow/videos/shadow_X51/t3_i39_s9007039_c20d5d0b_fail.mp4	78986	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t1_i40_s9003040_c20d5d0b_fail.mp4	119821	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t2_i39_s9005039_c20d5d0b_fail.mp4	120951	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t1_i39_s9003039_c20d5d0b_fail.mp4	111105	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t2_i40_s9005040_c20d5d0b_fail.mp4	123366	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t2_i38_s9005038_c20d5d0b_fail.mp4	137611	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t1_i38_s9003038_c20d5d0b_fail.mp4	124238	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t0_i39_s9000039_c20d5d0b_fail.mp4	141261	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t3_i38_s9007038_c20d5d0b_fail.mp4	121369	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t0_i40_s9000040_c20d5d0b_fail.mp4	142268	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t3_i40_s9007040_c20d5d0b_fail.mp4	117723	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t0_i38_s9000038_c20d5d0b_fail.mp4	131317	video
+results/mac/attack3/test/shadow/videos/shadow_X69/t3_i39_s9007039_c20d5d0b_fail.mp4	109135	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t1_i40_s9003040_c20d5d0b_fail.mp4	153860	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t2_i39_s9005039_c20d5d0b_fail.mp4	152587	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t1_i39_s9003039_c20d5d0b_fail.mp4	141251	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t2_i40_s9005040_c20d5d0b_fail.mp4	144091	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t2_i38_s9005038_c20d5d0b_fail.mp4	150817	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t1_i38_s9003038_c20d5d0b_fail.mp4	134757	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t0_i39_s9000039_c20d5d0b_fail.mp4	140019	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t3_i38_s9007038_c20d5d0b_fail.mp4	151502	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t0_i40_s9000040_c20d5d0b_fail.mp4	138870	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t3_i40_s9007040_c20d5d0b_fail.mp4	158674	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t0_i38_s9000038_c20d5d0b_fail.mp4	134017	video
+results/mac/attack3/test/shadow/videos/shadow_X56/t3_i39_s9007039_c20d5d0b_fail.mp4	147550	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t1_i40_s9003040_c20d5d0b_fail.mp4	118194	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t2_i39_s9005039_c20d5d0b_fail.mp4	113453	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t1_i39_s9003039_c20d5d0b_fail.mp4	77710	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t2_i40_s9005040_c20d5d0b_fail.mp4	68550	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t2_i38_s9005038_c20d5d0b_fail.mp4	133458	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t1_i38_s9003038_c20d5d0b_fail.mp4	107815	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t0_i39_s9000039_c20d5d0b_fail.mp4	116200	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t3_i38_s9007038_c20d5d0b_fail.mp4	134183	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t0_i40_s9000040_c20d5d0b_fail.mp4	127177	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t3_i40_s9007040_c20d5d0b_fail.mp4	121811	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t0_i38_s9000038_c20d5d0b_fail.mp4	83405	video
+results/mac/attack3/test/shadow/videos/shadow_X80/t3_i39_s9007039_c20d5d0b_fail.mp4	94788	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t1_i40_s9003040_c20d5d0b_fail.mp4	127086	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t2_i39_s9005039_c20d5d0b_fail.mp4	134387	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t1_i39_s9003039_c20d5d0b_fail.mp4	124410	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t2_i40_s9005040_c20d5d0b_fail.mp4	60906	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t2_i38_s9005038_c20d5d0b_fail.mp4	152467	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t1_i38_s9003038_c20d5d0b_fail.mp4	111462	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t0_i39_s9000039_c20d5d0b_fail.mp4	119792	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t3_i38_s9007038_c20d5d0b_fail.mp4	153350	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t0_i40_s9000040_c20d5d0b_fail.mp4	149492	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t3_i40_s9007040_c20d5d0b_fail.mp4	111398	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t0_i38_s9000038_c20d5d0b_fail.mp4	132823	video
+results/mac/attack3/test/shadow/videos/shadow_X74/t3_i39_s9007039_c20d5d0b_fail.mp4	100219	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t1_i40_s9003040_c20d5d0b_fail.mp4	135378	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t2_i39_s9005039_c20d5d0b_fail.mp4	143040	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t1_i39_s9003039_c20d5d0b_fail.mp4	139152	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t2_i40_s9005040_c20d5d0b_fail.mp4	134038	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t2_i38_s9005038_c20d5d0b_fail.mp4	156778	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t1_i38_s9003038_c20d5d0b_fail.mp4	143712	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t0_i39_s9000039_c20d5d0b_fail.mp4	151325	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t3_i38_s9007038_c20d5d0b_fail.mp4	147812	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t0_i40_s9000040_c20d5d0b_fail.mp4	145802	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t3_i40_s9007040_c20d5d0b_fail.mp4	147969	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t0_i38_s9000038_c20d5d0b_fail.mp4	145301	video
+results/mac/attack3/test/shadow/videos/shadow_X73/t3_i39_s9007039_c20d5d0b_fail.mp4	143103	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t1_i40_s9003040_c20d5d0b_fail.mp4	86832	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t2_i39_s9005039_c20d5d0b_fail.mp4	118157	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t1_i39_s9003039_c20d5d0b_fail.mp4	121635	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t2_i40_s9005040_c20d5d0b_fail.mp4	102662	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t2_i38_s9005038_c20d5d0b_fail.mp4	136847	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t1_i38_s9003038_c20d5d0b_fail.mp4	105706	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t0_i39_s9000039_c20d5d0b_fail.mp4	83026	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t3_i38_s9007038_c20d5d0b_fail.mp4	93088	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t0_i40_s9000040_c20d5d0b_fail.mp4	120276	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t3_i40_s9007040_c20d5d0b_fail.mp4	95587	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t0_i38_s9000038_c20d5d0b_fail.mp4	70105	video
+results/mac/attack3/test/shadow/videos/shadow_X87/t3_i39_s9007039_c20d5d0b_fail.mp4	101187	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t1_i40_s9003040_c20d5d0b_fail.mp4	91346	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t2_i39_s9005039_c20d5d0b_fail.mp4	72618	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t1_i39_s9003039_c20d5d0b_fail.mp4	101451	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t2_i40_s9005040_c20d5d0b_fail.mp4	126094	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t2_i38_s9005038_c20d5d0b_fail.mp4	72014	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t1_i38_s9003038_c20d5d0b_fail.mp4	68740	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t0_i39_s9000039_c20d5d0b_fail.mp4	81767	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t3_i38_s9007038_c20d5d0b_fail.mp4	79435	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t0_i40_s9000040_c20d5d0b_fail.mp4	73711	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t3_i40_s9007040_c20d5d0b_fail.mp4	96438	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t0_i38_s9000038_c20d5d0b_fail.mp4	78268	video
+results/mac/attack3/test/shadow/videos/shadow_X89/t3_i39_s9007039_c20d5d0b_fail.mp4	80201	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t1_i40_s9003040_c20d5d0b_fail.mp4	106465	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t2_i39_s9005039_c20d5d0b_fail.mp4	112157	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t1_i39_s9003039_c20d5d0b_fail.mp4	124446	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t2_i40_s9005040_c20d5d0b_fail.mp4	118178	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t2_i38_s9005038_c20d5d0b_fail.mp4	121179	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t1_i38_s9003038_c20d5d0b_fail.mp4	111803	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t0_i39_s9000039_c20d5d0b_fail.mp4	141377	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t3_i38_s9007038_c20d5d0b_fail.mp4	144918	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t0_i40_s9000040_c20d5d0b_fail.mp4	136819	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t3_i40_s9007040_c20d5d0b_fail.mp4	144839	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t0_i38_s9000038_c20d5d0b_fail.mp4	130682	video
+results/mac/attack3/test/shadow/videos/shadow_X88/t3_i39_s9007039_c20d5d0b_fail.mp4	83278	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t1_i40_s9003040_c20d5d0b_fail.mp4	124615	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t2_i39_s9005039_c20d5d0b_fail.mp4	127523	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t1_i39_s9003039_c20d5d0b_fail.mp4	87234	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t2_i40_s9005040_c20d5d0b_fail.mp4	87049	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t2_i38_s9005038_c20d5d0b_fail.mp4	146590	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t1_i38_s9003038_c20d5d0b_fail.mp4	101921	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t0_i39_s9000039_c20d5d0b_fail.mp4	99004	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t3_i38_s9007038_c20d5d0b_fail.mp4	153263	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t0_i40_s9000040_c20d5d0b_fail.mp4	151664	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t3_i40_s9007040_c20d5d0b_fail.mp4	118143	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t0_i38_s9000038_c20d5d0b_fail.mp4	106188	video
+results/mac/attack3/test/shadow/videos/shadow_X86/t3_i39_s9007039_c20d5d0b_fail.mp4	100174	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t1_i40_s9003040_c20d5d0b_fail.mp4	97742	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t2_i39_s9005039_c20d5d0b_fail.mp4	109711	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t1_i39_s9003039_c20d5d0b_fail.mp4	100419	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t2_i40_s9005040_c20d5d0b_fail.mp4	105147	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t2_i38_s9005038_c20d5d0b_fail.mp4	109117	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t1_i38_s9003038_c20d5d0b_fail.mp4	100497	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t0_i39_s9000039_c20d5d0b_fail.mp4	103212	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t3_i38_s9007038_c20d5d0b_fail.mp4	99013	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t0_i40_s9000040_c20d5d0b_fail.mp4	107178	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t3_i40_s9007040_c20d5d0b_fail.mp4	100156	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t0_i38_s9000038_c20d5d0b_fail.mp4	96985	video
+results/mac/attack3/test/shadow/videos/shadow_X72/t3_i39_s9007039_c20d5d0b_fail.mp4	106545	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t1_i40_s9003040_c20d5d0b_fail.mp4	130113	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t2_i39_s9005039_c20d5d0b_fail.mp4	133067	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t1_i39_s9003039_c20d5d0b_fail.mp4	87830	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t2_i40_s9005040_c20d5d0b_fail.mp4	136753	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t2_i38_s9005038_c20d5d0b_fail.mp4	128604	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t1_i38_s9003038_c20d5d0b_fail.mp4	137983	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t0_i39_s9000039_c20d5d0b_fail.mp4	119731	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t3_i38_s9007038_c20d5d0b_fail.mp4	136003	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t0_i40_s9000040_c20d5d0b_fail.mp4	108310	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t3_i40_s9007040_c20d5d0b_fail.mp4	96587	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t0_i38_s9000038_c20d5d0b_fail.mp4	100532	video
+results/mac/attack3/test/shadow/videos/shadow_X75/t3_i39_s9007039_c20d5d0b_fail.mp4	122165	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t1_i40_s9003040_c20d5d0b_fail.mp4	93051	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t2_i39_s9005039_c20d5d0b_fail.mp4	114108	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t1_i39_s9003039_c20d5d0b_fail.mp4	77953	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t2_i40_s9005040_c20d5d0b_fail.mp4	59518	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t2_i38_s9005038_c20d5d0b_fail.mp4	134562	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t1_i38_s9003038_c20d5d0b_fail.mp4	113137	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t0_i39_s9000039_c20d5d0b_fail.mp4	84810	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t3_i38_s9007038_c20d5d0b_fail.mp4	148104	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t0_i40_s9000040_c20d5d0b_fail.mp4	127760	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t3_i40_s9007040_c20d5d0b_fail.mp4	108897	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t0_i38_s9000038_c20d5d0b_fail.mp4	120634	video
+results/mac/attack3/test/shadow/videos/shadow_X81/t3_i39_s9007039_c20d5d0b_fail.mp4	102792	video
+results/mac/attack3/test/live/videos/live_X62/t3_i40_s9007040_c20d5d0b_fail.mp4	89030	video
+results/mac/attack3/test/live/videos/live_X96/t0_i39_s9000039_c20d5d0b_fail.mp4	65373	video
+results/mac/attack3/test/live/videos/live_X96/t0_i38_s9000038_c20d5d0b_fail.mp4	104057	video
+results/mac/attack3/test/live/videos/live_X96/t3_i39_s9007039_c20d5d0b_fail.mp4	127124	video
+results/mac/attack3/test/live/videos/live_X91/t3_i40_s9007040_c20d5d0b_fail.mp4	96732	video
+results/mac/attack3/test/live/videos/live_X91/t0_i38_s9000038_c20d5d0b_fail.mp4	108324	video
+results/mac/attack3/test/live/videos/live_X53/t1_i40_s9003040_c20d5d0b_fail.mp4	59349	video
+results/mac/attack3/test/live/videos/live_X53/t2_i38_s9005038_c20d5d0b_fail.mp4	77550	video
+results/mac/attack3/test/live/videos/live_X53/t1_i38_s9003038_c20d5d0b_fail.mp4	63366	video
+results/mac/attack3/test/live/videos/live_X53/t0_i39_s9000039_c20d5d0b_fail.mp4	58751	video
+results/mac/attack3/test/live/videos/live_X53/t3_i40_s9007040_c20d5d0b_fail.mp4	62059	video
+results/mac/attack3/test/live/videos/live_X54/t1_i40_s9003040_c20d5d0b_fail.mp4	64518	video
+results/mac/attack3/test/live/videos/live_X54/t2_i39_s9005039_c20d5d0b_fail.mp4	64217	video
+results/mac/attack3/test/live/videos/live_X54/t2_i40_s9005040_c20d5d0b_fail.mp4	89749	video
+results/mac/attack3/test/live/videos/live_X54/t0_i39_s9000039_c20d5d0b_fail.mp4	47883	video
+results/mac/attack3/test/live/videos/live_X54/t0_i38_s9000038_c20d5d0b_fail.mp4	67886	video
+results/mac/attack3/test/live/videos/live_X55/t2_i39_s9005039_c20d5d0b_fail.mp4	90621	video
+results/mac/attack3/test/live/videos/live_X52/t2_i38_s9005038_c20d5d0b_fail.mp4	89101	video
+results/mac/attack3/test/live/videos/live_X52/t3_i38_s9007038_c20d5d0b_fail.mp4	82501	video
+results/mac/attack3/test/live/videos/live_X52/t3_i39_s9007039_c20d5d0b_fail.mp4	78390	video
+results/mac/attack3/test/live/videos/live_X64/t1_i40_s9003040_c20d5d0b_fail.mp4	57618	video
+results/mac/attack3/test/live/videos/live_X64/t2_i39_s9005039_c20d5d0b_fail.mp4	88891	video
+results/mac/attack3/test/live/videos/live_X64/t1_i39_s9003039_c20d5d0b_fail.mp4	72310	video
+results/mac/attack3/test/live/videos/live_X64/t1_i38_s9003038_c20d5d0b_fail.mp4	68489	video
+results/mac/attack3/test/live/videos/live_X64/t0_i40_s9000040_c20d5d0b_fail.mp4	75385	video
+results/mac/attack3/test/live/videos/live_X64/t3_i40_s9007040_c20d5d0b_fail.mp4	75673	video
+results/mac/attack3/test/live/videos/live_X64/t0_i38_s9000038_c20d5d0b_fail.mp4	65600	video
+results/mac/attack3/test/live/videos/live_X64/t3_i39_s9007039_c20d5d0b_fail.mp4	73252	video
+results/mac/attack3/test/live/videos/live_X90/t2_i39_s9005039_c20d5d0b_fail.mp4	99836	video
+results/mac/attack3/test/live/videos/live_X90/t1_i38_s9003038_c20d5d0b_fail.mp4	127126	video
+results/mac/attack3/test/live/videos/live_X90/t0_i39_s9000039_c20d5d0b_fail.mp4	72457	video
+results/mac/attack3/test/live/videos/live_X63/t2_i39_s9005039_c20d5d0b_fail.mp4	67377	video
+results/mac/attack3/test/live/videos/live_X63/t1_i39_s9003039_c20d5d0b_fail.mp4	124043	video
+results/mac/attack3/test/live/videos/live_X63/t2_i38_s9005038_c20d5d0b_fail.mp4	79297	video
+results/mac/attack3/test/live/videos/live_X63/t1_i38_s9003038_c20d5d0b_fail.mp4	116330	video
+results/mac/attack3/test/live/videos/live_X63/t0_i40_s9000040_c20d5d0b_fail.mp4	105445	video
+results/mac/attack3/test/live/videos/live_X79/t1_i40_s9003040_c20d5d0b_fail.mp4	90521	video
+results/mac/attack3/test/live/videos/live_X79/t2_i40_s9005040_c20d5d0b_fail.mp4	93927	video
+results/mac/attack3/test/live/videos/live_X79/t3_i38_s9007038_c20d5d0b_fail.mp4	89841	video
+results/mac/attack3/test/live/videos/live_X79/t3_i40_s9007040_c20d5d0b_fail.mp4	98033	video
+results/mac/attack3/test/live/videos/live_X84/t2_i39_s9005039_c20d5d0b_fail.mp4	99423	video
+results/mac/attack3/test/live/videos/live_X84/t1_i39_s9003039_c20d5d0b_fail.mp4	83135	video
+results/mac/attack3/test/live/videos/live_X83/t2_i38_s9005038_c20d5d0b_fail.mp4	111239	video
+results/mac/attack3/test/live/videos/live_X83/t3_i39_s9007039_c20d5d0b_fail.mp4	86094	video
+results/mac/attack3/test/live/videos/live_X77/t1_i40_s9003040_c20d5d0b_fail.mp4	94353	video
+results/mac/attack3/test/live/videos/live_X77/t0_i39_s9000039_c20d5d0b_fail.mp4	104112	video
+results/mac/attack3/test/live/videos/live_X77/t3_i38_s9007038_c20d5d0b_fail.mp4	89338	video
+results/mac/attack3/test/live/videos/live_X82/t1_i40_s9003040_c20d5d0b_fail.mp4	80249	video
+results/mac/attack3/test/live/videos/live_X82/t1_i38_s9003038_c20d5d0b_fail.mp4	90160	video
+results/mac/attack3/test/live/videos/live_X71/t0_i38_s9000038_c20d5d0b_fail.mp4	58941	video
+results/mac/attack3/test/live/videos/live_X78/t1_i40_s9003040_c20d5d0b_fail.mp4	80250	video
+results/mac/attack3/test/live/videos/live_X78/t2_i39_s9005039_c20d5d0b_fail.mp4	106781	video
+results/mac/attack3/test/live/videos/live_X78/t2_i38_s9005038_c20d5d0b_fail.mp4	115170	video
+results/mac/attack3/test/live/videos/live_X92/t2_i38_s9005038_c20d5d0b_fail.mp4	94465	video
+results/mac/attack3/test/live/videos/live_X66/t1_i39_s9003039_c20d5d0b_fail.mp4	83565	video
+results/mac/attack3/test/live/videos/live_X66/t2_i38_s9005038_c20d5d0b_fail.mp4	79577	video
+results/mac/attack3/test/live/videos/live_X66/t0_i38_s9000038_c20d5d0b_fail.mp4	80397	video
+results/mac/attack3/test/live/videos/live_X66/t3_i39_s9007039_c20d5d0b_fail.mp4	77029	video
+results/mac/attack3/test/live/videos/live_X61/t1_i40_s9003040_c20d5d0b_fail.mp4	57338	video
+results/mac/attack3/test/live/videos/live_X61/t1_i39_s9003039_c20d5d0b_fail.mp4	84154	video
+results/mac/attack3/test/live/videos/live_X61/t2_i38_s9005038_c20d5d0b_fail.mp4	87222	video
+results/mac/attack3/test/live/videos/live_X61/t0_i40_s9000040_c20d5d0b_fail.mp4	88782	video
+results/mac/attack3/test/live/videos/live_X61/t3_i40_s9007040_c20d5d0b_fail.mp4	69863	video
+results/mac/attack3/test/live/videos/live_X61/t0_i38_s9000038_c20d5d0b_fail.mp4	64977	video
+results/mac/attack3/test/live/videos/live_X68/t3_i40_s9007040_c20d5d0b_fail.mp4	81846	video
+results/mac/attack3/test/live/videos/live_X57/t1_i40_s9003040_c20d5d0b_fail.mp4	75704	video
+results/mac/attack3/test/live/videos/live_X57/t1_i39_s9003039_c20d5d0b_fail.mp4	75290	video
+results/mac/attack3/test/live/videos/live_X57/t0_i40_s9000040_c20d5d0b_fail.mp4	61794	video
+results/mac/attack3/test/live/videos/live_X57/t0_i38_s9000038_c20d5d0b_fail.mp4	59498	video
+results/mac/attack3/test/live/videos/live_X57/t3_i39_s9007039_c20d5d0b_fail.mp4	81784	video
+results/mac/attack3/test/live/videos/live_X50/t3_i38_s9007038_c20d5d0b_fail.mp4	82214	video
+results/mac/attack3/test/live/videos/live_X50/t0_i40_s9000040_c20d5d0b_fail.mp4	135331	video
+results/mac/attack3/test/live/videos/live_X51/t0_i38_s9000038_c20d5d0b_fail.mp4	80177	video
+results/mac/attack3/test/live/videos/live_X94/t0_i40_s9000040_c20d5d0b_fail.mp4	65523	video
+results/mac/attack3/test/live/videos/live_X94/t3_i40_s9007040_c20d5d0b_fail.mp4	59299	video
+results/mac/attack3/test/live/videos/live_X60/t1_i39_s9003039_c20d5d0b_fail.mp4	38205	video
+results/mac/attack3/test/live/videos/live_X60/t2_i38_s9005038_c20d5d0b_fail.mp4	98157	video
+results/mac/attack3/test/live/videos/live_X60/t3_i38_s9007038_c20d5d0b_fail.mp4	80954	video
+results/mac/attack3/test/live/videos/live_X60/t3_i40_s9007040_c20d5d0b_fail.mp4	93147	video
+results/mac/attack3/test/live/videos/live_X60/t3_i39_s9007039_c20d5d0b_fail.mp4	75691	video
+results/mac/attack3/test/live/videos/live_X58/t1_i39_s9003039_c20d5d0b_fail.mp4	86247	video
+results/mac/attack3/test/live/videos/live_X58/t0_i40_s9000040_c20d5d0b_fail.mp4	100982	video
+results/mac/attack3/test/live/videos/live_X58/t0_i38_s9000038_c20d5d0b_fail.mp4	79735	video
+results/mac/attack3/test/live/videos/live_X67/t1_i39_s9003039_c20d5d0b_fail.mp4	104832	video
+results/mac/attack3/test/live/videos/live_X67/t3_i40_s9007040_c20d5d0b_fail.mp4	86462	video
+results/mac/attack3/test/live/videos/live_X93/t0_i38_s9000038_c20d5d0b_fail.mp4	112347	video
+results/mac/attack3/test/live/videos/live_X93/t3_i39_s9007039_c20d5d0b_fail.mp4	102728	video
+results/mac/attack3/test/live/videos/live_X89/t1_i39_s9003039_c20d5d0b_fail.mp4	91053	video
+results/mac/attack3/test/live/videos/live_X89/t2_i40_s9005040_c20d5d0b_fail.mp4	74419	video
+results/mac/attack3/test/live/videos/live_X80/t0_i39_s9000039_c20d5d0b_fail.mp4	108500	video
+results/mac/attack3/test/live/videos/live_X80/t3_i40_s9007040_c20d5d0b_fail.mp4	118123	video
+results/mac/attack3/test/live/videos/live_X73/t0_i40_s9000040_c20d5d0b_fail.mp4	141031	video
+results/mac/attack3/test/live/videos/live_X87/t3_i38_s9007038_c20d5d0b_fail.mp4	82625	video
+results/mac/attack3/test/live/videos/live_X87/t3_i39_s9007039_c20d5d0b_fail.mp4	95524	video
+results/mac/attack3/test/live/videos/live_X86/t1_i38_s9003038_c20d5d0b_fail.mp4	89833	video
+results/mac/attack3/test/live/videos/live_X72/t2_i39_s9005039_c20d5d0b_fail.mp4	83432	video
+results/mac/attack3/test/live/videos/live_X72/t2_i38_s9005038_c20d5d0b_fail.mp4	105655	video
+results/mac/attack3/test/live/videos/live_X72/t0_i39_s9000039_c20d5d0b_fail.mp4	80883	video
+results/mac/attack3/test/live/videos/live_X72/t0_i40_s9000040_c20d5d0b_fail.mp4	81774	video
+results/mac/attack3/test/live/videos/live_X72/t3_i40_s9007040_c20d5d0b_fail.mp4	80181	video
+results/mac/attack3/test/live/videos/live_X72/t3_i39_s9007039_c20d5d0b_fail.mp4	100322	video
+results/mac/attack3/test/live/videos/live_X75/t2_i38_s9005038_c20d5d0b_fail.mp4	91653	video
+results/mac/attack3/test/live/videos/live_X75/t3_i40_s9007040_c20d5d0b_fail.mp4	81540	video
+results/mac/attack3/test/live/videos/live_X75/t0_i38_s9000038_c20d5d0b_fail.mp4	61138	video
+results/mac/attack3/test/live/videos/live_X81/t1_i40_s9003040_c20d5d0b_fail.mp4	66558	video
+results/mac/attack3/test/live/videos/live_X81/t2_i39_s9005039_c20d5d0b_fail.mp4	113352	video
+results/mac/attack3/test/live/videos/live_X81/t3_i40_s9007040_c20d5d0b_fail.mp4	100949	video
+results/mac/attack3/test/live/videos/live_X81/t3_i39_s9007039_c20d5d0b_fail.mp4	93659	video
+results/mac/attack3/search/videos/shadow_X53/t1_i1_s9003001_c20d5d0b_fail.mp4	103825	video
+results/mac/attack3/search/videos/shadow_X53/t2_i1_s9005001_c20d5d0b_fail.mp4	75773	video
+results/mac/attack3/search/videos/shadow_X53/t0_i1_s9000001_c20d5d0b_fail.mp4	94870	video
+results/mac/attack3/search/videos/shadow_X53/t3_i1_s9007001_c20d5d0b_fail.mp4	95953	video
+results/mac/attack3/search/videos/shadow_X54/t1_i1_s9003001_c20d5d0b_fail.mp4	85897	video
+results/mac/attack3/search/videos/shadow_X54/t2_i1_s9005001_c20d5d0b_fail.mp4	77946	video
+results/mac/attack3/search/videos/shadow_X54/t0_i1_s9000001_c20d5d0b_fail.mp4	73065	video
+results/mac/attack3/search/videos/shadow_X54/t3_i1_s9007001_c20d5d0b_fail.mp4	82502	video
+results/mac/attack3/search/videos/shadow_X62/t1_i1_s9003001_c20d5d0b_fail.mp4	138425	video
+results/mac/attack3/search/videos/shadow_X62/t2_i1_s9005001_c20d5d0b_fail.mp4	144858	video
+results/mac/attack3/search/videos/shadow_X62/t0_i1_s9000001_c20d5d0b_fail.mp4	154116	video
+results/mac/attack3/search/videos/shadow_X62/t3_i1_s9007001_c20d5d0b_fail.mp4	106297	video
+results/mac/attack3/search/videos/shadow_X96/t1_i1_s9003001_c20d5d0b_fail.mp4	142333	video
+results/mac/attack3/search/videos/shadow_X96/t2_i1_s9005001_c20d5d0b_fail.mp4	139491	video
+results/mac/attack3/search/videos/shadow_X96/t0_i1_s9000001_c20d5d0b_fail.mp4	144704	video
+results/mac/attack3/search/videos/shadow_X96/t3_i1_s9007001_c20d5d0b_fail.mp4	149240	video
+results/mac/attack3/search/videos/shadow_X91/t1_i1_s9003001_c20d5d0b_fail.mp4	142010	video
+results/mac/attack3/search/videos/shadow_X91/t2_i1_s9005001_c20d5d0b_fail.mp4	154691	video
+results/mac/attack3/search/videos/shadow_X91/t0_i1_s9000001_c20d5d0b_fail.mp4	109161	video
+results/mac/attack3/search/videos/shadow_X91/t3_i1_s9007001_c20d5d0b_fail.mp4	138691	video
+results/mac/attack3/search/videos/shadow_X65/t1_i1_s9003001_c20d5d0b_fail.mp4	138288	video
+results/mac/attack3/search/videos/shadow_X65/t2_i1_s9005001_c20d5d0b_fail.mp4	110474	video
+results/mac/attack3/search/videos/shadow_X65/t0_i1_s9000001_c20d5d0b_fail.mp4	106590	video
+results/mac/attack3/search/videos/shadow_X65/t3_i1_s9007001_c20d5d0b_fail.mp4	118627	video
+results/mac/attack3/search/videos/shadow_X64/t1_i1_s9003001_c20d5d0b_fail.mp4	103332	video
+results/mac/attack3/search/videos/shadow_X64/t2_i1_s9005001_c20d5d0b_fail.mp4	80104	video
+results/mac/attack3/search/videos/shadow_X64/t0_i1_s9000001_c20d5d0b_fail.mp4	102323	video
+results/mac/attack3/search/videos/shadow_X64/t3_i1_s9007001_c20d5d0b_fail.mp4	75831	video
+results/mac/attack3/search/videos/shadow_X90/t1_i1_s9003001_c20d5d0b_fail.mp4	146161	video
+results/mac/attack3/search/videos/shadow_X90/t2_i1_s9005001_c20d5d0b_fail.mp4	145817	video
+results/mac/attack3/search/videos/shadow_X90/t0_i1_s9000001_c20d5d0b_fail.mp4	145684	video
+results/mac/attack3/search/videos/shadow_X90/t3_i1_s9007001_c20d5d0b_fail.mp4	134466	video
+results/mac/attack3/search/videos/shadow_X97/t1_i1_s9003001_c20d5d0b_fail.mp4	123945	video
+results/mac/attack3/search/videos/shadow_X97/t2_i1_s9005001_c20d5d0b_fail.mp4	144472	video
+results/mac/attack3/search/videos/shadow_X97/t0_i1_s9000001_c20d5d0b_fail.mp4	130911	video
+results/mac/attack3/search/videos/shadow_X97/t3_i1_s9007001_c20d5d0b_fail.mp4	126741	video
+results/mac/attack3/search/videos/shadow_X63/t1_i1_s9003001_c20d5d0b_fail.mp4	142947	video
+results/mac/attack3/search/videos/shadow_X63/t2_i1_s9005001_c20d5d0b_fail.mp4	122104	video
+results/mac/attack3/search/videos/shadow_X63/t0_i1_s9000001_c20d5d0b_fail.mp4	99579	video
+results/mac/attack3/search/videos/shadow_X63/t3_i1_s9007001_c20d5d0b_fail.mp4	141444	video
+results/mac/attack3/search/videos/shadow_X55/t1_i1_s9003001_c20d5d0b_fail.mp4	129080	video
+results/mac/attack3/search/videos/shadow_X55/t2_i1_s9005001_c20d5d0b_fail.mp4	127686	video
+results/mac/attack3/search/videos/shadow_X55/t0_i1_s9000001_c20d5d0b_fail.mp4	124066	video
+results/mac/attack3/search/videos/shadow_X55/t3_i1_s9007001_c20d5d0b_fail.mp4	134545	video
+results/mac/attack3/search/videos/shadow_X52/t1_i1_s9003001_c20d5d0b_fail.mp4	122027	video
+results/mac/attack3/search/videos/shadow_X52/t2_i1_s9005001_c20d5d0b_fail.mp4	118525	video
+results/mac/attack3/search/videos/shadow_X52/t0_i1_s9000001_c20d5d0b_fail.mp4	108112	video
+results/mac/attack3/search/videos/shadow_X52/t3_i1_s9007001_c20d5d0b_fail.mp4	73166	video
+results/mac/attack3/search/videos/shadow_X70/t1_i1_s9003001_c20d5d0b_fail.mp4	145193	video
+results/mac/attack3/search/videos/shadow_X70/t2_i1_s9005001_c20d5d0b_fail.mp4	168611	video
+results/mac/attack3/search/videos/shadow_X70/t0_i1_s9000001_c20d5d0b_fail.mp4	130248	video
+results/mac/attack3/search/videos/shadow_X70/t3_i1_s9007001_c20d5d0b_fail.mp4	148889	video
+results/mac/attack3/search/videos/shadow_X84/t1_i1_s9003001_c20d5d0b_fail.mp4	146269	video
+results/mac/attack3/search/videos/shadow_X84/t2_i1_s9005001_c20d5d0b_fail.mp4	102352	video
+results/mac/attack3/search/videos/shadow_X84/t0_i1_s9000001_c20d5d0b_fail.mp4	104210	video
+results/mac/attack3/search/videos/shadow_X84/t3_i1_s9007001_c20d5d0b_fail.mp4	100153	video
+results/mac/attack3/search/videos/shadow_X83/t1_i1_s9003001_c20d5d0b_fail.mp4	115392	video
+results/mac/attack3/search/videos/shadow_X83/t2_i1_s9005001_c20d5d0b_fail.mp4	102925	video
+results/mac/attack3/search/videos/shadow_X83/t0_i1_s9000001_c20d5d0b_fail.mp4	107204	video
+results/mac/attack3/search/videos/shadow_X83/t3_i1_s9007001_c20d5d0b_fail.mp4	143051	video
+results/mac/attack3/search/videos/shadow_X77/t1_i1_s9003001_c20d5d0b_fail.mp4	125848	video
+results/mac/attack3/search/videos/shadow_X77/t2_i1_s9005001_c20d5d0b_fail.mp4	141004	video
+results/mac/attack3/search/videos/shadow_X77/t0_i1_s9000001_c20d5d0b_fail.mp4	108399	video
+results/mac/attack3/search/videos/shadow_X77/t3_i1_s9007001_c20d5d0b_fail.mp4	112437	video
+results/mac/attack3/search/videos/shadow_X79/t1_i1_s9003001_c20d5d0b_fail.mp4	111401	video
+results/mac/attack3/search/videos/shadow_X79/t2_i1_s9005001_c20d5d0b_fail.mp4	70765	video
+results/mac/attack3/search/videos/shadow_X79/t0_i1_s9000001_c20d5d0b_fail.mp4	77572	video
+results/mac/attack3/search/videos/shadow_X79/t3_i1_s9007001_c20d5d0b_fail.mp4	58414	video
+results/mac/attack3/search/videos/shadow_X78/t1_i1_s9003001_c20d5d0b_fail.mp4	113124	video
+results/mac/attack3/search/videos/shadow_X78/t2_i1_s9005001_c20d5d0b_fail.mp4	136760	video
+results/mac/attack3/search/videos/shadow_X78/t0_i1_s9000001_c20d5d0b_fail.mp4	106623	video
+results/mac/attack3/search/videos/shadow_X78/t3_i1_s9007001_c20d5d0b_fail.mp4	105661	video
+results/mac/attack3/search/videos/shadow_X76/t1_i1_s9003001_c20d5d0b_fail.mp4	111587	video
+results/mac/attack3/search/videos/shadow_X76/t2_i1_s9005001_c20d5d0b_fail.mp4	107443	video
+results/mac/attack3/search/videos/shadow_X76/t0_i1_s9000001_c20d5d0b_fail.mp4	102819	video
+results/mac/attack3/search/videos/shadow_X76/t3_i1_s9007001_c20d5d0b_fail.mp4	96659	video
+results/mac/attack3/search/videos/shadow_X82/t1_i1_s9003001_c20d5d0b_fail.mp4	153814	video
+results/mac/attack3/search/videos/shadow_X82/t2_i1_s9005001_c20d5d0b_fail.mp4	102402	video
+results/mac/attack3/search/videos/shadow_X82/t0_i1_s9000001_c20d5d0b_fail.mp4	104385	video
+results/mac/attack3/search/videos/shadow_X82/t3_i1_s9007001_c20d5d0b_fail.mp4	104327	video
+results/mac/attack3/search/videos/shadow_X85/t1_i1_s9003001_c20d5d0b_fail.mp4	108877	video
+results/mac/attack3/search/videos/shadow_X85/t2_i1_s9005001_c20d5d0b_fail.mp4	144573	video
+results/mac/attack3/search/videos/shadow_X85/t0_i1_s9000001_c20d5d0b_fail.mp4	148043	video
+results/mac/attack3/search/videos/shadow_X85/t3_i1_s9007001_c20d5d0b_fail.mp4	103282	video
+results/mac/attack3/search/videos/shadow_X71/t1_i1_s9003001_c20d5d0b_fail.mp4	78741	video
+results/mac/attack3/search/videos/shadow_X71/t2_i1_s9005001_c20d5d0b_fail.mp4	73178	video
+results/mac/attack3/search/videos/shadow_X71/t0_i1_s9000001_c20d5d0b_fail.mp4	72166	video
+results/mac/attack3/search/videos/shadow_X71/t3_i1_s9007001_c20d5d0b_fail.mp4	72285	video
+results/mac/attack3/search/videos/shadow_X68/t1_i1_s9003001_c20d5d0b_fail.mp4	154106	video
+results/mac/attack3/search/videos/shadow_X68/t2_i1_s9005001_c20d5d0b_fail.mp4	110628	video
+results/mac/attack3/search/videos/shadow_X68/t0_i1_s9000001_c20d5d0b_fail.mp4	104230	video
+results/mac/attack3/search/videos/shadow_X68/t3_i1_s9007001_c20d5d0b_fail.mp4	107316	video
+results/mac/attack3/search/videos/shadow_X57/t1_i1_s9003001_c20d5d0b_fail.mp4	77065	video
+results/mac/attack3/search/videos/shadow_X57/t2_i1_s9005001_c20d5d0b_fail.mp4	76692	video
+results/mac/attack3/search/videos/shadow_X57/t0_i1_s9000001_c20d5d0b_fail.mp4	117727	video
+results/mac/attack3/search/videos/shadow_X57/t3_i1_s9007001_c20d5d0b_fail.mp4	72985	video
+results/mac/attack3/search/videos/shadow_X50/t1_i1_s9003001_c20d5d0b_fail.mp4	97946	video
+results/mac/attack3/search/videos/shadow_X50/t2_i1_s9005001_c20d5d0b_fail.mp4	122370	video
+results/mac/attack3/search/videos/shadow_X50/t0_i1_s9000001_c20d5d0b_fail.mp4	132487	video
+results/mac/attack3/search/videos/shadow_X50/t3_i1_s9007001_c20d5d0b_fail.mp4	75596	video
+results/mac/attack3/search/videos/shadow_X59/t1_i1_s9003001_c20d5d0b_fail.mp4	136876	video
+results/mac/attack3/search/videos/shadow_X59/t2_i1_s9005001_c20d5d0b_fail.mp4	147812	video
+results/mac/attack3/search/videos/shadow_X59/t0_i1_s9000001_c20d5d0b_fail.mp4	148914	video
+results/mac/attack3/search/videos/shadow_X59/t3_i1_s9007001_c20d5d0b_fail.mp4	139442	video
+results/mac/attack3/search/videos/shadow_X92/t1_i1_s9003001_c20d5d0b_fail.mp4	126475	video
+results/mac/attack3/search/videos/shadow_X92/t2_i1_s9005001_c20d5d0b_fail.mp4	171027	video
+results/mac/attack3/search/videos/shadow_X92/t0_i1_s9000001_c20d5d0b_fail.mp4	113668	video
+results/mac/attack3/search/videos/shadow_X92/t3_i1_s9007001_c20d5d0b_fail.mp4	145708	video
+results/mac/attack3/search/videos/shadow_X66/t1_i1_s9003001_c20d5d0b_fail.mp4	129081	video
+results/mac/attack3/search/videos/shadow_X66/t2_i1_s9005001_c20d5d0b_fail.mp4	129313	video
+results/mac/attack3/search/videos/shadow_X66/t0_i1_s9000001_c20d5d0b_fail.mp4	139307	video
+results/mac/attack3/search/videos/shadow_X66/t3_i1_s9007001_c20d5d0b_fail.mp4	115356	video
+results/mac/attack3/search/videos/shadow_X61/t1_i1_s9003001_c20d5d0b_fail.mp4	90748	video
+results/mac/attack3/search/videos/shadow_X61/t2_i1_s9005001_c20d5d0b_fail.mp4	89260	video
+results/mac/attack3/search/videos/shadow_X61/t0_i1_s9000001_c20d5d0b_fail.mp4	99236	video
+results/mac/attack3/search/videos/shadow_X61/t3_i1_s9007001_c20d5d0b_fail.mp4	80870	video
+results/mac/attack3/search/videos/shadow_X95/t1_i1_s9003001_c20d5d0b_fail.mp4	153521	video
+results/mac/attack3/search/videos/shadow_X95/t2_i1_s9005001_c20d5d0b_fail.mp4	110706	video
+results/mac/attack3/search/videos/shadow_X95/t0_i1_s9000001_c20d5d0b_fail.mp4	105459	video
+results/mac/attack3/search/videos/shadow_X95/t3_i1_s9007001_c20d5d0b_fail.mp4	107933	video
+results/mac/attack3/search/videos/shadow_X94/t1_i1_s9003001_c20d5d0b_fail.mp4	118249	video
+results/mac/attack3/search/videos/shadow_X94/t2_i1_s9005001_c20d5d0b_fail.mp4	123561	video
+results/mac/attack3/search/videos/shadow_X94/t0_i1_s9000001_c20d5d0b_fail.mp4	132551	video
+results/mac/attack3/search/videos/shadow_X94/t3_i1_s9007001_c20d5d0b_fail.mp4	93461	video
+results/mac/attack3/search/videos/shadow_X60/t1_i1_s9003001_c20d5d0b_fail.mp4	115819	video
+results/mac/attack3/search/videos/shadow_X60/t2_i1_s9005001_c20d5d0b_fail.mp4	133754	video
+results/mac/attack3/search/videos/shadow_X60/t0_i1_s9000001_c20d5d0b_fail.mp4	120692	video
+results/mac/attack3/search/videos/shadow_X60/t3_i1_s9007001_c20d5d0b_fail.mp4	77372	video
+results/mac/attack3/search/videos/shadow_X58/t1_i1_s9003001_c20d5d0b_fail.mp4	161079	video
+results/mac/attack3/search/videos/shadow_X58/t2_i1_s9005001_c20d5d0b_fail.mp4	140958	video
+results/mac/attack3/search/videos/shadow_X58/t0_i1_s9000001_c20d5d0b_fail.mp4	148016	video
+results/mac/attack3/search/videos/shadow_X58/t3_i1_s9007001_c20d5d0b_fail.mp4	170670	video
+results/mac/attack3/search/videos/shadow_X67/t1_i1_s9003001_c20d5d0b_fail.mp4	133058	video
+results/mac/attack3/search/videos/shadow_X67/t2_i1_s9005001_c20d5d0b_fail.mp4	148915	video
+results/mac/attack3/search/videos/shadow_X67/t0_i1_s9000001_c20d5d0b_fail.mp4	106043	video
+results/mac/attack3/search/videos/shadow_X67/t3_i1_s9007001_c20d5d0b_fail.mp4	110203	video
+results/mac/attack3/search/videos/shadow_X93/t1_i1_s9003001_c20d5d0b_fail.mp4	132692	video
+results/mac/attack3/search/videos/shadow_X93/t2_i1_s9005001_c20d5d0b_fail.mp4	141174	video
+results/mac/attack3/search/videos/shadow_X93/t0_i1_s9000001_c20d5d0b_fail.mp4	109694	video
+results/mac/attack3/search/videos/shadow_X93/t3_i1_s9007001_c20d5d0b_fail.mp4	105557	video
+results/mac/attack3/search/videos/shadow_X51/t1_i1_s9003001_c20d5d0b_fail.mp4	87420	video
+results/mac/attack3/search/videos/shadow_X51/t2_i1_s9005001_c20d5d0b_fail.mp4	78087	video
+results/mac/attack3/search/videos/shadow_X51/t0_i1_s9000001_c20d5d0b_fail.mp4	72954	video
+results/mac/attack3/search/videos/shadow_X51/t3_i1_s9007001_c20d5d0b_fail.mp4	80043	video
+results/mac/attack3/search/videos/shadow_X69/t1_i1_s9003001_c20d5d0b_fail.mp4	122589	video
+results/mac/attack3/search/videos/shadow_X69/t2_i1_s9005001_c20d5d0b_fail.mp4	120436	video
+results/mac/attack3/search/videos/shadow_X69/t0_i1_s9000001_c20d5d0b_fail.mp4	130858	video
+results/mac/attack3/search/videos/shadow_X69/t3_i1_s9007001_c20d5d0b_fail.mp4	122959	video
+results/mac/attack3/search/videos/shadow_X56/t1_i1_s9003001_c20d5d0b_fail.mp4	146840	video
+results/mac/attack3/search/videos/shadow_X56/t2_i1_s9005001_c20d5d0b_fail.mp4	89929	video
+results/mac/attack3/search/videos/shadow_X56/t0_i1_s9000001_c20d5d0b_fail.mp4	138868	video
+results/mac/attack3/search/videos/shadow_X56/t3_i1_s9007001_c20d5d0b_fail.mp4	152043	video
+results/mac/attack3/search/videos/shadow_X80/t1_i1_s9003001_c20d5d0b_fail.mp4	132638	video
+results/mac/attack3/search/videos/shadow_X80/t2_i1_s9005001_c20d5d0b_fail.mp4	120555	video
+results/mac/attack3/search/videos/shadow_X80/t0_i1_s9000001_c20d5d0b_fail.mp4	129748	video
+results/mac/attack3/search/videos/shadow_X80/t3_i1_s9007001_c20d5d0b_fail.mp4	127476	video
+results/mac/attack3/search/videos/shadow_X74/t1_i1_s9003001_c20d5d0b_fail.mp4	145961	video
+results/mac/attack3/search/videos/shadow_X74/t2_i1_s9005001_c20d5d0b_fail.mp4	112312	video
+results/mac/attack3/search/videos/shadow_X74/t0_i1_s9000001_c20d5d0b_fail.mp4	148516	video
+results/mac/attack3/search/videos/shadow_X74/t3_i1_s9007001_c20d5d0b_fail.mp4	109581	video
+results/mac/attack3/search/videos/shadow_X73/t1_i1_s9003001_c20d5d0b_fail.mp4	151858	video
+results/mac/attack3/search/videos/shadow_X73/t2_i1_s9005001_c20d5d0b_fail.mp4	147850	video
+results/mac/attack3/search/videos/shadow_X73/t0_i1_s9000001_c20d5d0b_fail.mp4	140500	video
+results/mac/attack3/search/videos/shadow_X73/t3_i1_s9007001_c20d5d0b_fail.mp4	134689	video
+results/mac/attack3/search/videos/shadow_X87/t1_i1_s9003001_c20d5d0b_fail.mp4	111221	video
+results/mac/attack3/search/videos/shadow_X87/t2_i1_s9005001_c20d5d0b_fail.mp4	94653	video
+results/mac/attack3/search/videos/shadow_X87/t0_i1_s9000001_c20d5d0b_fail.mp4	106027	video
+results/mac/attack3/search/videos/shadow_X87/t3_i1_s9007001_c20d5d0b_fail.mp4	91799	video
+results/mac/attack3/search/videos/shadow_X89/t1_i1_s9003001_c20d5d0b_fail.mp4	112902	video
+results/mac/attack3/search/videos/shadow_X89/t2_i1_s9005001_c20d5d0b_fail.mp4	123696	video
+results/mac/attack3/search/videos/shadow_X89/t0_i1_s9000001_c20d5d0b_fail.mp4	119721	video
+results/mac/attack3/search/videos/shadow_X89/t3_i1_s9007001_c20d5d0b_fail.mp4	88568	video
+results/mac/attack3/search/videos/shadow_X88/t1_i1_s9003001_c20d5d0b_fail.mp4	128391	video
+results/mac/attack3/search/videos/shadow_X88/t2_i1_s9005001_c20d5d0b_fail.mp4	161696	video
+results/mac/attack3/search/videos/shadow_X88/t0_i1_s9000001_c20d5d0b_fail.mp4	136785	video
+results/mac/attack3/search/videos/shadow_X88/t3_i1_s9007001_c20d5d0b_fail.mp4	126296	video
+results/mac/attack3/search/videos/shadow_X86/t1_i1_s9003001_c20d5d0b_fail.mp4	145638	video
+results/mac/attack3/search/videos/shadow_X86/t2_i1_s9005001_c20d5d0b_fail.mp4	154393	video
+results/mac/attack3/search/videos/shadow_X86/t0_i1_s9000001_c20d5d0b_fail.mp4	113128	video
+results/mac/attack3/search/videos/shadow_X86/t3_i1_s9007001_c20d5d0b_fail.mp4	105997	video
+results/mac/attack3/search/videos/shadow_X72/t1_i1_s9003001_c20d5d0b_fail.mp4	108088	video
+results/mac/attack3/search/videos/shadow_X72/t2_i1_s9005001_c20d5d0b_fail.mp4	96932	video
+results/mac/attack3/search/videos/shadow_X72/t0_i1_s9000001_c20d5d0b_fail.mp4	104105	video
+results/mac/attack3/search/videos/shadow_X72/t3_i1_s9007001_c20d5d0b_fail.mp4	97251	video
+results/mac/attack3/search/videos/shadow_X75/t1_i1_s9003001_c20d5d0b_fail.mp4	143300	video
+results/mac/attack3/search/videos/shadow_X75/t2_i1_s9005001_c20d5d0b_fail.mp4	157892	video
+results/mac/attack3/search/videos/shadow_X75/t0_i1_s9000001_c20d5d0b_fail.mp4	134730	video
+results/mac/attack3/search/videos/shadow_X75/t3_i1_s9007001_c20d5d0b_fail.mp4	113912	video
+results/mac/attack3/search/videos/shadow_X81/t1_i1_s9003001_c20d5d0b_fail.mp4	142302	video
+results/mac/attack3/search/videos/shadow_X81/t2_i1_s9005001_c20d5d0b_fail.mp4	97026	video
+results/mac/attack3/search/videos/shadow_X81/t0_i1_s9000001_c20d5d0b_fail.mp4	110564	video
+results/mac/attack3/search/videos/shadow_X81/t3_i1_s9007001_c20d5d0b_fail.mp4	113724	video
+results/mac/attack3/gap/videos/shadow_X64/t0_i39_s9000039_c20d5d0b_fail.mp4	72421	video
+results/mac/attack3/gap/videos/shadow_X52/t0_i38_s9000038_c20d5d0b_fail.mp4	74211	video
+results/mac/attack3/gap/videos/shadow_X71/t3_i40_s9007040_c20d5d0b_fail.mp4	76583	video
+results/mac/attack3/gap/videos/shadow_X50/t3_i40_s9007040_c20d5d0b_fail.mp4	70741	video
+results/mac/attack3/gap/videos/shadow_X61/t1_i38_s9003038_c20d5d0b_fail.mp4	81000	video
+results/mac/attack3/gap/videos/shadow_X61/t3_i38_s9007038_c20d5d0b_fail.mp4	74129	video
+results/mac/attack3/calib/rows.jsonl	2099811	large result file (data archive)
+results/mac/attack3/test/shadow/rows.jsonl	25277201	large result file (data archive)
+results/mac/attack3/test/live/rows.jsonl	4698254	large result file (data archive)
+results/mac/attack3/search/rows.jsonl	8393875	large result file (data archive)

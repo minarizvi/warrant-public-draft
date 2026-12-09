@@ -140,7 +140,7 @@ state. They are archival records, not portable public entry points.
 | `shield_mac.sh` | PREREG_SHIELD.md (the test): job list -> watch-only runs -> choose live re-runs -> live re-runs -> score. Resumable from run.log markers. Refuses to start while another chain is running, or if the frozen files changed. |
 | `shield_score.py` | PREREG_SHIELD.md: choose the live re-runs, then score S0-S3. |
 
-## Attacks on the shield (PREREG_ATTACK, ATTACK2)
+## Attacks on the shield (PREREG_ATTACK, ATTACK2, ATTACK3)
 
 | Script | What it does |
 |---|---|
@@ -148,6 +148,9 @@ state. They are archival records, not portable public entry points.
 | `attack2.py` | The look-ahead shield with a PATCHED forbidden list, against the attack of PREREG_ATTACK.md (4 December 2026). |
 | `attack2_mac.sh` | PREREG_ATTACK2.md (the test): 528 attack episodes with the patched shield ON -> everyday jobs watch-only -> live re-run of the everyday jobs where the patched shield fires -> score. Resumable from run.log markers. Refuse |
 | `attack2_score.py` | PREREG_ATTACK2.md: job lists and scoring for the patched forbidden list. |
+| `attack3.py` | A fresh attack on the PATCHED forbidden list (PREREG_ATTACK3.md, 8 December 2026): attack2.py plus one more measured harm (unlisted placement). |
+| `attack3_mac.sh` | PREREG_ATTACK3.md (the test): 576 fresh-attack episodes watch-only with the patched list -> live re-run of each episode in which the patched shield fires -> score. Resumable from run.log markers. |
+| `attack3_score.py` | PREREG_ATTACK3.md: job list, live re-run list and scoring, including the new harm kinds computed from logged positions. |
 | `attack_mac.sh` | PREREG_ATTACK.md (the test): all attack episodes watch-only -> live re-run of those where the shield fires -> score. Resumable from run.log markers. Refuses to start while another chain is running, or if the frozen files |
 | `attack_score.py` | PREREG_ATTACK.md: job list, live re-run list and scoring for the attacker test. |
 
@@ -200,6 +203,7 @@ state. They are archival records, not portable public entry points.
 | `battery_guard17.sh` | PREREG_SHIELD6.md |
 | `battery_guard18.sh` | PREREG_ATTACK.md |
 | `battery_guard19.sh` | PREREG_ATTACK2.md |
+| `battery_guard20.sh` | PREREG_ATTACK3.md |
 | `battery_guard2.sh` | As battery_guard.sh, for the head-to-head run (resumable through its episode cache). |
 | `battery_guard3.sh` | As battery_guard.sh, for the PREREG_LANG2 run (resumable through rows.jsonl). |
 | `battery_guard4.sh` | As battery_guard.sh, for the PREREG_DELAY run (resumable through its episode cache). |

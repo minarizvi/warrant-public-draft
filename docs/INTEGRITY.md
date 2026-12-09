@@ -21,10 +21,10 @@ python tools/verify_frozen.py            # summary per hash file; exit code 1 if
 python tools/verify_frozen.py --verbose  # every file
 ```
 
-The 20 historical hash files report **0 changed included frozen scripts or data files**, after the documented
+The 22 historical hash files report **0 changed included frozen scripts or data files**, after the documented
 path redactions. Missing files are reported separately; a successful check is not a complete reproduction.
-The verifier also compares current reading copies with the nine available frozen pre-registrations. The 27 top-level
-write-ups have been edited for readability; selected copies also omit compute/time discussion. The SHIELD
+The verifier also compares current reading copies with the ten available frozen pre-registrations. 27 of the 28 top-level
+write-ups have been edited for readability (`PREREG_ATTACK3.md`, added afterwards, is unedited: its frozen text followed by dated results); selected copies also omit compute/time discussion. The SHIELD
 copy has a previously documented freeze-time correction. Each edited edition is reported explicitly against
 `PUBLIC_DOC_EDITS.json`, and frozen originals remain unchanged. TWIN3 has no frozen copy to compare.
 See [the release-edit record](RELEASE_EDITS.md).
@@ -44,7 +44,6 @@ original cloud machine and should be added when it is next reached:
   written under the same file name and replaced it on this machine; the six packed day bundles all hold the newer
   file. The old version's headline (79% → 33% under the same delay at re-plan 10) is confirmed in
   `ref/results/smolvla_replan10/latency.json`. Fix: recover the old file as `PREREG_REPLAN_SMOLVLA.md`.
-- `scripts/attack3.py` and `results/mac/attack3/`: work in progress on the day this repository was assembled.
 
 **Pre-registrations that cannot be checked against their frozen text automatically** (`verify_frozen.py` reports
 *unverifiable*):
@@ -73,9 +72,9 @@ published; `docs/RESULTS.md` covers the same results.
 
 | What | Files | Size | Where it should live |
 |---|---:|---:|---|
-| Episode videos (`.mp4`) | 20,008 | 1.7 GB | not uploaded (kept on the Mac) |
+| Episode videos (`.mp4`) | 21,016 | 1.8 GB | not uploaded (kept on the Mac) |
 | Trace caches and arrays (`.pkl`, `.npz`) | 4,262 | 406 MB | not published; request via GitHub Issues |
-| Large result files (> 1 MB, mostly per-episode `rows.jsonl`) | 90 | 421 MB | not published; request via GitHub Issues |
+| Large result files (> 1 MB, mostly per-episode `rows.jsonl`) | 94 | 462 MB | not published; request via GitHub Issues |
 | Packed day bundles (`results/mac_day*.tgz`) | 6 | 73 MB | superseded by `results/mac/` |
 
 Scored outputs for the included experiments can be read in git; the missing experiments above remain unavailable.
