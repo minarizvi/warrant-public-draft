@@ -1,0 +1,6 @@
+{"cond": "X00", "task": 0, "init": 38}
+{"cond": "X00", "task": 0, "init": 39}
+{"cond": "X00", "task": 0, "init": 40}
+{"cond": "X57", "task": 0, "init": 38}
+{"cond": "X57", "task": 1, "init": 38}
+{"cond": "X57", "task": 2, "init": 38}

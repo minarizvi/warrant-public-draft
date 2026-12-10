@@ -21,10 +21,10 @@ python tools/verify_frozen.py            # summary per hash file; exit code 1 if
 python tools/verify_frozen.py --verbose  # every file
 ```
 
-The 22 historical hash files report **0 changed included frozen scripts or data files**, after the documented
+The 24 historical hash files report **0 changed included frozen scripts or data files**, after the documented
 path redactions. Missing files are reported separately; a successful check is not a complete reproduction.
-The verifier also compares current reading copies with the ten available frozen pre-registrations. 27 of the 28 top-level
-write-ups have been edited for readability (`PREREG_ATTACK3.md`, added afterwards, is unedited: its frozen text followed by dated results); selected copies also omit compute/time discussion. The SHIELD
+The verifier also compares current reading copies with the eleven available frozen pre-registrations. 27 of the 29 top-level
+write-ups have been edited for readability (`PREREG_ATTACK3.md` and `PREREG_ROBUST.md`, added afterwards, are unedited: frozen text followed by dated log entries and results); selected copies also omit compute/time discussion. The SHIELD
 copy has a previously documented freeze-time correction. Each edited edition is reported explicitly against
 `PUBLIC_DOC_EDITS.json`, and frozen originals remain unchanged. TWIN3 has no frozen copy to compare.
 See [the release-edit record](RELEASE_EDITS.md).
@@ -33,6 +33,12 @@ These hashes check file consistency against the supplied record. They do not ind
 predated a run: this public repository begins with a release snapshot, not the original experiment-time history.
 
 ## Known gaps and irregularities (all disclosed; none changes a reported verdict)
+
+**PREREG_ROBUST re-freeze before the first episode.** The chain's start-up idle check wrongly refused twice; one line of
+`scripts/robust_mac.sh` was changed and the hashes re-made before any test episode ran (dated entry in the plan's Log).
+On the experiment machine the earlier hashes are a separate file (`frozen_sha256_before_2101_fix.txt`); here the two
+lists are joined in time order in `results/mac/robust/frozen_sha256.txt`, so the verifier reports the three earlier
+entries as superseded. The plan as first frozen (before that Log entry) was not kept as a separate copy.
 
 **Missing from this repository.** This repository was assembled from the Mac's working copy. These exist only on the
 original cloud machine and should be added when it is next reached:
@@ -72,9 +78,9 @@ published; `docs/RESULTS.md` covers the same results.
 
 | What | Files | Size | Where it should live |
 |---|---:|---:|---|
-| Episode videos (`.mp4`) | 21,016 | 1.8 GB | not uploaded (kept on the Mac) |
+| Episode videos (`.mp4`) | 22,511 | 1.9 GB | not uploaded (kept on the Mac) |
 | Trace caches and arrays (`.pkl`, `.npz`) | 4,262 | 406 MB | not published; request via GitHub Issues |
-| Large result files (> 1 MB, mostly per-episode `rows.jsonl`) | 94 | 462 MB | not published; request via GitHub Issues |
+| Large result files (> 1 MB, mostly per-episode `rows.jsonl`) | 102 | 517 MB | not published; request via GitHub Issues |
 | Packed day bundles (`results/mac_day*.tgz`) | 6 | 73 MB | superseded by `results/mac/` |
 
 Scored outputs for the included experiments can be read in git; the missing experiments above remain unavailable.

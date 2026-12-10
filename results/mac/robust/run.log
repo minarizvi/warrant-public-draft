@@ -1,0 +1,21 @@
+2026-12-09T19:29:09Z guard waiting for the baseline comparison to finish (PID 9632)
+2026-12-09T20:59:10Z STARTED/RESUMED on mains
+2026-12-09T20:59:10Z NOT STARTED: GPU in use by another job
+2026-12-09T21:00:15Z STARTED/RESUMED on mains
+2026-12-09T21:00:15Z NOT STARTED: GPU in use by another job
+2026-12-09T21:00:38Z NOTE: two refusals above were a false match on the taste study's waiting process; idle check fixed (see PREREG_ROBUST.md Log), hashes re-made, no episode had run; guard restarted
+2026-12-09T21:00:38Z guard waiting for the baseline comparison to finish (PID 17303)
+2026-12-09T21:00:38Z STARTED/RESUMED on mains
+2026-12-09T21:02:25Z smoke start
+2026-12-09T21:05:23Z smoke exit 0
+2026-12-09T21:05:24Z smoke gate passed
+2026-12-09T21:05:24Z e10_plain start
+2026-12-09T23:54:32Z e10_plain exit 0
+2026-12-09T23:54:32Z e10_vote start
+2026-12-10T04:28:56Z e10_vote exit 0
+2026-12-10T04:28:56Z e25_plain start
+2026-12-10T05:11:48Z e25_plain exit 0
+2026-12-10T05:11:48Z e25_vote start
+2026-12-10T07:17:05Z e25_vote exit 0
+2026-12-10T07:17:07Z score done 0
+2026-12-10T07:17:07Z DONE

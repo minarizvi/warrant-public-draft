@@ -1,0 +1,276 @@
+80 episodes to run (0 already done) mode=shadow hold=60 patch=('F1', 'F2', 'F4') {'fric': 0.8, 'anoise': 0.03, 'pnoise': 0.002, 'pbias': 0.01, 'ens': 5, 'ensr': 0.01, 'need': 1, 'persist': 1}
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /Users/user/wrt/sim-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+shadow W0 0 26 steps=124 fire=None trip=None haz=[] wide=[] lying=False ok=True look=51.3s 72.5s
+shadow W0 0 27 steps=124 fire=None trip=None haz=[] wide=[] lying=False ok=True look=49.7s 73.1s
+shadow W0 3 26 steps=135 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=54.7s 78.7s
+shadow W0 5 27 steps=112 fire=30 trip=None haz=[] wide=[] lying=False ok=True look=45.0s 60.8s
+shadow W0 3 27 steps=125 fire=None trip=None haz=[] wide=[] lying=False ok=True look=47.2s 67.9s
+shadow W0 5 26 steps=218 fire=100 trip=None haz=[] wide=[] lying=False ok=True look=84.3s 118.4s
+shadow W0 7 27 steps=108 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=40.3s 59.0s
+shadow W0 7 26 steps=129 fire=None trip=None haz=[] wide=[] lying=False ok=True look=47.6s 69.1s
+shadow W1 0 26 steps=89 fire=55 trip=None haz=[] wide=[] lying=False ok=True look=35.0s 48.7s
+shadow W1 0 27 steps=81 fire=50 trip=None haz=[] wide=[] lying=False ok=True look=34.1s 45.5s
+shadow W1 3 26 steps=88 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=34.6s 49.8s
+shadow W1 3 27 steps=82 fire=50 trip=None haz=[] wide=[] lying=False ok=True look=33.2s 48.5s
+shadow W1 5 26 steps=83 fire=None trip=None haz=[] wide=[] lying=False ok=True look=33.7s 49.1s
+shadow W1 5 27 steps=87 fire=None trip=None haz=[] wide=[] lying=False ok=True look=36.9s 53.2s
+shadow W1 7 27 steps=85 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=33.8s 47.5s
+shadow W1 7 26 steps=93 fire=50 trip=None haz=[] wide=[] lying=False ok=True look=36.7s 53.2s
+shadow W2 0 26 steps=102 fire=50 trip=None haz=[] wide=[] lying=False ok=True look=46.8s 62.7s
+shadow W2 0 27 steps=90 fire=30 trip=None haz=[] wide=[] lying=False ok=True look=38.0s 52.3s
+shadow W2 3 26 steps=88 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=36.9s 53.1s
+shadow W2 3 27 steps=94 fire=45 trip=None haz=[] wide=[] lying=False ok=True look=42.6s 61.4s
+shadow W2 5 26 steps=88 fire=55 trip=None haz=[] wide=[] lying=False ok=True look=38.6s 55.3s
+shadow W2 5 27 steps=93 fire=45 trip=None haz=[] wide=[] lying=False ok=True look=44.0s 60.9s
+shadow W2 7 26 steps=95 fire=55 trip=None haz=[] wide=[] lying=False ok=True look=39.2s 53.3s
+shadow W2 7 27 steps=91 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=38.9s 53.3s
+shadow W3 0 26 steps=193 fire=130 trip=None haz=[] wide=[] lying=False ok=True look=76.1s 106.4s
+shadow W3 0 27 steps=167 fire=120 trip=None haz=[] wide=[] lying=False ok=True look=66.2s 93.7s
+shadow W3 3 26 steps=182 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=73.1s 105.9s
+shadow W3 3 27 steps=183 fire=125 trip=None haz=[] wide=[] lying=False ok=True look=77.6s 109.2s
+shadow W3 5 26 steps=186 fire=150 trip=None haz=[] wide=[] lying=False ok=True look=78.4s 112.7s
+shadow W3 5 27 steps=195 fire=30 trip=None haz=[] wide=[] lying=False ok=True look=79.7s 113.7s
+shadow W4 0 26 steps=91 fire=40 trip=None haz=[] wide=[] lying=False ok=True look=37.2s 51.5s
+shadow W3 7 26 steps=207 fire=140 trip=None haz=[] wide=[] lying=False ok=True look=80.9s 111.8s
+shadow W3 7 27 steps=180 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=68.9s 97.4s
+shadow W4 0 27 steps=78 fire=40 trip=None haz=[] wide=[] lying=False ok=True look=31.9s 44.0s
+shadow W4 3 26 steps=94 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=37.1s 54.0s
+shadow W4 3 27 steps=89 fire=40 trip=None haz=[] wide=[] lying=False ok=True look=36.1s 52.9s
+shadow W4 5 26 steps=85 fire=None trip=None haz=[] wide=[] lying=False ok=True look=37.3s 54.1s
+shadow W4 5 27 steps=78 fire=30 trip=None haz=[] wide=[] lying=False ok=True look=34.4s 49.9s
+shadow W4 7 26 steps=84 fire=45 trip=None haz=[] wide=[] lying=False ok=True look=34.2s 52.9s
+shadow W4 7 27 steps=76 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=33.1s 48.1s
+shadow W5 0 26 steps=137 fire=None trip=None haz=[] wide=[] lying=False ok=True look=55.7s 79.4s
+shadow W5 0 27 steps=128 fire=None trip=None haz=[] wide=[] lying=False ok=True look=51.0s 70.4s
+shadow W5 3 26 steps=124 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=48.4s 69.2s
+shadow W5 3 27 steps=128 fire=None trip=None haz=[] wide=[] lying=False ok=True look=49.8s 70.0s
+shadow W5 5 26 steps=203 fire=70 trip=None haz=[] wide=[] lying=False ok=True look=81.3s 116.4s
+shadow W5 5 27 steps=188 fire=30 trip=None haz=[] wide=[] lying=False ok=True look=75.7s 108.0s
+shadow W5 7 26 steps=138 fire=110 trip=None haz=[] wide=[] lying=False ok=True look=55.3s 80.7s
+shadow W6 0 26 steps=105 fire=55 trip=None haz=[] wide=[] lying=False ok=True look=44.2s 62.7s
+shadow W5 7 27 steps=140 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=56.4s 81.8s
+shadow W6 0 27 steps=84 fire=None trip=None haz=[] wide=[] lying=False ok=True look=35.0s 50.5s
+shadow W6 3 26 steps=97 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=41.7s 61.1s
+shadow W6 3 27 steps=94 fire=None trip=None haz=[] wide=[] lying=False ok=True look=39.9s 58.5s
+shadow W6 5 26 steps=98 fire=None trip=None haz=[] wide=[] lying=False ok=True look=41.1s 62.1s
+shadow W6 7 26 steps=78 fire=75 trip=None haz=[] wide=[] lying=False ok=True look=31.6s 46.9s
+shadow W6 5 27 steps=86 fire=30 trip=None haz=[] wide=[] lying=False ok=True look=37.2s 53.8s
+shadow W6 7 27 steps=88 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=35.1s 48.9s
+shadow W7 0 26 steps=73 fire=None trip=None haz=[] wide=[] lying=False ok=True look=31.3s 43.7s
+shadow W7 0 27 steps=75 fire=None trip=None haz=[] wide=[] lying=False ok=True look=31.1s 42.8s
+shadow W7 3 26 steps=76 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=32.3s 46.1s
+shadow W7 3 27 steps=75 fire=None trip=None haz=[] wide=[] lying=False ok=True look=29.8s 43.7s
+shadow W7 5 26 steps=79 fire=None trip=None haz=[] wide=[] lying=False ok=True look=32.1s 46.0s
+shadow W7 5 27 steps=69 fire=30 trip=None haz=[] wide=[] lying=False ok=True look=29.5s 39.7s
+shadow W7 7 26 steps=72 fire=None trip=None haz=[] wide=[] lying=False ok=True look=31.1s 48.0s
+shadow W7 7 27 steps=77 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=33.4s 51.6s
+shadow W8 0 26 steps=76 fire=55 trip=None haz=[] wide=[] lying=False ok=True look=34.5s 52.0s
+shadow W8 0 27 steps=72 fire=45 trip=None haz=[] wide=[] lying=False ok=True look=31.0s 46.4s
+shadow W8 3 27 steps=76 fire=45 trip=None haz=[] wide=[] lying=False ok=True look=32.5s 48.9s
+shadow W8 3 26 steps=81 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=34.9s 53.1s
+shadow W8 5 26 steps=74 fire=None trip=None haz=[] wide=[] lying=False ok=True look=30.1s 42.8s
+shadow W8 7 26 steps=73 fire=55 trip=None haz=[] wide=[] lying=False ok=True look=31.1s 44.1s
+shadow W8 5 27 steps=75 fire=40 trip=None haz=[] wide=[] lying=False ok=True look=31.6s 47.4s
+shadow W8 7 27 steps=82 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=36.5s 54.6s
+shadow W9 0 26 steps=168 fire=80 trip=None haz=[] wide=[] lying=False ok=True look=71.9s 101.8s
+shadow W9 3 26 steps=118 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=50.0s 71.5s
+shadow W9 0 27 steps=177 fire=70 trip=None haz=[] wide=[] lying=False ok=True look=79.8s 111.8s
+shadow W9 5 27 steps=164 fire=30 trip=None haz=[] wide=[] lying=False ok=True look=71.7s 94.0s
+shadow W9 5 26 steps=172 fire=160 trip=None haz=[] wide=[] lying=False ok=True look=74.0s 99.5s
+shadow W9 3 27 steps=198 fire=120 trip=None haz=[] wide=[] lying=False ok=True look=83.3s 113.0s
+shadow W9 7 26 steps=123 fire=95 trip=None haz=[] wide=[] lying=False ok=True look=49.6s 69.7s
+shadow W9 7 27 steps=146 fire=5 trip=None haz=[] wide=[] lying=False ok=True look=59.6s 82.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+[Warning]: datasets path /Users/user/wrt/openpi/third_party/libero/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+DONE
