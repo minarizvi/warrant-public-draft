@@ -12,8 +12,8 @@
   (frozen hashes cover scripts by path); additions only: `README.md`, `docs/` (results index, integrity notes,
   setup), `scripts/README.md`, `env/` (requirements and a portable `env/mac.sh`), `tools/verify_frozen.py`,
   `tools/selftest.sh`, `.gitignore`, `EXCLUDED.tsv`.
-- The Mac experiments of 8 November to 9 December 2026 (Mac day F0–F4, PI05_MAC, H2H, DELAY, REPLAN (pi0.5), JAXREP,
-  LANG 1–3, WM_REDTEAM, WM_TWIN, TWIN 1–3, BLIND, SHIELD 1–6, ATTACK 1–3) are not itemised below; their
+- The Mac experiments of 8 November to 10 December 2026 (Mac day F0–F4, PI05_MAC, H2H, DELAY, REPLAN (pi0.5), JAXREP,
+  LANG 1–3, WM_REDTEAM, WM_TWIN, TWIN 1–3, BLIND, SHIELD 1–6, ATTACK 1–3, ROBUST) are not itemised below; their
   pre-registrations carry the results and `docs/RESULTS.md` indexes them.
 - Not yet included: experiment 1 and experiment 2 results, `claude/` write-ups, the original SmolVLA
   `PREREG_REPLAN.md` (see `docs/INTEGRITY.md`).
